@@ -7,6 +7,11 @@ name: ORB paper bot
 #   The two prior-day high/low bots (orb/pdhl_bot.py) journal each finished session at the start of the
 #   morning run, with a catch-up at the close-out in case a morning run was missed.
 # After each run the trade journal + dashboard are committed back to this repo.
+#
+# ON-TIME WAKE-UP: since 11/17/2026 GitHub has been starting these scheduled runs 6-9 hours late,
+# so every one landed outside its window and skipped (green check, no trades). The Jarvis
+# Cloudflare Worker now sends a workflow_dispatch with job=auto at ~08:05 and ~14:35 ET every
+# weekday (Cloudflare's timers fire on time). The cron lines below stay as a backup.
 on:
   schedule:
     # GitHub delays (or drops) scheduled runs, by up to 2h40m on 10/26. So there are several
@@ -32,7 +37,7 @@ on:
         required: true
         default: "morning"
         type: choice
-        options: [morning, close, rsi2, pdhl, pdhl-test, review]
+        options: [auto, morning, close, rsi2, pdhl, pdhl-test, review]
 
 permissions:
   contents: write
@@ -56,7 +61,10 @@ jobs:
       - name: Decide which run this is
         id: which
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+          # "auto" = the on-time wake-up from the Jarvis Cloudflare Worker (see the note at the top).
+          # It goes through the same time-window check as the GitHub schedule, so if a late
+          # scheduled run and the wake-up both land, the second one skips itself.
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.job }}" != "auto" ]; then
             echo "job=${{ inputs.job }}" >> "$GITHUB_OUTPUT"
           elif [ "${{ github.event_name }}" = "push" ]; then
             echo "job=$(awk '{print $1; exit}' .github/run-now)" >> "$GITHUB_OUTPUT"
