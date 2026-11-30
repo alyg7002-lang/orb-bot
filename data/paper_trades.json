@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T11:35:17-05:00",
+ "generated": "2026-11-30T15:50:08-05:00",
  "trades": [
   {
    "id": 12827,
@@ -5468,12 +5468,12 @@
    "target": 350.132,
    "target_label": "exit: close above 5-day avg (stop = 2xATR risk unit, not an order)",
    "qty": 5,
-   "exit_time": null,
-   "exit": null,
-   "exit_reason": null,
-   "pnl": null,
-   "r_multiple": null,
-   "status": "open",
+   "exit_time": "2026-11-30T15:50:00.131769-05:00",
+   "exit": 356.33,
+   "exit_reason": "sma5",
+   "pnl": 60.05,
+   "r_multiple": 0.666,
+   "status": "closed",
    "days": [
     "2026-11-20",
     "2026-11-23",
@@ -6073,7 +6073,8 @@
    "traded": 10
   },
   "RSI(2)": {
-   "no_setup": 59,
+   "exited": 1,
+   "no_setup": 63,
    "traded": 1
   },
   "Vol Breakout": {
