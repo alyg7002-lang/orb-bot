@@ -1045,3 +1045,86 @@ Dashboard: /home/runner/work/orb-bot/orb-bot/reports/dashboard.html
 [15:50:07] 6 Volatility Breakout (Williams) TSLA 2026-11-19: short 21 sh @ 384.45 10:15, stop 389.90, exit 376.01 15:55 (time) P&L $+176.82
 [15:50:07] 6 Volatility Breakout (Williams) AAPL 2026-11-19: short 47 sh @ 350.54 09:37, stop 353.01, exit 349.17 15:55 (time) P&L $+63.23
 [15:50:07] 6 Volatility Breakout (Williams): account $11,784.41
+===== Mon 11/30/2026 08:43:23 prior-day bots (GitHub) =====
+[08:43:30] 5 NR7 Breakout (Crabel) SPY 2026-11-20: no setup
+[08:43:30] 5 NR7 Breakout (Crabel) QQQ 2026-11-20: no setup
+[08:43:30] 5 NR7 Breakout (Crabel) NVDA 2026-11-20: no setup
+[08:43:30] 5 NR7 Breakout (Crabel) TSLA 2026-11-20: no setup
+[08:43:30] 5 NR7 Breakout (Crabel) AAPL 2026-11-20: no setup
+[08:43:30] 5 NR7 Breakout (Crabel) SPY 2026-11-23: no setup
+[08:43:30] 5 NR7 Breakout (Crabel) QQQ 2026-11-23: no setup
+[08:43:30] 5 NR7 Breakout (Crabel) NVDA 2026-11-23: no setup
+[08:43:30] 5 NR7 Breakout (Crabel) TSLA 2026-11-23: no setup
+[08:43:30] 5 NR7 Breakout (Crabel) AAPL 2026-11-23: no setup
+[08:43:30] 5 NR7 Breakout (Crabel) SPY 2026-11-24: no setup
+[08:43:30] 5 NR7 Breakout (Crabel) QQQ 2026-11-24: no setup
+[08:43:30] 5 NR7 Breakout (Crabel) NVDA 2026-11-24: no setup
+[08:43:30] 5 NR7 Breakout (Crabel) TSLA 2026-11-24: no setup
+[08:43:30] 5 NR7 Breakout (Crabel) AAPL 2026-11-24: no setup
+[08:43:30] 5 NR7 Breakout (Crabel) SPY 2026-11-25: no setup
+[08:43:30] 5 NR7 Breakout (Crabel) QQQ 2026-11-25: no setup
+[08:43:30] 5 NR7 Breakout (Crabel) NVDA 2026-11-25: no setup
+[08:43:30] 5 NR7 Breakout (Crabel) TSLA 2026-11-25: no setup
+[08:43:30] 5 NR7 Breakout (Crabel) AAPL 2026-11-25: no setup
+[08:43:30] 5 NR7 Breakout (Crabel) SPY 2026-11-27: no setup
+[08:43:30] 5 NR7 Breakout (Crabel) QQQ 2026-11-27: no setup
+[08:43:30] 5 NR7 Breakout (Crabel) NVDA 2026-11-27: no setup
+[08:43:30] 5 NR7 Breakout (Crabel) TSLA 2026-11-27: no setup
+[08:43:30] 5 NR7 Breakout (Crabel) AAPL 2026-11-27: no setup
+[08:43:30] 5 NR7 Breakout (Crabel): account $9,864.58
+[08:43:30] 6 Volatility Breakout (Williams) SPY 2026-11-20: short 9 sh @ 701.49 12:02, stop 713.61, exit 689.98 15:55 (time) P&L $+103.37
+[08:43:30] 6 Volatility Breakout (Williams) QQQ 2026-11-20: short 7 sh @ 622.75 11:42, stop 638.82, exit 609.94 15:55 (time) P&L $+89.49
+[08:43:30] 6 Volatility Breakout (Williams) NVDA 2026-11-20: short 19 sh @ 137.31 10:37, stop 143.52, exit 127.23 15:55 (time) P&L $+191.05
+[08:43:30] 6 Volatility Breakout (Williams) TSLA 2026-11-20: short 10 sh @ 358.63 11:27, stop 370.02, exit 346.40 15:55 (time) P&L $+122.06
+[08:43:30] 6 Volatility Breakout (Williams) AAPL 2026-11-20: short 27 sh @ 348.46 10:27, stop 352.87, exit 342.80 15:55 (time) P&L $+152.28
+[08:43:30] 6 Volatility Breakout (Williams) SPY 2026-11-23: no setup
+[08:43:30] 6 Volatility Breakout (Williams) QQQ 2026-11-23: no setup
+[08:43:30] 6 Volatility Breakout (Williams) NVDA 2026-11-23: short 12 sh @ 157.43 09:41, stop 167.04, exit 167.04 09:57 (stop) P&L $-115.59
+[08:43:30] 6 Volatility Breakout (Williams) TSLA 2026-11-23: long 8 sh @ 389.67 10:01, stop 374.89, exit 385.38 15:55 (time) P&L $-34.44
+[08:43:30] 6 Volatility Breakout (Williams) AAPL 2026-11-23: no setup
+[08:43:30] 6 Volatility Breakout (Williams) SPY 2026-11-24: no setup
+[08:43:30] 6 Volatility Breakout (Williams) QQQ 2026-11-24: short 15 sh @ 632.26 11:01, stop 640.05, exit 640.05 12:01 (stop) P&L $-117.15
+[08:43:30] 6 Volatility Breakout (Williams) NVDA 2026-11-24: short 16 sh @ 151.81 10:28, stop 159.10, exit 155.12 15:55 (time) P&L $-53.12
+[08:43:30] 6 Volatility Breakout (Williams) TSLA 2026-11-24: no setup
+[08:43:30] 6 Volatility Breakout (Williams) AAPL 2026-11-24: long 33 sh @ 351.78 09:43, stop 348.20, exit 353.56 15:55 (time) P&L $+58.28
+[08:43:30] 6 Volatility Breakout (Williams) SPY 2026-11-25: short 27 sh @ 698.79 09:36, stop 703.19, exit 703.19 09:58 (stop) P&L $-119.21
+[08:43:30] 6 Volatility Breakout (Williams) QQQ 2026-11-25: short 14 sh @ 608.67 09:44, stop 617.10, exit 617.10 09:57 (stop) P&L $-118.23
+[08:43:30] 6 Volatility Breakout (Williams) NVDA 2026-11-25: long 25 sh @ 148.71 14:37, stop 144.00, exit 149.01 15:55 (time) P&L $+7.12
+[08:43:30] 6 Volatility Breakout (Williams) TSLA 2026-11-25: short 16 sh @ 362.92 09:31, stop 370.21, exit 370.21 12:18 (stop) P&L $-117.04
+[08:43:30] 6 Volatility Breakout (Williams) AAPL 2026-11-25: short 27 sh @ 349.21 09:40, stop 353.48, exit 353.48 12:50 (stop) P&L $-115.56
+[08:43:30] 6 Volatility Breakout (Williams) SPY 2026-11-27: no setup
+[08:43:30] 6 Volatility Breakout (Williams) QQQ 2026-11-27: no setup
+[08:43:30] 6 Volatility Breakout (Williams) NVDA 2026-11-27: short 25 sh @ 147.22 09:35, stop 151.82, exit 149.95 15:55 (time) P&L $-68.67
+[08:43:30] 6 Volatility Breakout (Williams) TSLA 2026-11-27: no setup
+[08:43:30] 6 Volatility Breakout (Williams) AAPL 2026-11-27: no setup
+[08:43:30] 6 Volatility Breakout (Williams): account $11,649.04
+===== Mon 11/30/2026 08:43:31 morning (GitHub) =====
+[08:43:31] Risk per trade today: $104.46 (compound sizing, factor 1.04)
+[08:43:31] ORB bot (orb_fvg, 1-min) | paper | broker orders: ON
+[08:43:31] Waiting 46 min for the open...
+[09:30:05] Morning run: taking entries until 11:35 ET; Alpaca holds stops/targets after that
+[09:30:08] SPY: levels {'prior day high': 731.04, 'prior day low': 719.61, 'premarket high': 731.9, 'premarket low': 730.07}
+[09:30:08] QQQ: levels {'prior day high': 651.6, 'prior day low': 636.72, 'premarket high': 655.33, 'premarket low': 654.01}
+[09:30:08] NVDA: levels {'prior day high': 151.98, 'prior day low': 145.39, 'premarket high': 147.03, 'premarket low': 146.97}
+[09:30:08] TSLA: levels {'prior day high': 401.85, 'prior day low': 384.66, 'premarket high': 417.36, 'premarket low': 411.9}
+[09:30:08] AAPL: levels {'prior day high': 359.5, 'prior day low': 355.64, 'premarket high': 359.74, 'premarket low': 357.07}
+[10:31:13] SPY: 10:30 ORB bot: SPY FVG 730.72-731.11 retested 6% deep; rejection candle body 79% of range, closed in the bottom 14%; candle 1.9x the average 1-min range
+[10:31:13] SPY: 10:30 Challenger: VETO -> shallow retest: only 6% into the gap (needs 25%)
+[10:31:13] SPY: 10:30 (shadow mode: challenger's veto recorded, trade still allowed)
+[10:31:13] TSLA: 10:30 ORB bot: TSLA FVG 406.84-407.50 retested 148% deep; rejection candle body 91% of range, closed in the bottom 9%; candle 1.2x the average 1-min range
+[10:31:13] TSLA: 10:30 Challenger: no objections -> DOUBLE ACCEPTED
+[10:32:14] SPY: ENTERED short 26 sh @ ~729.47 stop 733.42 target 723.55 (1.5R fixed)
+[10:32:14] SPY: Panel vote on SPY: 10 for, 3 against (net +7)
+[10:32:14] SPY:   FOR: vwap (entry below VWAP 731.52); ema_trend (EMA9 below EMA20); daily_trend (yesterday's close below the 20-day average); market (SPY -0.31% since the open); narrow_range (opening range = 16% of the 14-day ATR); room (clear path to target); extension (entry 0.4x range width past the edge); candle_body (challenger: ok); close_location (challenger: ok); candle_force (challenger: ok)
+[10:32:14] SPY:   AGAINST: gap (gap +0.10% against the trade); volume (trigger candle volume 1.0x average); fvg_depth (challenger: objects)
+[10:34:17] TSLA: 10:33 ORB bot: TSLA FVG 406.84-407.50 retested 148% deep; rejection candle body 71% of range, closed in the bottom 3%; candle 1.8x the average 1-min range
+[10:34:17] TSLA: 10:33 Challenger: no objections -> DOUBLE ACCEPTED
+[11:19:17] SPY: EXIT stop @ 733.43  P&L $-112.32
+[11:19:17] SPY: LOSS review - voters who called it (argued against): gap, volume, fvg_depth
+[11:35:12] SPY: traded
+[11:35:12] QQQ: fvg_failed
+[11:35:12] NVDA: no_fvg
+[11:35:12] TSLA: fvg_failed
+[11:35:12] AAPL: no_retest
+[11:35:12] Done for today.
+Dashboard: /home/runner/work/orb-bot/orb-bot/reports/dashboard.html
