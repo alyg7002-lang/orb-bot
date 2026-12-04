@@ -1383,3 +1383,38 @@ Dashboard: /home/runner/work/orb-bot/orb-bot/reports/dashboard.html
 [15:56:28] RSI(2) AAPL: no setup (price 346.57, 200-day avg 306.60, RSI(2) 5.9)
 [15:56:36] 5 NR7 Breakout (Crabel): account $10,137.62
 [15:56:36] 6 Volatility Breakout (Williams): account $11,413.79
+===== Fri 12/04/2026 08:42:16 prior-day bots (GitHub) =====
+[08:42:24] 5 NR7 Breakout (Crabel) SPY 2026-12-03: short 17 sh @ 733.10 09:30, stop 739.04, exit 739.04 11:05 (stop) P&L $-101.26
+[08:42:24] 5 NR7 Breakout (Crabel) QQQ 2026-12-03: long 26 sh @ 669.62 10:19, stop 665.81, exit 670.53 15:55 (time) P&L $+23.14
+[08:42:24] 5 NR7 Breakout (Crabel) NVDA 2026-12-03: short 19 sh @ 146.12 09:30, stop 151.32, exit 151.32 10:58 (stop) P&L $-99.27
+[08:42:24] 5 NR7 Breakout (Crabel) TSLA 2026-12-03: long 16 sh @ 427.87 11:48, stop 421.64, exit 423.73 15:55 (time) P&L $-66.56
+[08:42:24] 5 NR7 Breakout (Crabel) AAPL 2026-12-03: short 64 sh @ 349.36 09:30, stop 350.88, exit 346.23 15:55 (time) P&L $+199.04
+[08:42:24] 5 NR7 Breakout (Crabel): account $10,092.71
+[08:42:25] 6 Volatility Breakout (Williams) SPY 2026-12-03: long 33 sh @ 735.38 09:41, stop 733.10, exit 738.26 15:55 (time) P&L $+94.26
+[08:42:25] 6 Volatility Breakout (Williams) QQQ 2026-12-03: long 30 sh @ 667.33 09:40, stop 663.53, exit 670.53 15:55 (time) P&L $+95.40
+[08:42:25] 6 Volatility Breakout (Williams) NVDA 2026-12-03: long 55 sh @ 148.22 09:39, stop 146.12, exit 150.21 15:55 (time) P&L $+108.08
+[08:42:25] 6 Volatility Breakout (Williams) TSLA 2026-12-03: long 18 sh @ 426.27 10:00, stop 420.06, exit 423.73 15:55 (time) P&L $-46.17
+[08:42:25] 6 Volatility Breakout (Williams) AAPL 2026-12-03: short 71 sh @ 347.94 09:30, stop 349.36, exit 349.36 09:30 (stop) P&L $-102.42
+[08:42:25] 6 Volatility Breakout (Williams): account $11,562.94
+===== Fri 12/04/2026 08:42:25 morning (GitHub) =====
+[08:42:25] Risk per trade today: $102.78 (compound sizing, factor 1.03)
+[08:42:25] ORB bot (orb_fvg, 1-min) | paper | broker orders: ON
+[08:42:25] Waiting 48 min for the open...
+[09:30:05] Morning run: taking entries until 11:35 ET; Alpaca holds stops/targets after that
+[09:30:10] SPY: NOT trading today - Jobs report
+[09:30:10] SPY: levels {'prior day high': 740.735, 'prior day low': 732.98, 'premarket high': 737.36, 'premarket low': 734.85}
+[09:30:10] QQQ: NOT trading today - Jobs report
+[09:30:10] QQQ: levels {'prior day high': 675.47, 'prior day low': 663.42, 'premarket high': 663.19, 'premarket low': 662.65}
+[09:30:10] NVDA: NOT trading today - Jobs report
+[09:30:10] NVDA: levels {'prior day high': 152.33, 'prior day low': 146.09, 'premarket high': 144.31, 'premarket low': 139.38}
+[09:30:10] TSLA: NOT trading today - Jobs report
+[09:30:10] TSLA: levels {'prior day high': 430.495, 'prior day low': 418.08, 'premarket high': 420.15, 'premarket low': 417.42}
+[09:30:10] AAPL: NOT trading today - Jobs report
+[09:30:10] AAPL: levels {'prior day high': 349.485, 'prior day low': 343.72, 'premarket high': 349.73, 'premarket low': 348.2}
+[11:35:10] SPY: news_day
+[11:35:10] QQQ: news_day
+[11:35:10] NVDA: news_day
+[11:35:10] TSLA: news_day
+[11:35:10] AAPL: news_day
+[11:35:10] Done for today.
+Dashboard: /home/runner/work/orb-bot/orb-bot/reports/dashboard.html
