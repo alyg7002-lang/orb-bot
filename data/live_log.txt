@@ -1431,3 +1431,49 @@ Dashboard: /home/runner/work/orb-bot/orb-bot/reports/dashboard.html
 [15:50:00] RSI(2) AAPL: ENTERED long 6 sh @ 345.51 (price 345.50, 200-day avg 307.03, RSI(2) 4.2); risk unit $14.58/sh
 [15:50:09] 5 NR7 Breakout (Crabel): account $10,092.71
 [15:50:09] 6 Volatility Breakout (Williams): account $11,562.94
+===== Mon 12/07/2026 08:42:26 prior-day bots (GitHub) =====
+[08:42:36] 5 NR7 Breakout (Crabel) SPY 2026-12-04: news day (Jobs report), skipped
+[08:42:36] 5 NR7 Breakout (Crabel) QQQ 2026-12-04: news day (Jobs report), skipped
+[08:42:36] 5 NR7 Breakout (Crabel) NVDA 2026-12-04: news day (Jobs report), skipped
+[08:42:36] 5 NR7 Breakout (Crabel) TSLA 2026-12-04: news day (Jobs report), skipped
+[08:42:36] 5 NR7 Breakout (Crabel) AAPL 2026-12-04: news day (Jobs report), skipped
+[08:42:36] 5 NR7 Breakout (Crabel): account $10,092.71
+[08:42:36] 6 Volatility Breakout (Williams) SPY 2026-12-04: news day (Jobs report), skipped
+[08:42:36] 6 Volatility Breakout (Williams) QQQ 2026-12-04: news day (Jobs report), skipped
+[08:42:36] 6 Volatility Breakout (Williams) NVDA 2026-12-04: news day (Jobs report), skipped
+[08:42:36] 6 Volatility Breakout (Williams) TSLA 2026-12-04: news day (Jobs report), skipped
+[08:42:36] 6 Volatility Breakout (Williams) AAPL 2026-12-04: news day (Jobs report), skipped
+[08:42:36] 6 Volatility Breakout (Williams): account $11,562.94
+===== Mon 12/07/2026 08:42:36 morning (GitHub) =====
+[08:42:36] Risk per trade today: $102.78 (compound sizing, factor 1.03)
+[08:42:36] ORB bot (orb_fvg, 1-min) | paper | broker orders: ON
+[08:42:37] Waiting 47 min for the open...
+[09:30:05] Morning run: taking entries until 11:35 ET; Alpaca holds stops/targets after that
+[09:30:09] SPY: levels {'prior day high': 736.2, 'prior day low': 725.665, 'premarket high': 725.44, 'premarket low': 724.88}
+[09:30:09] QQQ: levels {'prior day high': 663.93, 'prior day low': 652.0605}
+[09:30:09] NVDA: levels {'prior day high': 141.18, 'prior day low': 136.51, 'premarket high': 131.45, 'premarket low': 129.25}
+[09:30:09] TSLA: levels {'prior day high': 424.57, 'prior day low': 408.35, 'premarket high': 376.32, 'premarket low': 371.28}
+[09:30:09] AAPL: levels {'prior day high': 350.9199, 'prior day low': 344.27, 'premarket high': 349.45, 'premarket low': 346.92}
+[10:36:06] NVDA: 10:35 ORB bot: NVDA FVG 130.32-130.60 retested 4% deep; rejection candle body 70% of range, closed in the top 15%; candle 2.6x the average 1-min range
+[10:36:06] NVDA: 10:35 Challenger: VETO -> shallow retest: only 4% into the gap (needs 25%)
+[10:36:06] NVDA: 10:35 (shadow mode: challenger's veto recorded, trade still allowed)
+[10:39:09] NVDA: ENTERED long 20 sh @ ~131.49 stop 126.56 target 138.89 (1.5R fixed)
+[10:39:09] NVDA: Panel vote on NVDA: 8 for, 6 against (net +2)
+[10:39:09] NVDA:   FOR: vwap (entry above VWAP 129.26); ema_trend (EMA9 above EMA20); rel_strength (NVDA +1.62% vs SPY since the open); narrow_range (opening range = 29% of the 14-day ATR); extension (entry 0.3x range width past the edge); candle_body (challenger: ok); close_location (challenger: ok); candle_force (challenger: ok)
+[10:39:09] NVDA:   AGAINST: daily_trend (yesterday's close below the 20-day average); gap (gap -6.51% against the trade); volume (trigger candle volume 0.4x average); market (SPY -0.16% since the open); room (blocked by prior day low 136.51, prior close 138.63); fvg_depth (challenger: objects)
+[11:11:05] SPY: 11:10 ORB bot: SPY FVG 721.98-722.79 retested 9% deep; rejection candle body 97% of range, closed in the bottom 3%; candle 1.7x the average 1-min range
+[11:11:05] SPY: 11:10 Challenger: VETO -> shallow retest: only 9% into the gap (needs 25%)
+[11:11:05] SPY: 11:10 (shadow mode: challenger's veto recorded, trade still allowed)
+[11:12:07] SPY: ENTERED short 23 sh @ ~721.22 stop 725.62 target 714.62 (1.5R fixed)
+[11:12:07] SPY: Panel vote on SPY: 12 for, 2 against (net +10)
+[11:12:07] SPY:   FOR: vwap (entry below VWAP 723.22); ema_trend (EMA9 below EMA20); daily_trend (yesterday's close below the 20-day average); gap (gap -0.46% with the trade); volume (trigger candle volume 1.4x average); market (SPY -0.49% since the open); narrow_range (opening range = 22% of the 14-day ATR); room (clear path to target); extension (entry 0.3x range width past the edge); candle_body (challenger: ok); close_location (challenger: ok); candle_force (challenger: ok)
+[11:12:07] SPY:   AGAINST: time_of_day (entry 11:12); fvg_depth (challenger: objects)
+[11:35:08] SPY: still open, Alpaca's stop/target protect it; close-out run handles 15:55
+[11:35:08] SPY: traded
+[11:35:08] QQQ: fvg_failed
+[11:35:08] NVDA: still open, Alpaca's stop/target protect it; close-out run handles 15:55
+[11:35:08] NVDA: traded
+[11:35:08] TSLA: filtered
+[11:35:08] AAPL: filtered
+[11:35:08] Done for today.
+Dashboard: /home/runner/work/orb-bot/orb-bot/reports/dashboard.html
