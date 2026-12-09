@@ -350,7 +350,7 @@ def run(cfg, journal, data=None, today: date | None = None, say=print, start: da
                     elif skipped:
                         outcome = "capped"
                     journal.save_session(mode, mode, sym, day, outcome, oh, ol, lines)
-                pl = sum(c.pnl for c in mine if c.bot == bot and c.state == "closed")
+                pl = round(sum(c.pnl for c in mine if c.bot == bot and c.state == "closed"), 2) + 0.0
                 n = sum(1 for c in mine if c.bot == bot and c.state == "closed")
                 hit = " | cap hit, stopped for the day" if gd and gd.halted else ""
                 say(f"Copy {LABELS[bot]} ({'own' if g == 'each' else 'shared'} cap) {day}: {n} trades, ${pl:+.2f}{hit}")
