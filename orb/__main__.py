@@ -116,6 +116,9 @@ def main() -> None:
     pd_.add_argument("--dry-run", action="store_true", help="use a throwaway journal (testing)")
     pd_.add_argument("--bots", nargs="*", help="override config.toml [pdhl] bots")
     pd_.add_argument("--from", dest="from_day", help="with --dry-run: replay from this day YYYY-MM-DD (testing)")
+    cp = sub.add_parser("copies", help="capped copy bots: ORB/NR7/Vol Breakout copies that re-enter all day and stop at +$200 (journal-only paper)")
+    cp.add_argument("--dry-run", action="store_true", help="use a throwaway journal (testing)")
+    cp.add_argument("--from", dest="from_day", help="with --dry-run: replay from this day YYYY-MM-DD (testing)")
     sub.add_parser("report")
     e = sub.add_parser("export"); e.add_argument("--mode", default="paper", choices=["paper", "backtest", "demo"])
     for p in (d, b, sub.choices["report"]):
@@ -211,6 +214,18 @@ def main() -> None:
         from datetime import date as _d
         pdhl_bot.run(cfg, Journal(":memory:") if args.dry_run else j, keys=args.bots, say=say,
                      start=_d.fromisoformat(args.from_day) if args.from_day else pdhl_bot.START)
+
+    elif args.cmd == "copies":
+        from . import copies
+        from .live import say
+        cfg.require_keys()
+        if args.dry_run:
+            say("Copy bots DRY RUN: nothing is saved")
+        if args.from_day and not args.dry_run:
+            raise SystemExit("--from is for --dry-run only (real runs start at 12/09/2026)")
+        from datetime import date as _d
+        copies.run(cfg, Journal(":memory:") if args.dry_run else j, say=say,
+                   start=_d.fromisoformat(args.from_day) if args.from_day else copies.START)
 
     elif args.cmd == "report":
         _open_report(j, not args.no_open)

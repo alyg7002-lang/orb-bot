@@ -37,7 +37,7 @@ on:
         required: true
         default: "morning"
         type: choice
-        options: [auto, morning, close, rsi2, pdhl, pdhl-test, review]
+        options: [auto, morning, close, rsi2, pdhl, pdhl-test, copies, copies-test, review]
 
 permissions:
   contents: write
@@ -104,6 +104,20 @@ jobs:
           if [ "${{ steps.which.outputs.job }}" = "pdhl-test" ]; then ARGS="--dry-run --from 2026-10-26"; else ARGS=""; fi
           python -m orb pdhl $ARGS 2>&1 | tee -a data/live_log.txt
 
+      - name: Capped copy bots (journal finished sessions)
+        # Copies of ORB / NR7 / Vol Breakout that re-enter all day and stop at +$200 (orb/copies.py).
+        # continue-on-error: a problem here never stops the original bots.
+        if: steps.which.outputs.job == 'morning' || steps.which.outputs.job == 'copies' || steps.which.outputs.job == 'copies-test'
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          if [ "${{ steps.which.outputs.job }}" = "copies-test" ]; then
+            python -m orb copies --dry-run --from 2026-11-03 2>&1
+          else
+            echo "===== $(date '+%a %m/%d/%Y %H:%M:%S') capped copy bots (GitHub) =====" >> data/live_log.txt
+            python -m orb copies 2>&1 | tee -a data/live_log.txt
+          fi
+
       - name: Morning run (entries until 11:35 ET)
         if: steps.which.outputs.job == 'morning'
         run: |
@@ -133,22 +147,29 @@ jobs:
           set -o pipefail
           python -m orb pdhl 2>&1 | tee -a data/live_log.txt
 
+      - name: Capped copy bots catch-up (in case a morning run was missed)
+        if: always() && steps.which.outputs.job == 'close'
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          python -m orb copies 2>&1 | tee -a data/live_log.txt
+
       - name: Save 1-min bars for a trade chart
         if: steps.which.outputs.job == 'bars'
         run: python scripts/fetch_bars.py ${{ steps.which.outputs.args }}
 
       - name: Trade review data for Jarvis (trade list + candles of each trade's days)
-        if: always() && steps.which.outputs.job != 'skip'
+        if: always() && steps.which.outputs.job != 'skip' && steps.which.outputs.job != 'copies-test'
         continue-on-error: true
         run: python scripts/trade_review.py --fetch
 
       - name: Health check (journal vs Alpaca, days each bot ran)
-        if: always() && steps.which.outputs.job != 'skip'
+        if: always() && steps.which.outputs.job != 'skip' && steps.which.outputs.job != 'copies-test'
         continue-on-error: true
         run: python scripts/reconcile.py
 
       - name: Save journal + dashboard to the repo
-        if: always() && steps.which.outputs.job != 'skip'
+        if: always() && steps.which.outputs.job != 'skip' && steps.which.outputs.job != 'copies-test'
         run: |
           git config user.name "orb-bot"
           git config user.email "orb-bot@users.noreply.github.com"

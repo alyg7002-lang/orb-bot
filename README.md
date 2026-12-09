@@ -130,6 +130,18 @@ each finished session on full SIP 1-min bars with the exact backtest code, so a 
 morning after it happens. Both were roughly break-even in the latest year of the backtest: they are
 on paper to find out, not because they're proven.
 
+### Capped copy bots (`orb/copies.py`, since 12/09/2026)
+
+Copies of the ORB, NR7 and Volatility Breakout bots with two changes: they **re-enter after every exit**
+(the originals take one trade per ticker per day) until each bot's entry cutoff (ORB 11:30, NR7 12:00,
+Vol Breakout 15:00), and they **stop for the day at +$200** (closed + open P&L, checked every minute;
+anything open is closed at that minute's close). There is **no daily loss limit**. Two versions run side
+by side: each copy with its **own** +$200 cap (`copy_each_*`), and the three copies sharing **one** +$200
+cap (`copy_all_*`). Each copy has its own $10,000 account at 1% risk. Settings: `config.toml` → `[copies]`.
+They replay finished sessions the next morning like the prior-day bots and send no orders, so the
+originals are unaffected. These rules were **not backtested** before going on paper.
+`python scripts/export_copies_json.py` exports their trades for the "Capped Copy Bots" page.
+
 ## Files
 
 | File | What it does |

@@ -60,6 +60,15 @@ flat_time        = "15:55"  # close anything still open (ET)
 # Both were roughly break-even in the latest year. The paper test decides; judge after 30+ trades each.
 bots = ["nr7", "vol_breakout"]
 
+[copies]
+# Capped copy bots (orb/copies.py, journal-only, start 12/09/2026). Copies of the ORB, NR7 and
+# Vol Breakout bots that RE-ENTER after every exit (until each bot's entry cutoff) and stop for the
+# day once up daily_cap dollars (closed + open P&L). No daily loss limit. Two versions run side by side:
+# "each" = every copy has its own cap, "all" = the three copies share one cap.
+# Not backtested. The original bots are untouched and keep running as before.
+daily_cap = 200.0
+bots      = ["orb", "nr7", "vol_breakout"]
+
 [risk]
 risk_per_trade     = 100.0    # $ you lose if the stop hits (Alpaca paper starts at $100k)
 max_position_value = 25000.0  # cap on shares x price for any one trade
