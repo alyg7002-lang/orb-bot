@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T15:55:18-05:00",
+ "generated": "2026-12-09T11:35:07-05:00",
  "alpaca": {
   "orders_checked": 64,
   "trades_checked": 40,
@@ -251,8 +251,8 @@
   "paper": {
    "bot": "ORB",
    "first_day": "2026-10-21",
-   "days_logged": 25,
-   "last_day": "2026-12-08",
+   "days_logged": 26,
+   "last_day": "2026-12-09",
    "missing": [
     "2026-10-26",
     "2026-11-17",
@@ -281,15 +281,15 @@
   "paper_nr7": {
    "bot": "NR7",
    "first_day": "2026-11-03",
-   "days_logged": 24,
-   "last_day": "2026-12-07",
+   "days_logged": 25,
+   "last_day": "2026-12-08",
    "missing": []
   },
   "paper_vol_breakout": {
    "bot": "Vol Breakout",
    "first_day": "2026-11-03",
-   "days_logged": 24,
-   "last_day": "2026-12-07",
+   "days_logged": 25,
+   "last_day": "2026-12-08",
    "missing": []
   }
  },
