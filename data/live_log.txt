@@ -1606,3 +1606,46 @@ Dashboard: /home/runner/work/orb-bot/orb-bot/reports/dashboard.html
 [15:50:08] 5 NR7 Breakout (Crabel): account $9,992.27
 [15:50:08] 6 Volatility Breakout (Williams): account $10,873.50
 [15:50:08] Copy bots: first session to trade is 2026-12-09; nothing finished yet
+===== Thu 12/10/2026 08:42:14 prior-day bots (GitHub) =====
+[08:42:25] 5 NR7 Breakout (Crabel) SPY 2026-12-09: news day (FOMC decision), skipped
+[08:42:25] 5 NR7 Breakout (Crabel) QQQ 2026-12-09: news day (FOMC decision), skipped
+[08:42:25] 5 NR7 Breakout (Crabel) NVDA 2026-12-09: news day (FOMC decision), skipped
+[08:42:25] 5 NR7 Breakout (Crabel) TSLA 2026-12-09: news day (FOMC decision), skipped
+[08:42:25] 5 NR7 Breakout (Crabel) AAPL 2026-12-09: news day (FOMC decision), skipped
+[08:42:25] 5 NR7 Breakout (Crabel): account $9,992.27
+[08:42:25] 6 Volatility Breakout (Williams) SPY 2026-12-09: news day (FOMC decision), skipped
+[08:42:25] 6 Volatility Breakout (Williams) QQQ 2026-12-09: news day (FOMC decision), skipped
+[08:42:25] 6 Volatility Breakout (Williams) NVDA 2026-12-09: news day (FOMC decision), skipped
+[08:42:25] 6 Volatility Breakout (Williams) TSLA 2026-12-09: news day (FOMC decision), skipped
+[08:42:25] 6 Volatility Breakout (Williams) AAPL 2026-12-09: news day (FOMC decision), skipped
+[08:42:25] 6 Volatility Breakout (Williams): account $10,873.50
+===== Thu 12/10/2026 08:42:25 capped copy bots (GitHub) =====
+[08:42:32] Copy ORB (own cap) 2026-12-09: 0 trades, $+0.00
+[08:42:32] Copy NR7 (own cap) 2026-12-09: 0 trades, $+0.00
+[08:42:32] Copy Vol Breakout (own cap) 2026-12-09: 0 trades, $+0.00
+[08:42:32] Copy ORB (shared cap) 2026-12-09: 0 trades, $+0.00
+[08:42:32] Copy NR7 (shared cap) 2026-12-09: 0 trades, $+0.00
+[08:42:32] Copy Vol Breakout (shared cap) 2026-12-09: 0 trades, $+0.00
+[08:42:32] Copies sharing one cap 2026-12-09: $+0.00 total
+===== Thu 12/10/2026 08:42:32 morning (GitHub) =====
+[08:42:33] Risk per trade today: $101.89 (compound sizing, factor 1.02)
+[08:42:33] ORB bot (orb_fvg, 1-min) | paper | broker orders: ON
+[08:42:33] Waiting 47 min for the open...
+[09:30:05] Morning run: taking entries until 11:35 ET; Alpaca holds stops/targets after that
+[09:30:09] SPY: NOT trading today - CPI
+[09:30:09] SPY: levels {'prior day high': 727.64, 'prior day low': 714.55, 'premarket high': 721.43, 'premarket low': 717.95}
+[09:30:09] QQQ: NOT trading today - CPI
+[09:30:09] QQQ: levels {'prior day high': 655.39, 'prior day low': 641.4}
+[09:30:09] NVDA: NOT trading today - CPI
+[09:30:09] NVDA: levels {'prior day high': 134.39, 'prior day low': 128.76, 'premarket high': 133.47, 'premarket low': 130.38}
+[09:30:09] TSLA: NOT trading today - CPI
+[09:30:09] TSLA: levels {'prior day high': 361.2, 'prior day low': 348.17, 'premarket high': 350.81, 'premarket low': 349.2}
+[09:30:09] AAPL: NOT trading today - CPI
+[09:30:09] AAPL: levels {'prior day high': 353.85, 'prior day low': 348.14, 'premarket high': 349.9, 'premarket low': 347.64}
+[11:35:12] SPY: news_day
+[11:35:12] QQQ: news_day
+[11:35:12] NVDA: news_day
+[11:35:12] TSLA: news_day
+[11:35:12] AAPL: news_day
+[11:35:12] Done for today.
+Dashboard: /home/runner/work/orb-bot/orb-bot/reports/dashboard.html

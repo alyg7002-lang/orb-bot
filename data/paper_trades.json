@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T15:50:08-05:00",
+ "generated": "2026-12-10T11:35:13-05:00",
  "trades": [
   {
    "id": 12827,
@@ -9356,7 +9356,7 @@
   "ORB": {
    "filtered": 27,
    "fvg_failed": 13,
-   "news_day": 26,
+   "news_day": 31,
    "no_breakout": 5,
    "no_data": 5,
    "no_fvg": 3,
@@ -9364,7 +9364,7 @@
    "traded": 38
   },
   "NR7": {
-   "news": 16,
+   "news": 21,
    "no_setup": 86,
    "traded": 23
   },
@@ -9374,7 +9374,7 @@
    "traded": 2
   },
   "Vol Breakout": {
-   "news": 16,
+   "news": 21,
    "no_setup": 24,
    "traded": 85
   }
