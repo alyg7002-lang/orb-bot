@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T11:35:13-05:00",
+ "generated": "2026-12-10T15:50:30-05:00",
  "trades": [
   {
    "id": 12827,
@@ -9370,7 +9370,7 @@
   },
   "RSI(2)": {
    "exited": 2,
-   "no_setup": 96,
+   "no_setup": 101,
    "traded": 2
   },
   "Vol Breakout": {
