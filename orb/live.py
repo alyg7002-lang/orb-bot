@@ -16,7 +16,7 @@ from __future__ import annotations
 
 import time as _time
 from dataclasses import replace
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, time as dtime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 from .config import Config
@@ -246,7 +246,7 @@ class LiveTrader:
                     self.tc.cancel_order_by_id(leg.id)
                 except Exception as e:                  # cancelling one bracket leg auto-cancels the other
                     say(f"{sym}: cancel of {leg.type.value} leg skipped ({e})")
-        for _ in range(15):                             # wait until no leg still holds the shares
+        for _ in range(30):                             # wait until no leg still holds the shares (12/11: 15 s wasn't enough)
             _time.sleep(1)
             o = self.tc.get_order_by_id(row["broker_order_id"], GetOrderByIdRequest(nested=True))
             legs = o.legs or []
@@ -262,7 +262,7 @@ class LiveTrader:
         except Exception:
             pass
         close_order = None
-        for attempt in range(3):
+        for attempt in range(5):
             try:
                 close_order = self.tc.close_position(sym)
                 break
@@ -394,6 +394,9 @@ class LiveTrader:
         flat = (close - timedelta(minutes=5)).time()
         self._reconcile_old()
         end = close + timedelta(minutes=1)
+        if until is not None and close.time() < dtime(15, 0):
+            say(f"Early close today ({close:%H:%M} ET): staying on until the close instead of stopping at {until:%H:%M}")
+            until = None                                 # no close-out run on half days, so this run flattens
         if until is not None:
             end = min(end, datetime.combine(self.today, until, ET))
             say(f"Morning run: taking entries until {end:%H:%M} ET; Alpaca holds stops/targets after that")

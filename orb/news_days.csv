@@ -143,4 +143,19 @@ date,symbol,event
 2026-12-04,ALL,Jobs report
 2026-12-09,ALL,FOMC decision
 2026-12-10,ALL,CPI
+2027-01-08,ALL,Jobs report
+2027-01-13,ALL,CPI
+2027-01-27,ALL,FOMC decision
+2027-02-05,ALL,Jobs report
+2027-02-11,ALL,CPI
+2027-03-05,ALL,Jobs report
+2027-03-10,ALL,CPI
+2027-03-17,ALL,FOMC decision
+2027-04-02,ALL,Jobs report
+2027-04-13,ALL,CPI
+2027-04-28,ALL,FOMC decision
+2027-05-07,ALL,Jobs report
+2027-05-12,ALL,CPI
+2027-06-09,ALL,FOMC decision
+# Calendar ends here. Add June 2027 jobs/CPI from bls.gov/schedule once posted. Sources: bls.gov/schedule/2027, federalreserve.gov (revised 2027 FOMC schedule, 11/12/2026).
 # AAPL's late-Oct/early-Nov 2026 date isn't confirmed yet: add "<day after>,AAPL,..." once Apple announces it.

@@ -7,6 +7,8 @@
 >
 > Your laptop doesn't need to be on. Alpaca keys live in **Settings → Secrets and variables → Actions** as `ALPACA_API_KEY` and `ALPACA_SECRET_KEY` (never in the code).
 > To run a job by hand: **Actions → ORB paper bot → Run workflow**. To pause the bot: **Actions → ORB paper bot → ⋯ → Disable workflow**.
+> **Half days** (early close, e.g. 12/24): the morning run stays on until the close and flattens at close − 5 min; there's no close-out run.
+> **Dashboard:** `python scripts/export_dashboard.py OUT_DIR` writes the trades (all bots + capped copies) and candles for the "Paper Trading Bots" page in Claude, refreshed by a Claude scheduled task after each run.
 > GitHub's scheduler often starts runs late (25 min on 10/21, 2h40m on 10/26), so each run has several backup triggers; the first one inside its time window runs and the rest skip. A morning run that starts after 11:20 ET is skipped for the day.
 
 Paper-trades your opening range breakout + retest strategy on SPY, QQQ, NVDA, TSLA and AAPL
