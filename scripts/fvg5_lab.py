@@ -20,12 +20,48 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from orb import config, fvg5, news
-from orb.data import fetch_range
+from orb.data import CACHE, fetch_bars, load_cache, save_cache
 from orb.sessions import split_days
 
 ET = ZoneInfo("America/New_York")
 A_START, B_START = date(2023, 10, 16), date(2025, 10, 17)
 FETCH_START = date(2023, 9, 1)
+
+
+def fetch_robust(cfg, start_day, end_day, say=print):
+    """1-min bars downloaded one month at a time, each month cached on its own and retried up to
+    8 times (Alpaca's data server dropped connections mid-download on 12/12). A rerun resumes."""
+    import time as _t
+    out = {}
+    chunk_dir = CACHE / "months"
+    chunk_dir.mkdir(parents=True, exist_ok=True)
+    for sym in cfg.symbols:
+        bars, m = [], date(start_day.year, start_day.month, 1)
+        while m <= end_day:
+            nxt = date(m.year + (m.month == 12), m.month % 12 + 1, 1)
+            last_full = nxt <= end_day                           # finished months are cached for good
+            path = chunk_dir / f"{sym}_1m_{m:%Y%m}.csv.gz"
+            got = load_cache(sym, 1, path) if (path.exists() and last_full) else None
+            if got is None:
+                a = datetime.combine(m, time(0), ET)
+                b = datetime.combine(min(nxt, end_day), time(0), ET)
+                for attempt in range(8):
+                    try:
+                        got = fetch_bars(cfg, [sym], a, b, cfg.backtest_feed, 1)[sym]
+                        break
+                    except Exception as e:
+                        wait = min(15 * 2 ** attempt, 180)
+                        say(f"  {sym} {m:%Y-%m}: download failed ({type(e).__name__}), retry {attempt + 1}/8 in {wait}s")
+                        _t.sleep(wait)
+                else:
+                    raise SystemExit(f"{sym} {m:%Y-%m}: Alpaca data server unreachable after 8 tries")
+                if last_full:
+                    save_cache(sym, 1, got, path)
+            bars += got
+            m = nxt
+        say(f"  {sym}: {len(bars):,} bars")
+        out[sym] = bars
+    return out
 
 
 def score(rs):
@@ -73,7 +109,7 @@ def main():
     cfg = config.load()
     end = datetime.now(ET).date()
     print(f"Loading 1-min bars {FETCH_START} to {end}...")
-    bars = fetch_range(cfg, FETCH_START, end, 1)
+    bars = fetch_robust(cfg, FETCH_START, end)
     news_tbl = news.load()
 
     trades = {"A": [], "B": []}
