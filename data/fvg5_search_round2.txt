@@ -1,0 +1,210 @@
+ORB 5-min FVG tweak search, round 2, run 2026-12-13 14:05 ET, 192 variants
+Pick on A (win >= 60%, avg R > 0, >= 30 trades); confirm once on B (win >= 60%, avg R > 0, >= 15 trades).
+
+variant                                                    | A: n    win%    avgR     PF    | B: n    win%    avgR     PF    | result
+engulf/stop=range_mid/T=0.5R/trend+spy+by10:30             |  146   71.9%   +0.105   1.46   |   86   64.0%   -0.036   0.89   | picked on A, failed B
+engulf/stop=range_mid/T=0.5R/BE@0.5R/trend+spy+by10:30     |  146   71.9%   +0.105   1.46   |   86   64.0%   -0.036   0.89   | picked on A, failed B
+engulf/stop=range_mid/T=0.5R/trend+spy+range<0.5atr        |  251   69.7%   +0.069   1.29   |  144   61.1%   -0.062   0.82   | picked on A, failed B
+engulf/stop=range_mid/T=0.5R/BE@0.5R/trend+spy+range<0.5at |  251   69.7%   +0.069   1.29   |  144   61.1%   -0.062   0.82   | picked on A, failed B
+engulf/stop=range_mid/T=0.5R/trend+spy                     |  252   69.4%   +0.064   1.26   |  144   61.1%   -0.062   0.82   | picked on A, failed B
+engulf/stop=range_mid/T=0.5R/BE@0.5R/trend+spy             |  252   69.4%   +0.064   1.26   |  144   61.1%   -0.062   0.82   | picked on A, failed B
+engulf/stop=range_mid/T=0.5R/trend+gap                     |  146   68.5%   +0.069   1.30   |   87   63.2%   -0.067   0.81   | picked on A, failed B
+engulf/stop=range_mid/T=0.5R/BE@0.5R/trend+gap             |  146   68.5%   +0.069   1.30   |   87   63.2%   -0.067   0.81   | picked on A, failed B
+engulf/stop=range_mid/T=0.5R/trend                         |  289   67.5%   +0.047   1.18   |  153   64.1%   -0.032   0.90   | picked on A, failed B
+engulf/stop=range_mid/T=0.5R/BE@0.5R/trend                 |  289   67.5%   +0.047   1.18   |  153   64.1%   -0.032   0.90   | picked on A, failed B
+engulf/stop=range/T=0.5R/trend+spy+by10:30                 |  143   66.4%   +0.076   1.33   |   85   55.3%   -0.115   0.67   | picked on A, failed B
+engulf/stop=range/T=0.5R/BE@0.5R/trend+spy+by10:30         |  143   66.4%   +0.076   1.33   |   85   55.3%   -0.115   0.67   | picked on A, failed B
+engulf/stop=range/T=0.5R/trend+spy+range<0.5atr            |  244   66.0%   +0.059   1.26   |  140   54.3%   -0.099   0.70   | picked on A, failed B
+engulf/stop=range/T=0.5R/BE@0.5R/trend+spy+range<0.5atr    |  244   66.0%   +0.059   1.26   |  140   54.3%   -0.099   0.70   | picked on A, failed B
+engulf/stop=range/T=0.5R/trend+spy                         |  245   65.7%   +0.054   1.23   |  140   54.3%   -0.099   0.70   | picked on A, failed B
+engulf/stop=range/T=0.5R/BE@0.5R/trend+spy                 |  245   65.7%   +0.054   1.23   |  140   54.3%   -0.099   0.70   | picked on A, failed B
+engulf/stop=range_mid/T=0.5R/spy                           |  400   64.8%   +0.024   1.09   |  228   63.6%   +0.034   1.13   | PASS
+engulf/stop=range_mid/T=0.5R/BE@0.5R/spy                   |  400   64.8%   +0.024   1.09   |  228   63.6%   +0.034   1.13   | PASS
+engulf/stop=range_mid/T=0.5R/range<0.5atr                  |  455   64.4%   +0.018   1.07   |  246   66.3%   +0.048   1.19   | PASS
+engulf/stop=range_mid/T=0.5R/BE@0.5R/range<0.5atr          |  455   64.4%   +0.018   1.07   |  246   66.3%   +0.048   1.19   | PASS
+engulf/stop=range_mid/T=0.75R/trend+spy+by10:30            |  144   63.9%   +0.137   1.48   |   85   52.9%   -0.100   0.77   | picked on A, failed B
+engulf/stop=range_mid/T=0.5R/none                          |  461   63.8%   +0.010   1.04   |  246   66.3%   +0.048   1.19   | PASS
+engulf/stop=range_mid/T=0.5R/BE@0.5R/none                  |  461   63.8%   +0.010   1.04   |  246   66.3%   +0.048   1.19   | PASS
+engulf/stop=range/T=0.5R/trend+gap                         |  143   63.6%   +0.055   1.24   |   84   57.1%   -0.077   0.76   | picked on A, failed B
+engulf/stop=range/T=0.5R/BE@0.5R/trend+gap                 |  143   63.6%   +0.055   1.24   |   84   57.1%   -0.077   0.76   | picked on A, failed B
+engulf/stop=range/T=0.5R/trend                             |  281   63.3%   +0.037   1.15   |  149   57.0%   -0.062   0.80   | picked on A, failed B
+engulf/stop=range/T=0.5R/BE@0.5R/trend                     |  281   63.3%   +0.037   1.15   |  149   57.0%   -0.062   0.80   | picked on A, failed B
+engulf/stop=range_mid/T=0.75R/trend+spy+range<0.5atr       |  248   62.5%   +0.088   1.30   |  140   52.9%   -0.086   0.79   | picked on A, failed B
+engulf/stop=range_mid/T=0.75R/trend+spy                    |  249   62.2%   +0.083   1.28   |  140   52.9%   -0.086   0.79   | picked on A, failed B
+engulf/stop=range/T=0.5R/spy                               |  392   61.2%   +0.017   1.07   |  225   56.9%   +0.016   1.07   | picked on A, failed B
+engulf/stop=range/T=0.5R/BE@0.5R/spy                       |  392   61.2%   +0.017   1.07   |  225   56.9%   +0.016   1.07   | picked on A, failed B
+engulf/stop=range/T=0.5R/range<0.5atr                      |  447   61.1%   +0.016   1.06   |  243   59.3%   +0.037   1.16   | picked on A, failed B
+engulf/stop=range/T=0.5R/BE@0.5R/range<0.5atr              |  447   61.1%   +0.016   1.06   |  243   59.3%   +0.037   1.16   | picked on A, failed B
+engulf/stop=range/T=0.5R/none                              |  453   60.5%   +0.010   1.04   |  243   59.3%   +0.037   1.16   | picked on A, failed B
+engulf/stop=range/T=0.5R/BE@0.5R/none                      |  453   60.5%   +0.010   1.04   |  243   59.3%   +0.037   1.16   | picked on A, failed B
+engulf/stop=range_mid/T=0.75R/trend+gap                    |  145   60.0%   +0.078   1.26   |   85   52.9%   -0.122   0.73   | picked on A, failed B
+engulf/stop=range_mid/T=0.75R/trend                        |  286   58.7%   +0.054   1.17   | (not checked)                  | 
+engulf/stop=range_mid/T=0.75R/spy                          |  392   58.7%   +0.052   1.17   | (not checked)                  | 
+engulf/stop=range/T=0.75R/trend+spy+by10:30                |  143   58.0%   +0.066   1.24   | (not checked)                  | 
+engulf/stop=range/T=0.75R/trend+spy+range<0.5atr           |  243   58.0%   +0.043   1.16   | (not checked)                  | 
+engulf/stop=range/T=0.75R/trend+spy                        |  244   57.8%   +0.039   1.14   | (not checked)                  | 
+engulf/stop=range_mid/T=0.75R/range<0.5atr                 |  448   57.4%   +0.040   1.12   | (not checked)                  | 
+engulf/stop=range_mid/T=1.0R/trend+spy+by10:30             |  144   56.9%   +0.119   1.35   | (not checked)                  | 
+engulf/stop=range_mid/T=1.0R/trend+spy+range<0.5atr        |  245   56.7%   +0.081   1.24   | (not checked)                  | 
+engulf/stop=range_mid/T=0.75R/none                         |  454   56.6%   +0.031   1.09   | (not checked)                  | 
+engulf/stop=range_mid/T=1.0R/trend+spy                     |  246   56.5%   +0.077   1.22   | (not checked)                  | 
+engulf/stop=range/T=0.75R/spy                              |  382   56.3%   +0.041   1.15   | (not checked)                  | 
+engulf/stop=range_mid/T=1.0R/trend+gap                     |  141   56.0%   +0.106   1.32   | (not checked)                  | 
+engulf/stop=range/T=0.75R/trend                            |  280   55.7%   +0.025   1.09   | (not checked)                  | 
+reclaim/stop=range/T=0.75R/trend+spy+by10:30               |  300   55.3%   +0.003   1.01   | (not checked)                  | 
+engulf/stop=range/T=0.75R/range<0.5atr                     |  434   55.3%   +0.035   1.13   | (not checked)                  | 
+engulf/stop=range_mid/T=1.0R/spy                           |  387   55.3%   +0.077   1.23   | (not checked)                  | 
+engulf/stop=range/T=1.0R/trend+spy+by10:30                 |  142   54.9%   +0.052   1.17   | (not checked)                  | 
+engulf/stop=range/T=0.75R/none                             |  440   54.8%   +0.028   1.10   | (not checked)                  | 
+engulf/stop=range/T=1.0R/trend+spy+range<0.5atr            |  241   54.8%   +0.030   1.10   | (not checked)                  | 
+engulf/stop=range/T=1.0R/trend+spy                         |  242   54.5%   +0.025   1.08   | (not checked)                  | 
+engulf/stop=range/T=1.0R/spy                               |  376   54.0%   +0.036   1.12   | (not checked)                  | 
+engulf/stop=range_mid/T=1.0R/trend                         |  282   53.9%   +0.060   1.17   | (not checked)                  | 
+engulf/stop=range/T=0.75R/trend+gap                        |  142   53.5%   +0.017   1.06   | (not checked)                  | 
+engulf/stop=range_mid/T=1.0R/range<0.5atr                  |  440   53.2%   +0.056   1.16   | (not checked)                  | 
+engulf/stop=range/T=1.0R/range<0.5atr                      |  427   53.2%   +0.038   1.13   | (not checked)                  | 
+engulf/stop=range/T=1.0R/trend                             |  277   53.1%   +0.022   1.07   | (not checked)                  | 
+engulf/stop=range_mid/T=0.75R/BE@0.5R/trend+spy+by10:30    |  144   52.8%   +0.114   1.49   | (not checked)                  | 
+engulf/stop=range/T=1.0R/none                              |  433   52.7%   +0.031   1.10   | (not checked)                  | 
+engulf/stop=range_mid/T=1.0R/none                          |  446   52.5%   +0.047   1.13   | (not checked)                  | 
+engulf/stop=range_mid/T=0.75R/BE@0.5R/trend+spy+range<0.5a |  248   51.6%   +0.072   1.30   | (not checked)                  | 
+engulf/stop=range/T=1.0R/trend+gap                         |  138   51.4%   +0.024   1.08   | (not checked)                  | 
+engulf/stop=range_mid/T=0.75R/BE@0.5R/trend+spy            |  249   51.4%   +0.068   1.28   | (not checked)                  | 
+reclaim/stop=range/T=1.0R/trend+spy+by10:30                |  295   50.8%   +0.002   1.00   | (not checked)                  | 
+engulf/stop=range/T=0.75R/BE@0.5R/trend+spy+range<0.5atr   |  243   49.4%   +0.046   1.20   | (not checked)                  | 
+engulf/stop=range/T=0.75R/BE@0.5R/trend+gap                |  142   49.3%   +0.051   1.22   | (not checked)                  | 
+engulf/stop=range/T=0.75R/BE@0.5R/trend+spy                |  244   49.2%   +0.041   1.18   | (not checked)                  | 
+engulf/stop=range_mid/T=0.75R/BE@0.5R/spy                  |  394   48.5%   +0.031   1.11   | (not checked)                  | 
+engulf/stop=range/T=0.75R/BE@0.5R/spy                      |  383   48.0%   +0.020   1.08   | (not checked)                  | 
+engulf/stop=range_mid/T=0.75R/BE@0.5R/trend                |  287   47.4%   +0.037   1.14   | (not checked)                  | 
+engulf/stop=range_mid/T=0.75R/BE@0.5R/trend+gap            |  146   47.3%   +0.045   1.19   | (not checked)                  | 
+engulf/stop=range_mid/T=0.75R/BE@0.5R/range<0.5atr         |  451   47.2%   +0.021   1.08   | (not checked)                  | 
+engulf/stop=range/T=0.75R/BE@0.5R/range<0.5atr             |  435   46.9%   +0.014   1.06   | (not checked)                  | 
+engulf/stop=range/T=0.75R/BE@0.5R/trend+spy+by10:30        |  143   46.9%   +0.060   1.26   | (not checked)                  | 
+engulf/stop=range/T=0.75R/BE@0.5R/trend                    |  280   46.8%   +0.022   1.09   | (not checked)                  | 
+engulf/stop=range_mid/T=0.75R/BE@0.5R/none                 |  457   46.6%   +0.012   1.04   | (not checked)                  | 
+engulf/stop=range/T=0.75R/BE@0.5R/none                     |  441   46.5%   +0.008   1.03   | (not checked)                  | 
+reclaim/stop=range/T=0.75R/BE@0.5R/trend+spy+range<0.5atr  |  452   46.2%   +0.001   1.00   | (not checked)                  | 
+engulf/stop=range_mid/T=1.0R/BE@0.5R/trend+spy+range<0.5at |  246   45.9%   +0.099   1.41   | (not checked)                  | 
+engulf/stop=range_mid/T=1.0R/BE@0.5R/trend+spy+by10:30     |  144   45.8%   +0.147   1.63   | (not checked)                  | 
+engulf/stop=range_mid/T=1.0R/BE@0.5R/trend+spy             |  247   45.7%   +0.095   1.38   | (not checked)                  | 
+engulf/stop=range/T=1.0R/BE@0.5R/trend+gap                 |  138   45.7%   +0.067   1.28   | (not checked)                  | 
+engulf/stop=range/T=1.0R/BE@0.5R/trend+spy+range<0.5atr    |  241   45.2%   +0.053   1.22   | (not checked)                  | 
+engulf/stop=range/T=1.0R/BE@0.5R/trend+spy                 |  242   45.0%   +0.049   1.20   | (not checked)                  | 
+engulf/stop=range_mid/T=1.0R/BE@0.5R/trend+gap             |  143   44.8%   +0.093   1.38   | (not checked)                  | 
+engulf/stop=range/T=1.0R/BE@0.5R/spy                       |  379   43.5%   +0.027   1.11   | (not checked)                  | 
+engulf/stop=range/T=1.0R/BE@0.5R/trend                     |  277   43.0%   +0.034   1.13   | (not checked)                  | 
+engulf/stop=range/T=1.0R/BE@0.5R/range<0.5atr              |  430   42.8%   +0.028   1.11   | (not checked)                  | 
+engulf/stop=range/T=1.0R/BE@0.5R/none                      |  436   42.4%   +0.021   1.08   | (not checked)                  | 
+engulf/stop=range/T=1.0R/BE@0.5R/trend+spy+by10:30         |  142   42.3%   +0.079   1.34   | (not checked)                  | 
+engulf/stop=range_mid/T=1.0R/BE@0.5R/trend                 |  284   42.3%   +0.065   1.25   | (not checked)                  | 
+engulf/stop=range_mid/T=1.0R/BE@0.5R/spy                   |  389   41.4%   +0.039   1.14   | (not checked)                  | 
+engulf/stop=range_mid/T=1.0R/BE@0.5R/range<0.5atr          |  443   39.5%   +0.026   1.09   | (not checked)                  | 
+engulf/stop=range_mid/T=1.0R/BE@0.5R/none                  |  449   39.0%   +0.016   1.06   | (not checked)                  | 
+reclaim/stop=range/T=0.75R/BE@0.5R/trend+spy+by10:30       |  300   45.7%   -0.001   1.00   | (not checked)                  | 
+reclaim/stop=range/T=1.0R/BE@0.5R/trend+spy+range<0.5atr   |  446   38.3%   -0.004   0.99   | (not checked)                  | 
+reclaim/stop=range/T=0.5R/trend+spy+range<0.5atr           |  470   62.1%   -0.004   0.98   | (not checked)                  | 
+reclaim/stop=range/T=0.5R/BE@0.5R/trend+spy+range<0.5atr   |  470   62.1%   -0.004   0.98   | (not checked)                  | 
+reclaim/stop=range/T=0.75R/trend+spy+range<0.5atr          |  449   55.5%   -0.004   0.99   | (not checked)                  | 
+reclaim/stop=range/T=0.5R/trend                            |  518   62.7%   -0.005   0.98   | (not checked)                  | 
+reclaim/stop=range/T=0.5R/BE@0.5R/trend                    |  518   62.7%   -0.005   0.98   | (not checked)                  | 
+reclaim/stop=range/T=0.75R/BE@0.5R/trend+spy               |  455   45.9%   -0.005   0.98   | (not checked)                  | 
+reclaim/stop=range_mid/T=1.0R/trend+spy+by10:30            |  304   50.3%   -0.006   0.99   | (not checked)                  | 
+reclaim/stop=range/T=0.75R/BE@0.5R/trend                   |  501   45.7%   -0.007   0.98   | (not checked)                  | 
+reclaim/stop=range/T=1.0R/trend+spy+range<0.5atr           |  439   50.6%   -0.009   0.98   | (not checked)                  | 
+reclaim/stop=range/T=1.0R/BE@0.5R/trend+spy                |  449   38.1%   -0.009   0.97   | (not checked)                  | 
+reclaim/stop=range/T=0.5R/trend+spy                        |  473   61.7%   -0.009   0.97   | (not checked)                  | 
+reclaim/stop=range/T=0.5R/BE@0.5R/trend+spy                |  473   61.7%   -0.009   0.97   | (not checked)                  | 
+reclaim/stop=range/T=0.75R/trend+spy                       |  452   55.1%   -0.010   0.97   | (not checked)                  | 
+reclaim/stop=range/T=1.0R/BE@0.5R/trend+spy+by10:30        |  296   36.5%   -0.011   0.96   | (not checked)                  | 
+reclaim/stop=range_mid/T=1.0R/BE@0.5R/trend+spy+by10:30    |  303   36.3%   -0.013   0.96   | (not checked)                  | 
+reclaim/stop=range/T=1.0R/trend+spy                        |  442   50.2%   -0.014   0.96   | (not checked)                  | 
+reclaim/stop=range/T=1.0R/BE@0.5R/trend                    |  491   37.9%   -0.014   0.95   | (not checked)                  | 
+reclaim/stop=range/T=0.75R/trend                           |  494   54.9%   -0.015   0.96   | (not checked)                  | 
+reclaim/stop=range/T=1.0R/trend                            |  479   50.3%   -0.016   0.96   | (not checked)                  | 
+reclaim/stop=range_mid/T=0.75R/trend+spy+range<0.5atr      |  478   56.1%   -0.019   0.95   | (not checked)                  | 
+reclaim/stop=range/T=0.5R/trend+spy+by10:30                |  304   61.5%   -0.019   0.94   | (not checked)                  | 
+reclaim/stop=range/T=0.5R/BE@0.5R/trend+spy+by10:30        |  304   61.5%   -0.019   0.94   | (not checked)                  | 
+reclaim/stop=range/T=1.0R/range<0.5atr                     |  771   49.8%   -0.019   0.95   | (not checked)                  | 
+reclaim/stop=range/T=1.0R/spy                              |  717   49.7%   -0.020   0.95   | (not checked)                  | 
+reclaim/stop=range_mid/T=0.75R/trend                       |  527   56.2%   -0.020   0.95   | (not checked)                  | 
+reclaim/stop=range_mid/T=1.0R/trend                        |  512   50.6%   -0.022   0.95   | (not checked)                  | 
+reclaim/stop=range_mid/T=1.0R/trend+spy+range<0.5atr       |  463   50.8%   -0.023   0.95   | (not checked)                  | 
+reclaim/stop=range_mid/T=1.0R/trend+gap                    |  252   50.8%   -0.024   0.95   | (not checked)                  | 
+reclaim/stop=range_mid/T=0.75R/trend+spy                   |  481   55.7%   -0.024   0.94   | (not checked)                  | 
+reclaim/stop=range/T=1.0R/none                             |  779   49.7%   -0.025   0.93   | (not checked)                  | 
+reclaim/stop=range/T=0.75R/spy                             |  733   52.8%   -0.027   0.92   | (not checked)                  | 
+reclaim/stop=range/T=0.75R/range<0.5atr                    |  795   53.1%   -0.027   0.92   | (not checked)                  | 
+reclaim/stop=range_mid/T=1.0R/range<0.5atr                 |  829   49.8%   -0.028   0.94   | (not checked)                  | 
+reclaim/stop=range/T=0.5R/range<0.5atr                     |  841   60.5%   -0.028   0.91   | (not checked)                  | 
+reclaim/stop=range/T=0.5R/BE@0.5R/range<0.5atr             |  841   60.5%   -0.028   0.91   | (not checked)                  | 
+reclaim/stop=range_mid/T=1.0R/trend+spy                    |  466   50.4%   -0.029   0.94   | (not checked)                  | 
+reclaim/stop=range_mid/T=1.0R/BE@0.5R/trend+spy+range<0.5a |  469   36.9%   -0.030   0.91   | (not checked)                  | 
+reclaim/stop=range/T=0.5R/trend+gap                        |  255   61.2%   -0.032   0.90   | (not checked)                  | 
+reclaim/stop=range/T=0.5R/BE@0.5R/trend+gap                |  255   61.2%   -0.032   0.90   | (not checked)                  | 
+reclaim/stop=range/T=0.75R/none                            |  803   52.9%   -0.032   0.91   | (not checked)                  | 
+reclaim/stop=range_mid/T=0.75R/trend+spy+by10:30           |  308   55.2%   -0.032   0.92   | (not checked)                  | 
+reclaim/stop=range/T=1.0R/BE@0.5R/range<0.5atr             |  789   38.4%   -0.032   0.90   | (not checked)                  | 
+reclaim/stop=range/T=0.5R/none                             |  849   60.3%   -0.033   0.89   | (not checked)                  | 
+reclaim/stop=range/T=0.5R/BE@0.5R/none                     |  849   60.3%   -0.033   0.89   | (not checked)                  | 
+reclaim/stop=range/T=0.75R/BE@0.5R/range<0.5atr            |  808   44.6%   -0.035   0.89   | (not checked)                  | 
+reclaim/stop=range/T=1.0R/BE@0.5R/spy                      |  728   38.7%   -0.035   0.89   | (not checked)                  | 
+reclaim/stop=range_mid/T=1.0R/BE@0.5R/trend+spy            |  472   36.7%   -0.035   0.90   | (not checked)                  | 
+reclaim/stop=range_mid/T=1.0R/none                         |  838   49.5%   -0.036   0.92   | (not checked)                  | 
+reclaim/stop=range/T=1.0R/BE@0.5R/none                     |  797   38.4%   -0.038   0.88   | (not checked)                  | 
+reclaim/stop=range/T=0.75R/BE@0.5R/spy                     |  741   44.7%   -0.039   0.88   | (not checked)                  | 
+reclaim/stop=range/T=0.75R/BE@0.5R/none                    |  816   44.5%   -0.040   0.87   | (not checked)                  | 
+reclaim/stop=range_mid/T=1.0R/spy                          |  759   49.4%   -0.040   0.91   | (not checked)                  | 
+reclaim/stop=range/T=0.5R/spy                              |  772   59.2%   -0.041   0.87   | (not checked)                  | 
+reclaim/stop=range/T=0.5R/BE@0.5R/spy                      |  772   59.2%   -0.041   0.87   | (not checked)                  | 
+reclaim/stop=range_mid/T=0.75R/BE@0.5R/trend+spy+by10:30   |  306   43.8%   -0.041   0.88   | (not checked)                  | 
+reclaim/stop=range_mid/T=1.0R/BE@0.5R/trend                |  519   36.2%   -0.041   0.88   | (not checked)                  | 
+reclaim/stop=range_mid/T=0.75R/range<0.5atr                |  850   54.6%   -0.044   0.89   | (not checked)                  | 
+reclaim/stop=range_mid/T=0.5R/trend+spy+by10:30            |  309   63.1%   -0.045   0.87   | (not checked)                  | 
+reclaim/stop=range_mid/T=0.5R/BE@0.5R/trend+spy+by10:30    |  309   63.1%   -0.045   0.87   | (not checked)                  | 
+reclaim/stop=range_mid/T=1.0R/BE@0.5R/range<0.5atr         |  848   36.2%   -0.045   0.87   | (not checked)                  | 
+reclaim/stop=range_mid/T=0.75R/BE@0.5R/trend+spy+range<0.5 |  480   43.8%   -0.046   0.87   | (not checked)                  | 
+reclaim/stop=range_mid/T=0.5R/trend+spy+range<0.5atr       |  486   62.6%   -0.048   0.86   | (not checked)                  | 
+reclaim/stop=range_mid/T=0.5R/BE@0.5R/trend+spy+range<0.5a |  486   62.6%   -0.048   0.86   | (not checked)                  | 
+reclaim/stop=range/T=0.75R/BE@0.5R/trend+gap               |  247   42.9%   -0.049   0.84   | (not checked)                  | 
+reclaim/stop=range_mid/T=0.75R/none                        |  859   54.4%   -0.050   0.88   | (not checked)                  | 
+reclaim/stop=range_mid/T=0.75R/trend+gap                   |  256   55.1%   -0.050   0.88   | (not checked)                  | 
+reclaim/stop=range_mid/T=0.75R/BE@0.5R/trend+spy           |  483   43.5%   -0.051   0.85   | (not checked)                  | 
+reclaim/stop=range_mid/T=1.0R/BE@0.5R/none                 |  857   35.9%   -0.052   0.85   | (not checked)                  | 
+reclaim/stop=range_mid/T=0.5R/trend+spy                    |  489   62.2%   -0.053   0.85   | (not checked)                  | 
+reclaim/stop=range_mid/T=0.5R/BE@0.5R/trend+spy            |  489   62.2%   -0.053   0.85   | (not checked)                  | 
+reclaim/stop=range_mid/T=0.75R/BE@0.5R/trend               |  529   43.5%   -0.053   0.85   | (not checked)                  | 
+reclaim/stop=range_mid/T=0.75R/spy                         |  776   53.7%   -0.055   0.87   | (not checked)                  | 
+reclaim/stop=range_mid/T=0.5R/range<0.5atr                 |  867   62.1%   -0.055   0.84   | (not checked)                  | 
+reclaim/stop=range_mid/T=0.5R/BE@0.5R/range<0.5atr         |  867   62.1%   -0.055   0.84   | (not checked)                  | 
+reclaim/stop=range_mid/T=0.5R/trend                        |  532   62.2%   -0.055   0.84   | (not checked)                  | 
+reclaim/stop=range_mid/T=0.5R/BE@0.5R/trend                |  532   62.2%   -0.055   0.84   | (not checked)                  | 
+reclaim/stop=range_mid/T=1.0R/BE@0.5R/spy                  |  772   35.6%   -0.056   0.84   | (not checked)                  | 
+reclaim/stop=range_mid/T=0.75R/BE@0.5R/range<0.5atr        |  859   43.7%   -0.057   0.84   | (not checked)                  | 
+reclaim/stop=range/T=1.0R/BE@0.5R/trend+gap                |  243   35.4%   -0.058   0.82   | (not checked)                  | 
+reclaim/stop=range/T=1.0R/trend+gap                        |  236   48.3%   -0.059   0.85   | (not checked)                  | 
+reclaim/stop=range_mid/T=0.5R/none                         |  876   61.8%   -0.060   0.83   | (not checked)                  | 
+reclaim/stop=range_mid/T=0.5R/BE@0.5R/none                 |  876   61.8%   -0.060   0.83   | (not checked)                  | 
+reclaim/stop=range_mid/T=0.75R/BE@0.5R/none                |  868   43.3%   -0.063   0.82   | (not checked)                  | 
+reclaim/stop=range_mid/T=0.5R/spy                          |  798   61.4%   -0.063   0.82   | (not checked)                  | 
+reclaim/stop=range_mid/T=0.5R/BE@0.5R/spy                  |  798   61.4%   -0.063   0.82   | (not checked)                  | 
+reclaim/stop=range/T=0.75R/trend+gap                       |  242   52.5%   -0.064   0.83   | (not checked)                  | 
+reclaim/stop=range_mid/T=0.75R/BE@0.5R/spy                 |  783   42.9%   -0.066   0.81   | (not checked)                  | 
+reclaim/stop=range_mid/T=1.0R/BE@0.5R/trend+gap            |  253   35.2%   -0.076   0.80   | (not checked)                  | 
+reclaim/stop=range_mid/T=0.5R/trend+gap                    |  261   59.8%   -0.095   0.74   | (not checked)                  | 
+reclaim/stop=range_mid/T=0.5R/BE@0.5R/trend+gap            |  261   59.8%   -0.095   0.74   | (not checked)                  | 
+reclaim/stop=range_mid/T=0.75R/BE@0.5R/trend+gap           |  255   40.8%   -0.097   0.74   | (not checked)                  | 
+
+PASSED (picked on A and confirmed on B): 6
+  engulf/stop=range_mid/T=0.5R/spy: {"entry_mode": "engulf", "stop_mode": "range_mid", "target_r": 0.5, "require_overlap": false, "be_at_r": null, "spy_filter": true}
+    exits A {'stop': 103, 'target': 232, '2h_profit': 28, '2h_breakeven': 33, 'time': 4} | B {'target': 132, 'stop': 58, '2h_breakeven': 22, '2h_profit': 13, 'time': 3}
+  engulf/stop=range_mid/T=0.5R/BE@0.5R/spy: {"entry_mode": "engulf", "stop_mode": "range_mid", "target_r": 0.5, "require_overlap": false, "be_at_r": 0.5, "spy_filter": true}
+    exits A {'stop': 103, 'target': 232, '2h_profit': 28, '2h_breakeven': 33, 'time': 4} | B {'target': 132, 'stop': 58, '2h_breakeven': 22, '2h_profit': 13, 'time': 3}
+  engulf/stop=range_mid/T=0.5R/range<0.5atr: {"entry_mode": "engulf", "stop_mode": "range_mid", "target_r": 0.5, "require_overlap": false, "be_at_r": null, "max_range_atr": 0.5}
+    exits A {'stop': 121, 'target': 268, '2h_profit': 26, '2h_breakeven': 36, 'time': 4} | B {'target': 148, 'stop': 62, '2h_breakeven': 18, '2h_profit': 15, 'time': 3}
+  engulf/stop=range_mid/T=0.5R/BE@0.5R/range<0.5atr: {"entry_mode": "engulf", "stop_mode": "range_mid", "target_r": 0.5, "require_overlap": false, "be_at_r": 0.5, "max_range_atr": 0.5}
+    exits A {'stop': 121, 'target': 268, '2h_profit': 26, '2h_breakeven': 36, 'time': 4} | B {'target': 148, 'stop': 62, '2h_breakeven': 18, '2h_profit': 15, 'time': 3}
+  engulf/stop=range_mid/T=0.5R/none: {"entry_mode": "engulf", "stop_mode": "range_mid", "target_r": 0.5, "require_overlap": false, "be_at_r": null}
+    exits A {'stop': 125, 'target': 269, '2h_profit': 26, '2h_breakeven': 37, 'time': 4} | B {'target': 148, 'stop': 62, '2h_breakeven': 18, '2h_profit': 15, 'time': 3}
+  engulf/stop=range_mid/T=0.5R/BE@0.5R/none: {"entry_mode": "engulf", "stop_mode": "range_mid", "target_r": 0.5, "require_overlap": false, "be_at_r": 0.5}
+    exits A {'stop': 125, 'target': 269, '2h_profit': 26, '2h_breakeven': 37, 'time': 4} | B {'target': 148, 'stop': 62, '2h_breakeven': 18, '2h_profit': 15, 'time': 3}
