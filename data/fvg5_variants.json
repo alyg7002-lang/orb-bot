@@ -1,1924 +1,2236 @@
 {
-"round": 1,
+"round": 2,
 "variants": [
 {
-"name": "engulf/stop=breakout/T=0.75R/overlap=on",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "breakout",
-"target_r": 0.75,
-"require_overlap": true
-}
-},
-{
-"name": "engulf/stop=breakout/T=0.75R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "breakout",
-"target_r": 0.75,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "engulf/stop=breakout/T=0.75R/overlap=off",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "breakout",
-"target_r": 0.75,
-"require_overlap": false
-}
-},
-{
-"name": "engulf/stop=breakout/T=0.75R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "breakout",
-"target_r": 0.75,
-"require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "engulf/stop=breakout/T=1.0R/overlap=on",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "breakout",
-"target_r": 1.0,
-"require_overlap": true
-}
-},
-{
-"name": "engulf/stop=breakout/T=1.0R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "breakout",
-"target_r": 1.0,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "engulf/stop=breakout/T=1.0R/overlap=off",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "breakout",
-"target_r": 1.0,
-"require_overlap": false
-}
-},
-{
-"name": "engulf/stop=breakout/T=1.0R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "breakout",
-"target_r": 1.0,
-"require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "engulf/stop=breakout/T=1.5R/overlap=on",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "breakout",
-"target_r": 1.5,
-"require_overlap": true
-}
-},
-{
-"name": "engulf/stop=breakout/T=1.5R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "breakout",
-"target_r": 1.5,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "engulf/stop=breakout/T=1.5R/overlap=off",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "breakout",
-"target_r": 1.5,
-"require_overlap": false
-}
-},
-{
-"name": "engulf/stop=breakout/T=1.5R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "breakout",
-"target_r": 1.5,
-"require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "engulf/stop=breakout/T=2.0R/overlap=on",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "breakout",
-"target_r": 2.0,
-"require_overlap": true
-}
-},
-{
-"name": "engulf/stop=breakout/T=2.0R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "breakout",
-"target_r": 2.0,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "engulf/stop=breakout/T=2.0R/overlap=off",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "breakout",
-"target_r": 2.0,
-"require_overlap": false
-}
-},
-{
-"name": "engulf/stop=breakout/T=2.0R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "breakout",
-"target_r": 2.0,
-"require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "engulf/stop=fvg/T=0.75R/overlap=on",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "fvg",
-"target_r": 0.75,
-"require_overlap": true
-}
-},
-{
-"name": "engulf/stop=fvg/T=0.75R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "fvg",
-"target_r": 0.75,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "engulf/stop=fvg/T=0.75R/overlap=off",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "fvg",
-"target_r": 0.75,
-"require_overlap": false
-}
-},
-{
-"name": "engulf/stop=fvg/T=0.75R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "fvg",
-"target_r": 0.75,
-"require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "engulf/stop=fvg/T=1.0R/overlap=on",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "fvg",
-"target_r": 1.0,
-"require_overlap": true
-}
-},
-{
-"name": "engulf/stop=fvg/T=1.0R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "fvg",
-"target_r": 1.0,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "engulf/stop=fvg/T=1.0R/overlap=off",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "fvg",
-"target_r": 1.0,
-"require_overlap": false
-}
-},
-{
-"name": "engulf/stop=fvg/T=1.0R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "fvg",
-"target_r": 1.0,
-"require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "engulf/stop=fvg/T=1.5R/overlap=on",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "fvg",
-"target_r": 1.5,
-"require_overlap": true
-}
-},
-{
-"name": "engulf/stop=fvg/T=1.5R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "fvg",
-"target_r": 1.5,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "engulf/stop=fvg/T=1.5R/overlap=off",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "fvg",
-"target_r": 1.5,
-"require_overlap": false
-}
-},
-{
-"name": "engulf/stop=fvg/T=1.5R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "fvg",
-"target_r": 1.5,
-"require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "engulf/stop=fvg/T=2.0R/overlap=on",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "fvg",
-"target_r": 2.0,
-"require_overlap": true
-}
-},
-{
-"name": "engulf/stop=fvg/T=2.0R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "fvg",
-"target_r": 2.0,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "engulf/stop=fvg/T=2.0R/overlap=off",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "fvg",
-"target_r": 2.0,
-"require_overlap": false
-}
-},
-{
-"name": "engulf/stop=fvg/T=2.0R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "fvg",
-"target_r": 2.0,
-"require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "engulf/stop=range_mid/T=0.75R/overlap=on",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "range_mid",
-"target_r": 0.75,
-"require_overlap": true
-}
-},
-{
-"name": "engulf/stop=range_mid/T=0.75R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "range_mid",
-"target_r": 0.75,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "engulf/stop=range_mid/T=0.75R/overlap=off",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "range_mid",
-"target_r": 0.75,
-"require_overlap": false
-}
-},
-{
-"name": "engulf/stop=range_mid/T=0.75R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "range_mid",
-"target_r": 0.75,
-"require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "engulf/stop=range_mid/T=1.0R/overlap=on",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "range_mid",
-"target_r": 1.0,
-"require_overlap": true
-}
-},
-{
-"name": "engulf/stop=range_mid/T=1.0R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "range_mid",
-"target_r": 1.0,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "engulf/stop=range_mid/T=1.0R/overlap=off",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "range_mid",
-"target_r": 1.0,
-"require_overlap": false
-}
-},
-{
-"name": "engulf/stop=range_mid/T=1.0R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "range_mid",
-"target_r": 1.0,
-"require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "engulf/stop=range_mid/T=1.5R/overlap=on",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "range_mid",
-"target_r": 1.5,
-"require_overlap": true
-}
-},
-{
-"name": "engulf/stop=range_mid/T=1.5R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "range_mid",
-"target_r": 1.5,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "engulf/stop=range_mid/T=1.5R/overlap=off",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "range_mid",
-"target_r": 1.5,
-"require_overlap": false
-}
-},
-{
-"name": "engulf/stop=range_mid/T=1.5R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "range_mid",
-"target_r": 1.5,
-"require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "engulf/stop=range_mid/T=2.0R/overlap=on",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "range_mid",
-"target_r": 2.0,
-"require_overlap": true
-}
-},
-{
-"name": "engulf/stop=range_mid/T=2.0R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "range_mid",
-"target_r": 2.0,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "engulf/stop=range_mid/T=2.0R/overlap=off",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "range_mid",
-"target_r": 2.0,
-"require_overlap": false
-}
-},
-{
-"name": "engulf/stop=range_mid/T=2.0R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "range_mid",
-"target_r": 2.0,
-"require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "engulf/stop=range/T=0.75R/overlap=on",
+"name": "engulf/stop=range/T=0.5R/none",
 "params": {
 "entry_mode": "engulf",
 "stop_mode": "range",
-"target_r": 0.75,
-"require_overlap": true
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": null
 }
 },
 {
-"name": "engulf/stop=range/T=0.75R/overlap=on/drive+vwap",
+"name": "engulf/stop=range/T=0.5R/trend",
 "params": {
 "entry_mode": "engulf",
 "stop_mode": "range",
-"target_r": 0.75,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true
 }
 },
 {
-"name": "engulf/stop=range/T=0.75R/overlap=off",
+"name": "engulf/stop=range/T=0.5R/spy",
 "params": {
 "entry_mode": "engulf",
 "stop_mode": "range",
-"target_r": 0.75,
-"require_overlap": false
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": null,
+"spy_filter": true
 }
 },
 {
-"name": "engulf/stop=range/T=0.75R/overlap=off/drive+vwap",
+"name": "engulf/stop=range/T=0.5R/trend+spy",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"spy_filter": true
+}
+},
+{
+"name": "engulf/stop=range/T=0.5R/range<0.5atr",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": null,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "engulf/stop=range/T=0.5R/trend+spy+range<0.5atr",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"spy_filter": true,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "engulf/stop=range/T=0.5R/trend+gap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"gap_filter": true
+}
+},
+{
+"name": "engulf/stop=range/T=0.5R/trend+spy+by10:30",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"spy_filter": true,
+"entry_cutoff": "10:30"
+}
+},
+{
+"name": "engulf/stop=range/T=0.5R/BE@0.5R/none",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": 0.5
+}
+},
+{
+"name": "engulf/stop=range/T=0.5R/BE@0.5R/trend",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true
+}
+},
+{
+"name": "engulf/stop=range/T=0.5R/BE@0.5R/spy",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": 0.5,
+"spy_filter": true
+}
+},
+{
+"name": "engulf/stop=range/T=0.5R/BE@0.5R/trend+spy",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"spy_filter": true
+}
+},
+{
+"name": "engulf/stop=range/T=0.5R/BE@0.5R/range<0.5atr",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": 0.5,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "engulf/stop=range/T=0.5R/BE@0.5R/trend+spy+range<0.5atr",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"spy_filter": true,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "engulf/stop=range/T=0.5R/BE@0.5R/trend+gap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"gap_filter": true
+}
+},
+{
+"name": "engulf/stop=range/T=0.5R/BE@0.5R/trend+spy+by10:30",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"spy_filter": true,
+"entry_cutoff": "10:30"
+}
+},
+{
+"name": "engulf/stop=range/T=0.75R/none",
 "params": {
 "entry_mode": "engulf",
 "stop_mode": "range",
 "target_r": 0.75,
 "require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
+"be_at_r": null
 }
 },
 {
-"name": "engulf/stop=range/T=1.0R/overlap=on",
+"name": "engulf/stop=range/T=0.75R/trend",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true
+}
+},
+{
+"name": "engulf/stop=range/T=0.75R/spy",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": null,
+"spy_filter": true
+}
+},
+{
+"name": "engulf/stop=range/T=0.75R/trend+spy",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"spy_filter": true
+}
+},
+{
+"name": "engulf/stop=range/T=0.75R/range<0.5atr",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": null,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "engulf/stop=range/T=0.75R/trend+spy+range<0.5atr",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"spy_filter": true,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "engulf/stop=range/T=0.75R/trend+gap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"gap_filter": true
+}
+},
+{
+"name": "engulf/stop=range/T=0.75R/trend+spy+by10:30",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"spy_filter": true,
+"entry_cutoff": "10:30"
+}
+},
+{
+"name": "engulf/stop=range/T=0.75R/BE@0.5R/none",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": 0.5
+}
+},
+{
+"name": "engulf/stop=range/T=0.75R/BE@0.5R/trend",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true
+}
+},
+{
+"name": "engulf/stop=range/T=0.75R/BE@0.5R/spy",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": 0.5,
+"spy_filter": true
+}
+},
+{
+"name": "engulf/stop=range/T=0.75R/BE@0.5R/trend+spy",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"spy_filter": true
+}
+},
+{
+"name": "engulf/stop=range/T=0.75R/BE@0.5R/range<0.5atr",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": 0.5,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "engulf/stop=range/T=0.75R/BE@0.5R/trend+spy+range<0.5atr",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"spy_filter": true,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "engulf/stop=range/T=0.75R/BE@0.5R/trend+gap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"gap_filter": true
+}
+},
+{
+"name": "engulf/stop=range/T=0.75R/BE@0.5R/trend+spy+by10:30",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"spy_filter": true,
+"entry_cutoff": "10:30"
+}
+},
+{
+"name": "engulf/stop=range/T=1.0R/none",
 "params": {
 "entry_mode": "engulf",
 "stop_mode": "range",
 "target_r": 1.0,
-"require_overlap": true
+"require_overlap": false,
+"be_at_r": null
 }
 },
 {
-"name": "engulf/stop=range/T=1.0R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "range",
-"target_r": 1.0,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "engulf/stop=range/T=1.0R/overlap=off",
-"params": {
-"entry_mode": "engulf",
-"stop_mode": "range",
-"target_r": 1.0,
-"require_overlap": false
-}
-},
-{
-"name": "engulf/stop=range/T=1.0R/overlap=off/drive+vwap",
+"name": "engulf/stop=range/T=1.0R/trend",
 "params": {
 "entry_mode": "engulf",
 "stop_mode": "range",
 "target_r": 1.0,
 "require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
+"be_at_r": null,
+"trend_filter": true
 }
 },
 {
-"name": "engulf/stop=range/T=1.5R/overlap=on",
+"name": "engulf/stop=range/T=1.0R/spy",
 "params": {
 "entry_mode": "engulf",
 "stop_mode": "range",
-"target_r": 1.5,
-"require_overlap": true
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": null,
+"spy_filter": true
 }
 },
 {
-"name": "engulf/stop=range/T=1.5R/overlap=on/drive+vwap",
+"name": "engulf/stop=range/T=1.0R/trend+spy",
 "params": {
 "entry_mode": "engulf",
 "stop_mode": "range",
-"target_r": 1.5,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"spy_filter": true
 }
 },
 {
-"name": "engulf/stop=range/T=1.5R/overlap=off",
+"name": "engulf/stop=range/T=1.0R/range<0.5atr",
 "params": {
 "entry_mode": "engulf",
 "stop_mode": "range",
-"target_r": 1.5,
-"require_overlap": false
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": null,
+"max_range_atr": 0.5
 }
 },
 {
-"name": "engulf/stop=range/T=1.5R/overlap=off/drive+vwap",
+"name": "engulf/stop=range/T=1.0R/trend+spy+range<0.5atr",
 "params": {
 "entry_mode": "engulf",
 "stop_mode": "range",
-"target_r": 1.5,
+"target_r": 1.0,
 "require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
+"be_at_r": null,
+"trend_filter": true,
+"spy_filter": true,
+"max_range_atr": 0.5
 }
 },
 {
-"name": "engulf/stop=range/T=2.0R/overlap=on",
+"name": "engulf/stop=range/T=1.0R/trend+gap",
 "params": {
 "entry_mode": "engulf",
 "stop_mode": "range",
-"target_r": 2.0,
-"require_overlap": true
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"gap_filter": true
 }
 },
 {
-"name": "engulf/stop=range/T=2.0R/overlap=on/drive+vwap",
+"name": "engulf/stop=range/T=1.0R/trend+spy+by10:30",
 "params": {
 "entry_mode": "engulf",
 "stop_mode": "range",
-"target_r": 2.0,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"spy_filter": true,
+"entry_cutoff": "10:30"
 }
 },
 {
-"name": "engulf/stop=range/T=2.0R/overlap=off",
+"name": "engulf/stop=range/T=1.0R/BE@0.5R/none",
 "params": {
 "entry_mode": "engulf",
 "stop_mode": "range",
-"target_r": 2.0,
-"require_overlap": false
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": 0.5
 }
 },
 {
-"name": "engulf/stop=range/T=2.0R/overlap=off/drive+vwap",
+"name": "engulf/stop=range/T=1.0R/BE@0.5R/trend",
 "params": {
 "entry_mode": "engulf",
 "stop_mode": "range",
-"target_r": 2.0,
-"require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "close_beyond/stop=breakout/T=0.75R/overlap=on",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "breakout",
-"target_r": 0.75,
-"require_overlap": true
-}
-},
-{
-"name": "close_beyond/stop=breakout/T=0.75R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "breakout",
-"target_r": 0.75,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "close_beyond/stop=breakout/T=0.75R/overlap=off",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "breakout",
-"target_r": 0.75,
-"require_overlap": false
-}
-},
-{
-"name": "close_beyond/stop=breakout/T=0.75R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "breakout",
-"target_r": 0.75,
-"require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "close_beyond/stop=breakout/T=1.0R/overlap=on",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "breakout",
-"target_r": 1.0,
-"require_overlap": true
-}
-},
-{
-"name": "close_beyond/stop=breakout/T=1.0R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "breakout",
-"target_r": 1.0,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "close_beyond/stop=breakout/T=1.0R/overlap=off",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "breakout",
-"target_r": 1.0,
-"require_overlap": false
-}
-},
-{
-"name": "close_beyond/stop=breakout/T=1.0R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "breakout",
 "target_r": 1.0,
 "require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
+"be_at_r": 0.5,
+"trend_filter": true
 }
 },
 {
-"name": "close_beyond/stop=breakout/T=1.5R/overlap=on",
+"name": "engulf/stop=range/T=1.0R/BE@0.5R/spy",
 "params": {
-"entry_mode": "close_beyond",
-"stop_mode": "breakout",
-"target_r": 1.5,
-"require_overlap": true
-}
-},
-{
-"name": "close_beyond/stop=breakout/T=1.5R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "breakout",
-"target_r": 1.5,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "close_beyond/stop=breakout/T=1.5R/overlap=off",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "breakout",
-"target_r": 1.5,
-"require_overlap": false
-}
-},
-{
-"name": "close_beyond/stop=breakout/T=1.5R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "breakout",
-"target_r": 1.5,
-"require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "close_beyond/stop=breakout/T=2.0R/overlap=on",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "breakout",
-"target_r": 2.0,
-"require_overlap": true
-}
-},
-{
-"name": "close_beyond/stop=breakout/T=2.0R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "breakout",
-"target_r": 2.0,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "close_beyond/stop=breakout/T=2.0R/overlap=off",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "breakout",
-"target_r": 2.0,
-"require_overlap": false
-}
-},
-{
-"name": "close_beyond/stop=breakout/T=2.0R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "breakout",
-"target_r": 2.0,
-"require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "close_beyond/stop=fvg/T=0.75R/overlap=on",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "fvg",
-"target_r": 0.75,
-"require_overlap": true
-}
-},
-{
-"name": "close_beyond/stop=fvg/T=0.75R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "fvg",
-"target_r": 0.75,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "close_beyond/stop=fvg/T=0.75R/overlap=off",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "fvg",
-"target_r": 0.75,
-"require_overlap": false
-}
-},
-{
-"name": "close_beyond/stop=fvg/T=0.75R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "fvg",
-"target_r": 0.75,
-"require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "close_beyond/stop=fvg/T=1.0R/overlap=on",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "fvg",
-"target_r": 1.0,
-"require_overlap": true
-}
-},
-{
-"name": "close_beyond/stop=fvg/T=1.0R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "fvg",
-"target_r": 1.0,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "close_beyond/stop=fvg/T=1.0R/overlap=off",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "fvg",
-"target_r": 1.0,
-"require_overlap": false
-}
-},
-{
-"name": "close_beyond/stop=fvg/T=1.0R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "fvg",
-"target_r": 1.0,
-"require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "close_beyond/stop=fvg/T=1.5R/overlap=on",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "fvg",
-"target_r": 1.5,
-"require_overlap": true
-}
-},
-{
-"name": "close_beyond/stop=fvg/T=1.5R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "fvg",
-"target_r": 1.5,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "close_beyond/stop=fvg/T=1.5R/overlap=off",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "fvg",
-"target_r": 1.5,
-"require_overlap": false
-}
-},
-{
-"name": "close_beyond/stop=fvg/T=1.5R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "fvg",
-"target_r": 1.5,
-"require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "close_beyond/stop=fvg/T=2.0R/overlap=on",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "fvg",
-"target_r": 2.0,
-"require_overlap": true
-}
-},
-{
-"name": "close_beyond/stop=fvg/T=2.0R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "fvg",
-"target_r": 2.0,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "close_beyond/stop=fvg/T=2.0R/overlap=off",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "fvg",
-"target_r": 2.0,
-"require_overlap": false
-}
-},
-{
-"name": "close_beyond/stop=fvg/T=2.0R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "fvg",
-"target_r": 2.0,
-"require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "close_beyond/stop=range_mid/T=0.75R/overlap=on",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "range_mid",
-"target_r": 0.75,
-"require_overlap": true
-}
-},
-{
-"name": "close_beyond/stop=range_mid/T=0.75R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "range_mid",
-"target_r": 0.75,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "close_beyond/stop=range_mid/T=0.75R/overlap=off",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "range_mid",
-"target_r": 0.75,
-"require_overlap": false
-}
-},
-{
-"name": "close_beyond/stop=range_mid/T=0.75R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "range_mid",
-"target_r": 0.75,
-"require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "close_beyond/stop=range_mid/T=1.0R/overlap=on",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "range_mid",
-"target_r": 1.0,
-"require_overlap": true
-}
-},
-{
-"name": "close_beyond/stop=range_mid/T=1.0R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "range_mid",
-"target_r": 1.0,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "close_beyond/stop=range_mid/T=1.0R/overlap=off",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "range_mid",
-"target_r": 1.0,
-"require_overlap": false
-}
-},
-{
-"name": "close_beyond/stop=range_mid/T=1.0R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "range_mid",
-"target_r": 1.0,
-"require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "close_beyond/stop=range_mid/T=1.5R/overlap=on",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "range_mid",
-"target_r": 1.5,
-"require_overlap": true
-}
-},
-{
-"name": "close_beyond/stop=range_mid/T=1.5R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "range_mid",
-"target_r": 1.5,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "close_beyond/stop=range_mid/T=1.5R/overlap=off",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "range_mid",
-"target_r": 1.5,
-"require_overlap": false
-}
-},
-{
-"name": "close_beyond/stop=range_mid/T=1.5R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "range_mid",
-"target_r": 1.5,
-"require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "close_beyond/stop=range_mid/T=2.0R/overlap=on",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "range_mid",
-"target_r": 2.0,
-"require_overlap": true
-}
-},
-{
-"name": "close_beyond/stop=range_mid/T=2.0R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "range_mid",
-"target_r": 2.0,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "close_beyond/stop=range_mid/T=2.0R/overlap=off",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "range_mid",
-"target_r": 2.0,
-"require_overlap": false
-}
-},
-{
-"name": "close_beyond/stop=range_mid/T=2.0R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "range_mid",
-"target_r": 2.0,
-"require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "close_beyond/stop=range/T=0.75R/overlap=on",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "range",
-"target_r": 0.75,
-"require_overlap": true
-}
-},
-{
-"name": "close_beyond/stop=range/T=0.75R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "range",
-"target_r": 0.75,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "close_beyond/stop=range/T=0.75R/overlap=off",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "range",
-"target_r": 0.75,
-"require_overlap": false
-}
-},
-{
-"name": "close_beyond/stop=range/T=0.75R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "range",
-"target_r": 0.75,
-"require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "close_beyond/stop=range/T=1.0R/overlap=on",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "range",
-"target_r": 1.0,
-"require_overlap": true
-}
-},
-{
-"name": "close_beyond/stop=range/T=1.0R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "range",
-"target_r": 1.0,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "close_beyond/stop=range/T=1.0R/overlap=off",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "range",
-"target_r": 1.0,
-"require_overlap": false
-}
-},
-{
-"name": "close_beyond/stop=range/T=1.0R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "close_beyond",
+"entry_mode": "engulf",
 "stop_mode": "range",
 "target_r": 1.0,
 "require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
+"be_at_r": 0.5,
+"spy_filter": true
 }
 },
 {
-"name": "close_beyond/stop=range/T=1.5R/overlap=on",
+"name": "engulf/stop=range/T=1.0R/BE@0.5R/trend+spy",
 "params": {
-"entry_mode": "close_beyond",
+"entry_mode": "engulf",
 "stop_mode": "range",
-"target_r": 1.5,
-"require_overlap": true
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"spy_filter": true
 }
 },
 {
-"name": "close_beyond/stop=range/T=1.5R/overlap=on/drive+vwap",
+"name": "engulf/stop=range/T=1.0R/BE@0.5R/range<0.5atr",
 "params": {
-"entry_mode": "close_beyond",
+"entry_mode": "engulf",
 "stop_mode": "range",
-"target_r": 1.5,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": 0.5,
+"max_range_atr": 0.5
 }
 },
 {
-"name": "close_beyond/stop=range/T=1.5R/overlap=off",
+"name": "engulf/stop=range/T=1.0R/BE@0.5R/trend+spy+range<0.5atr",
 "params": {
-"entry_mode": "close_beyond",
+"entry_mode": "engulf",
 "stop_mode": "range",
-"target_r": 1.5,
-"require_overlap": false
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"spy_filter": true,
+"max_range_atr": 0.5
 }
 },
 {
-"name": "close_beyond/stop=range/T=1.5R/overlap=off/drive+vwap",
+"name": "engulf/stop=range/T=1.0R/BE@0.5R/trend+gap",
 "params": {
-"entry_mode": "close_beyond",
+"entry_mode": "engulf",
 "stop_mode": "range",
-"target_r": 1.5,
+"target_r": 1.0,
 "require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
+"be_at_r": 0.5,
+"trend_filter": true,
+"gap_filter": true
 }
 },
 {
-"name": "close_beyond/stop=range/T=2.0R/overlap=on",
+"name": "engulf/stop=range/T=1.0R/BE@0.5R/trend+spy+by10:30",
 "params": {
-"entry_mode": "close_beyond",
+"entry_mode": "engulf",
 "stop_mode": "range",
-"target_r": 2.0,
-"require_overlap": true
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"spy_filter": true,
+"entry_cutoff": "10:30"
 }
 },
 {
-"name": "close_beyond/stop=range/T=2.0R/overlap=on/drive+vwap",
+"name": "engulf/stop=range_mid/T=0.5R/none",
 "params": {
-"entry_mode": "close_beyond",
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": null
+}
+},
+{
+"name": "engulf/stop=range_mid/T=0.5R/trend",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true
+}
+},
+{
+"name": "engulf/stop=range_mid/T=0.5R/spy",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": null,
+"spy_filter": true
+}
+},
+{
+"name": "engulf/stop=range_mid/T=0.5R/trend+spy",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"spy_filter": true
+}
+},
+{
+"name": "engulf/stop=range_mid/T=0.5R/range<0.5atr",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": null,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "engulf/stop=range_mid/T=0.5R/trend+spy+range<0.5atr",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"spy_filter": true,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "engulf/stop=range_mid/T=0.5R/trend+gap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"gap_filter": true
+}
+},
+{
+"name": "engulf/stop=range_mid/T=0.5R/trend+spy+by10:30",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"spy_filter": true,
+"entry_cutoff": "10:30"
+}
+},
+{
+"name": "engulf/stop=range_mid/T=0.5R/BE@0.5R/none",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": 0.5
+}
+},
+{
+"name": "engulf/stop=range_mid/T=0.5R/BE@0.5R/trend",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true
+}
+},
+{
+"name": "engulf/stop=range_mid/T=0.5R/BE@0.5R/spy",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": 0.5,
+"spy_filter": true
+}
+},
+{
+"name": "engulf/stop=range_mid/T=0.5R/BE@0.5R/trend+spy",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"spy_filter": true
+}
+},
+{
+"name": "engulf/stop=range_mid/T=0.5R/BE@0.5R/range<0.5atr",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": 0.5,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "engulf/stop=range_mid/T=0.5R/BE@0.5R/trend+spy+range<0.5atr",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"spy_filter": true,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "engulf/stop=range_mid/T=0.5R/BE@0.5R/trend+gap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"gap_filter": true
+}
+},
+{
+"name": "engulf/stop=range_mid/T=0.5R/BE@0.5R/trend+spy+by10:30",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"spy_filter": true,
+"entry_cutoff": "10:30"
+}
+},
+{
+"name": "engulf/stop=range_mid/T=0.75R/none",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": null
+}
+},
+{
+"name": "engulf/stop=range_mid/T=0.75R/trend",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true
+}
+},
+{
+"name": "engulf/stop=range_mid/T=0.75R/spy",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": null,
+"spy_filter": true
+}
+},
+{
+"name": "engulf/stop=range_mid/T=0.75R/trend+spy",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"spy_filter": true
+}
+},
+{
+"name": "engulf/stop=range_mid/T=0.75R/range<0.5atr",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": null,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "engulf/stop=range_mid/T=0.75R/trend+spy+range<0.5atr",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"spy_filter": true,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "engulf/stop=range_mid/T=0.75R/trend+gap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"gap_filter": true
+}
+},
+{
+"name": "engulf/stop=range_mid/T=0.75R/trend+spy+by10:30",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"spy_filter": true,
+"entry_cutoff": "10:30"
+}
+},
+{
+"name": "engulf/stop=range_mid/T=0.75R/BE@0.5R/none",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": 0.5
+}
+},
+{
+"name": "engulf/stop=range_mid/T=0.75R/BE@0.5R/trend",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true
+}
+},
+{
+"name": "engulf/stop=range_mid/T=0.75R/BE@0.5R/spy",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": 0.5,
+"spy_filter": true
+}
+},
+{
+"name": "engulf/stop=range_mid/T=0.75R/BE@0.5R/trend+spy",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"spy_filter": true
+}
+},
+{
+"name": "engulf/stop=range_mid/T=0.75R/BE@0.5R/range<0.5atr",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": 0.5,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "engulf/stop=range_mid/T=0.75R/BE@0.5R/trend+spy+range<0.5atr",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"spy_filter": true,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "engulf/stop=range_mid/T=0.75R/BE@0.5R/trend+gap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"gap_filter": true
+}
+},
+{
+"name": "engulf/stop=range_mid/T=0.75R/BE@0.5R/trend+spy+by10:30",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"spy_filter": true,
+"entry_cutoff": "10:30"
+}
+},
+{
+"name": "engulf/stop=range_mid/T=1.0R/none",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": null
+}
+},
+{
+"name": "engulf/stop=range_mid/T=1.0R/trend",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true
+}
+},
+{
+"name": "engulf/stop=range_mid/T=1.0R/spy",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": null,
+"spy_filter": true
+}
+},
+{
+"name": "engulf/stop=range_mid/T=1.0R/trend+spy",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"spy_filter": true
+}
+},
+{
+"name": "engulf/stop=range_mid/T=1.0R/range<0.5atr",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": null,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "engulf/stop=range_mid/T=1.0R/trend+spy+range<0.5atr",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"spy_filter": true,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "engulf/stop=range_mid/T=1.0R/trend+gap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"gap_filter": true
+}
+},
+{
+"name": "engulf/stop=range_mid/T=1.0R/trend+spy+by10:30",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"spy_filter": true,
+"entry_cutoff": "10:30"
+}
+},
+{
+"name": "engulf/stop=range_mid/T=1.0R/BE@0.5R/none",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": 0.5
+}
+},
+{
+"name": "engulf/stop=range_mid/T=1.0R/BE@0.5R/trend",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true
+}
+},
+{
+"name": "engulf/stop=range_mid/T=1.0R/BE@0.5R/spy",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": 0.5,
+"spy_filter": true
+}
+},
+{
+"name": "engulf/stop=range_mid/T=1.0R/BE@0.5R/trend+spy",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"spy_filter": true
+}
+},
+{
+"name": "engulf/stop=range_mid/T=1.0R/BE@0.5R/range<0.5atr",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": 0.5,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "engulf/stop=range_mid/T=1.0R/BE@0.5R/trend+spy+range<0.5atr",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"spy_filter": true,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "engulf/stop=range_mid/T=1.0R/BE@0.5R/trend+gap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"gap_filter": true
+}
+},
+{
+"name": "engulf/stop=range_mid/T=1.0R/BE@0.5R/trend+spy+by10:30",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"spy_filter": true,
+"entry_cutoff": "10:30"
+}
+},
+{
+"name": "reclaim/stop=range/T=0.5R/none",
+"params": {
+"entry_mode": "reclaim",
 "stop_mode": "range",
-"target_r": 2.0,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "close_beyond/stop=range/T=2.0R/overlap=off",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "range",
-"target_r": 2.0,
-"require_overlap": false
-}
-},
-{
-"name": "close_beyond/stop=range/T=2.0R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "close_beyond",
-"stop_mode": "range",
-"target_r": 2.0,
+"target_r": 0.5,
 "require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
+"be_at_r": null
 }
 },
 {
-"name": "reclaim/stop=breakout/T=0.75R/overlap=on",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "breakout",
-"target_r": 0.75,
-"require_overlap": true
-}
-},
-{
-"name": "reclaim/stop=breakout/T=0.75R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "breakout",
-"target_r": 0.75,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "reclaim/stop=breakout/T=0.75R/overlap=off",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "breakout",
-"target_r": 0.75,
-"require_overlap": false
-}
-},
-{
-"name": "reclaim/stop=breakout/T=0.75R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "breakout",
-"target_r": 0.75,
-"require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "reclaim/stop=breakout/T=1.0R/overlap=on",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "breakout",
-"target_r": 1.0,
-"require_overlap": true
-}
-},
-{
-"name": "reclaim/stop=breakout/T=1.0R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "breakout",
-"target_r": 1.0,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "reclaim/stop=breakout/T=1.0R/overlap=off",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "breakout",
-"target_r": 1.0,
-"require_overlap": false
-}
-},
-{
-"name": "reclaim/stop=breakout/T=1.0R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "breakout",
-"target_r": 1.0,
-"require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "reclaim/stop=breakout/T=1.5R/overlap=on",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "breakout",
-"target_r": 1.5,
-"require_overlap": true
-}
-},
-{
-"name": "reclaim/stop=breakout/T=1.5R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "breakout",
-"target_r": 1.5,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "reclaim/stop=breakout/T=1.5R/overlap=off",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "breakout",
-"target_r": 1.5,
-"require_overlap": false
-}
-},
-{
-"name": "reclaim/stop=breakout/T=1.5R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "breakout",
-"target_r": 1.5,
-"require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "reclaim/stop=breakout/T=2.0R/overlap=on",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "breakout",
-"target_r": 2.0,
-"require_overlap": true
-}
-},
-{
-"name": "reclaim/stop=breakout/T=2.0R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "breakout",
-"target_r": 2.0,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "reclaim/stop=breakout/T=2.0R/overlap=off",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "breakout",
-"target_r": 2.0,
-"require_overlap": false
-}
-},
-{
-"name": "reclaim/stop=breakout/T=2.0R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "breakout",
-"target_r": 2.0,
-"require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "reclaim/stop=fvg/T=0.75R/overlap=on",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "fvg",
-"target_r": 0.75,
-"require_overlap": true
-}
-},
-{
-"name": "reclaim/stop=fvg/T=0.75R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "fvg",
-"target_r": 0.75,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "reclaim/stop=fvg/T=0.75R/overlap=off",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "fvg",
-"target_r": 0.75,
-"require_overlap": false
-}
-},
-{
-"name": "reclaim/stop=fvg/T=0.75R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "fvg",
-"target_r": 0.75,
-"require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "reclaim/stop=fvg/T=1.0R/overlap=on",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "fvg",
-"target_r": 1.0,
-"require_overlap": true
-}
-},
-{
-"name": "reclaim/stop=fvg/T=1.0R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "fvg",
-"target_r": 1.0,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "reclaim/stop=fvg/T=1.0R/overlap=off",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "fvg",
-"target_r": 1.0,
-"require_overlap": false
-}
-},
-{
-"name": "reclaim/stop=fvg/T=1.0R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "fvg",
-"target_r": 1.0,
-"require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "reclaim/stop=fvg/T=1.5R/overlap=on",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "fvg",
-"target_r": 1.5,
-"require_overlap": true
-}
-},
-{
-"name": "reclaim/stop=fvg/T=1.5R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "fvg",
-"target_r": 1.5,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "reclaim/stop=fvg/T=1.5R/overlap=off",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "fvg",
-"target_r": 1.5,
-"require_overlap": false
-}
-},
-{
-"name": "reclaim/stop=fvg/T=1.5R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "fvg",
-"target_r": 1.5,
-"require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "reclaim/stop=fvg/T=2.0R/overlap=on",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "fvg",
-"target_r": 2.0,
-"require_overlap": true
-}
-},
-{
-"name": "reclaim/stop=fvg/T=2.0R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "fvg",
-"target_r": 2.0,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "reclaim/stop=fvg/T=2.0R/overlap=off",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "fvg",
-"target_r": 2.0,
-"require_overlap": false
-}
-},
-{
-"name": "reclaim/stop=fvg/T=2.0R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "fvg",
-"target_r": 2.0,
-"require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "reclaim/stop=range_mid/T=0.75R/overlap=on",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "range_mid",
-"target_r": 0.75,
-"require_overlap": true
-}
-},
-{
-"name": "reclaim/stop=range_mid/T=0.75R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "range_mid",
-"target_r": 0.75,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "reclaim/stop=range_mid/T=0.75R/overlap=off",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "range_mid",
-"target_r": 0.75,
-"require_overlap": false
-}
-},
-{
-"name": "reclaim/stop=range_mid/T=0.75R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "range_mid",
-"target_r": 0.75,
-"require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "reclaim/stop=range_mid/T=1.0R/overlap=on",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "range_mid",
-"target_r": 1.0,
-"require_overlap": true
-}
-},
-{
-"name": "reclaim/stop=range_mid/T=1.0R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "range_mid",
-"target_r": 1.0,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "reclaim/stop=range_mid/T=1.0R/overlap=off",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "range_mid",
-"target_r": 1.0,
-"require_overlap": false
-}
-},
-{
-"name": "reclaim/stop=range_mid/T=1.0R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "range_mid",
-"target_r": 1.0,
-"require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "reclaim/stop=range_mid/T=1.5R/overlap=on",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "range_mid",
-"target_r": 1.5,
-"require_overlap": true
-}
-},
-{
-"name": "reclaim/stop=range_mid/T=1.5R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "range_mid",
-"target_r": 1.5,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "reclaim/stop=range_mid/T=1.5R/overlap=off",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "range_mid",
-"target_r": 1.5,
-"require_overlap": false
-}
-},
-{
-"name": "reclaim/stop=range_mid/T=1.5R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "range_mid",
-"target_r": 1.5,
-"require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "reclaim/stop=range_mid/T=2.0R/overlap=on",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "range_mid",
-"target_r": 2.0,
-"require_overlap": true
-}
-},
-{
-"name": "reclaim/stop=range_mid/T=2.0R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "range_mid",
-"target_r": 2.0,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "reclaim/stop=range_mid/T=2.0R/overlap=off",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "range_mid",
-"target_r": 2.0,
-"require_overlap": false
-}
-},
-{
-"name": "reclaim/stop=range_mid/T=2.0R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "range_mid",
-"target_r": 2.0,
-"require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "reclaim/stop=range/T=0.75R/overlap=on",
+"name": "reclaim/stop=range/T=0.5R/trend",
 "params": {
 "entry_mode": "reclaim",
 "stop_mode": "range",
-"target_r": 0.75,
-"require_overlap": true
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true
 }
 },
 {
-"name": "reclaim/stop=range/T=0.75R/overlap=on/drive+vwap",
+"name": "reclaim/stop=range/T=0.5R/spy",
 "params": {
 "entry_mode": "reclaim",
 "stop_mode": "range",
-"target_r": 0.75,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": null,
+"spy_filter": true
 }
 },
 {
-"name": "reclaim/stop=range/T=0.75R/overlap=off",
+"name": "reclaim/stop=range/T=0.5R/trend+spy",
 "params": {
 "entry_mode": "reclaim",
 "stop_mode": "range",
-"target_r": 0.75,
-"require_overlap": false
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"spy_filter": true
 }
 },
 {
-"name": "reclaim/stop=range/T=0.75R/overlap=off/drive+vwap",
+"name": "reclaim/stop=range/T=0.5R/range<0.5atr",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": null,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "reclaim/stop=range/T=0.5R/trend+spy+range<0.5atr",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"spy_filter": true,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "reclaim/stop=range/T=0.5R/trend+gap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"gap_filter": true
+}
+},
+{
+"name": "reclaim/stop=range/T=0.5R/trend+spy+by10:30",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"spy_filter": true,
+"entry_cutoff": "10:30"
+}
+},
+{
+"name": "reclaim/stop=range/T=0.5R/BE@0.5R/none",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": 0.5
+}
+},
+{
+"name": "reclaim/stop=range/T=0.5R/BE@0.5R/trend",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true
+}
+},
+{
+"name": "reclaim/stop=range/T=0.5R/BE@0.5R/spy",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": 0.5,
+"spy_filter": true
+}
+},
+{
+"name": "reclaim/stop=range/T=0.5R/BE@0.5R/trend+spy",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"spy_filter": true
+}
+},
+{
+"name": "reclaim/stop=range/T=0.5R/BE@0.5R/range<0.5atr",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": 0.5,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "reclaim/stop=range/T=0.5R/BE@0.5R/trend+spy+range<0.5atr",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"spy_filter": true,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "reclaim/stop=range/T=0.5R/BE@0.5R/trend+gap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"gap_filter": true
+}
+},
+{
+"name": "reclaim/stop=range/T=0.5R/BE@0.5R/trend+spy+by10:30",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"spy_filter": true,
+"entry_cutoff": "10:30"
+}
+},
+{
+"name": "reclaim/stop=range/T=0.75R/none",
 "params": {
 "entry_mode": "reclaim",
 "stop_mode": "range",
 "target_r": 0.75,
 "require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
+"be_at_r": null
 }
 },
 {
-"name": "reclaim/stop=range/T=1.0R/overlap=on",
+"name": "reclaim/stop=range/T=0.75R/trend",
 "params": {
 "entry_mode": "reclaim",
 "stop_mode": "range",
-"target_r": 1.0,
-"require_overlap": true
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true
 }
 },
 {
-"name": "reclaim/stop=range/T=1.0R/overlap=on/drive+vwap",
+"name": "reclaim/stop=range/T=0.75R/spy",
 "params": {
 "entry_mode": "reclaim",
 "stop_mode": "range",
-"target_r": 1.0,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": null,
+"spy_filter": true
 }
 },
 {
-"name": "reclaim/stop=range/T=1.0R/overlap=off",
+"name": "reclaim/stop=range/T=0.75R/trend+spy",
 "params": {
 "entry_mode": "reclaim",
 "stop_mode": "range",
-"target_r": 1.0,
-"require_overlap": false
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"spy_filter": true
 }
 },
 {
-"name": "reclaim/stop=range/T=1.0R/overlap=off/drive+vwap",
+"name": "reclaim/stop=range/T=0.75R/range<0.5atr",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": null,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "reclaim/stop=range/T=0.75R/trend+spy+range<0.5atr",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"spy_filter": true,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "reclaim/stop=range/T=0.75R/trend+gap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"gap_filter": true
+}
+},
+{
+"name": "reclaim/stop=range/T=0.75R/trend+spy+by10:30",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"spy_filter": true,
+"entry_cutoff": "10:30"
+}
+},
+{
+"name": "reclaim/stop=range/T=0.75R/BE@0.5R/none",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": 0.5
+}
+},
+{
+"name": "reclaim/stop=range/T=0.75R/BE@0.5R/trend",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true
+}
+},
+{
+"name": "reclaim/stop=range/T=0.75R/BE@0.5R/spy",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": 0.5,
+"spy_filter": true
+}
+},
+{
+"name": "reclaim/stop=range/T=0.75R/BE@0.5R/trend+spy",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"spy_filter": true
+}
+},
+{
+"name": "reclaim/stop=range/T=0.75R/BE@0.5R/range<0.5atr",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": 0.5,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "reclaim/stop=range/T=0.75R/BE@0.5R/trend+spy+range<0.5atr",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"spy_filter": true,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "reclaim/stop=range/T=0.75R/BE@0.5R/trend+gap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"gap_filter": true
+}
+},
+{
+"name": "reclaim/stop=range/T=0.75R/BE@0.5R/trend+spy+by10:30",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"spy_filter": true,
+"entry_cutoff": "10:30"
+}
+},
+{
+"name": "reclaim/stop=range/T=1.0R/none",
 "params": {
 "entry_mode": "reclaim",
 "stop_mode": "range",
 "target_r": 1.0,
 "require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
+"be_at_r": null
 }
 },
 {
-"name": "reclaim/stop=range/T=1.5R/overlap=on",
+"name": "reclaim/stop=range/T=1.0R/trend",
 "params": {
 "entry_mode": "reclaim",
 "stop_mode": "range",
-"target_r": 1.5,
-"require_overlap": true
-}
-},
-{
-"name": "reclaim/stop=range/T=1.5R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "range",
-"target_r": 1.5,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "reclaim/stop=range/T=1.5R/overlap=off",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "range",
-"target_r": 1.5,
-"require_overlap": false
-}
-},
-{
-"name": "reclaim/stop=range/T=1.5R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "range",
-"target_r": 1.5,
+"target_r": 1.0,
 "require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
+"be_at_r": null,
+"trend_filter": true
 }
 },
 {
-"name": "reclaim/stop=range/T=2.0R/overlap=on",
+"name": "reclaim/stop=range/T=1.0R/spy",
 "params": {
 "entry_mode": "reclaim",
 "stop_mode": "range",
-"target_r": 2.0,
-"require_overlap": true
-}
-},
-{
-"name": "reclaim/stop=range/T=2.0R/overlap=on/drive+vwap",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "range",
-"target_r": 2.0,
-"require_overlap": true,
-"drive_filter": true,
-"vwap_filter": true
-}
-},
-{
-"name": "reclaim/stop=range/T=2.0R/overlap=off",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "range",
-"target_r": 2.0,
-"require_overlap": false
-}
-},
-{
-"name": "reclaim/stop=range/T=2.0R/overlap=off/drive+vwap",
-"params": {
-"entry_mode": "reclaim",
-"stop_mode": "range",
-"target_r": 2.0,
+"target_r": 1.0,
 "require_overlap": false,
-"drive_filter": true,
-"vwap_filter": true
+"be_at_r": null,
+"spy_filter": true
+}
+},
+{
+"name": "reclaim/stop=range/T=1.0R/trend+spy",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"spy_filter": true
+}
+},
+{
+"name": "reclaim/stop=range/T=1.0R/range<0.5atr",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": null,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "reclaim/stop=range/T=1.0R/trend+spy+range<0.5atr",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"spy_filter": true,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "reclaim/stop=range/T=1.0R/trend+gap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"gap_filter": true
+}
+},
+{
+"name": "reclaim/stop=range/T=1.0R/trend+spy+by10:30",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"spy_filter": true,
+"entry_cutoff": "10:30"
+}
+},
+{
+"name": "reclaim/stop=range/T=1.0R/BE@0.5R/none",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": 0.5
+}
+},
+{
+"name": "reclaim/stop=range/T=1.0R/BE@0.5R/trend",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true
+}
+},
+{
+"name": "reclaim/stop=range/T=1.0R/BE@0.5R/spy",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": 0.5,
+"spy_filter": true
+}
+},
+{
+"name": "reclaim/stop=range/T=1.0R/BE@0.5R/trend+spy",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"spy_filter": true
+}
+},
+{
+"name": "reclaim/stop=range/T=1.0R/BE@0.5R/range<0.5atr",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": 0.5,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "reclaim/stop=range/T=1.0R/BE@0.5R/trend+spy+range<0.5atr",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"spy_filter": true,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "reclaim/stop=range/T=1.0R/BE@0.5R/trend+gap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"gap_filter": true
+}
+},
+{
+"name": "reclaim/stop=range/T=1.0R/BE@0.5R/trend+spy+by10:30",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"spy_filter": true,
+"entry_cutoff": "10:30"
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=0.5R/none",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": null
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=0.5R/trend",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=0.5R/spy",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": null,
+"spy_filter": true
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=0.5R/trend+spy",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"spy_filter": true
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=0.5R/range<0.5atr",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": null,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=0.5R/trend+spy+range<0.5atr",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"spy_filter": true,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=0.5R/trend+gap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"gap_filter": true
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=0.5R/trend+spy+by10:30",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"spy_filter": true,
+"entry_cutoff": "10:30"
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=0.5R/BE@0.5R/none",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": 0.5
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=0.5R/BE@0.5R/trend",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=0.5R/BE@0.5R/spy",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": 0.5,
+"spy_filter": true
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=0.5R/BE@0.5R/trend+spy",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"spy_filter": true
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=0.5R/BE@0.5R/range<0.5atr",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": 0.5,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=0.5R/BE@0.5R/trend+spy+range<0.5atr",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"spy_filter": true,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=0.5R/BE@0.5R/trend+gap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"gap_filter": true
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=0.5R/BE@0.5R/trend+spy+by10:30",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 0.5,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"spy_filter": true,
+"entry_cutoff": "10:30"
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=0.75R/none",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": null
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=0.75R/trend",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=0.75R/spy",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": null,
+"spy_filter": true
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=0.75R/trend+spy",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"spy_filter": true
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=0.75R/range<0.5atr",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": null,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=0.75R/trend+spy+range<0.5atr",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"spy_filter": true,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=0.75R/trend+gap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"gap_filter": true
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=0.75R/trend+spy+by10:30",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"spy_filter": true,
+"entry_cutoff": "10:30"
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=0.75R/BE@0.5R/none",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": 0.5
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=0.75R/BE@0.5R/trend",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=0.75R/BE@0.5R/spy",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": 0.5,
+"spy_filter": true
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=0.75R/BE@0.5R/trend+spy",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"spy_filter": true
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=0.75R/BE@0.5R/range<0.5atr",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": 0.5,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=0.75R/BE@0.5R/trend+spy+range<0.5atr",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"spy_filter": true,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=0.75R/BE@0.5R/trend+gap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"gap_filter": true
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=0.75R/BE@0.5R/trend+spy+by10:30",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"spy_filter": true,
+"entry_cutoff": "10:30"
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=1.0R/none",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": null
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=1.0R/trend",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=1.0R/spy",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": null,
+"spy_filter": true
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=1.0R/trend+spy",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"spy_filter": true
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=1.0R/range<0.5atr",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": null,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=1.0R/trend+spy+range<0.5atr",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"spy_filter": true,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=1.0R/trend+gap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"gap_filter": true
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=1.0R/trend+spy+by10:30",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": null,
+"trend_filter": true,
+"spy_filter": true,
+"entry_cutoff": "10:30"
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=1.0R/BE@0.5R/none",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": 0.5
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=1.0R/BE@0.5R/trend",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=1.0R/BE@0.5R/spy",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": 0.5,
+"spy_filter": true
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=1.0R/BE@0.5R/trend+spy",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"spy_filter": true
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=1.0R/BE@0.5R/range<0.5atr",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": 0.5,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=1.0R/BE@0.5R/trend+spy+range<0.5atr",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"spy_filter": true,
+"max_range_atr": 0.5
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=1.0R/BE@0.5R/trend+gap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"gap_filter": true
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=1.0R/BE@0.5R/trend+spy+by10:30",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": false,
+"be_at_r": 0.5,
+"trend_filter": true,
+"spy_filter": true,
+"entry_cutoff": "10:30"
 }
 }
 ]

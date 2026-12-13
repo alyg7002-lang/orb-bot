@@ -34,14 +34,26 @@ def _load():
     bars = fetch_robust(cfg, FETCH_START, end, say=lambda m: None)
     tbl = news.load()
     out = []
+    split = {sym: split_days(bars[sym]) for sym in cfg.symbols}
+    spy = {d: p["rth"] for d, p in split.get("SPY", {}).items()}
     for sym in cfg.symbols:
-        for day, parts in split_days(bars[sym]).items():
+        hist = []                                     # (close, true range) of earlier full days
+        for day, parts in sorted(split[sym].items()):
             rth = parts["rth"]
-            if day < A_START or day >= end or not rth or rth[-1].ts.time() < time(15, 45):
+            full = bool(rth) and rth[-1].ts.time() >= time(15, 45)
+            ctx = {}
+            if len(hist) >= 20:
+                ctx = {"atr14": sum(tr for _, tr in hist[-14:]) / 14, "sma20": sum(c for c, _ in hist[-20:]) / 20,
+                       "prev_close": hist[-1][0], "spy_rth": spy.get(day, [])}
+            if full:
+                hi_, lo_ = max(b.high for b in rth), min(b.low for b in rth)
+                pc = hist[-1][0] if hist else rth[0].open
+                hist.append((rth[-1].close, max(hi_ - lo_, abs(hi_ - pc), abs(lo_ - pc))))
+            if day < A_START or day >= end or not full:
                 continue
             if news.event_for(sym, day, tbl):
                 continue
-            out.append(("A" if day < B_START else "B", sym, day, parts["pre"], rth))
+            out.append(("A" if day < B_START else "B", sym, day, parts["pre"], rth, ctx))
     DAYS = out
 
 
@@ -49,11 +61,13 @@ def evaluate(v):
     if DAYS is None:
         _load()
     params = dict(v["params"])
+    if "entry_cutoff" in params:
+        params["entry_cutoff"] = time.fromisoformat(params["entry_cutoff"])
     p = fvg5.Params(**params)
     res = {"A": [], "B": []}
     reasons = {"A": {}, "B": {}}
-    for per, sym, day, pre, rth in DAYS:
-        for t in fvg5.run_day(sym, day, pre, rth, p):
+    for per, sym, day, pre, rth, ctx in DAYS:
+        for t in fvg5.run_day(sym, day, pre, rth, p, ctx=ctx):
             res[per].append((t.entry_time, t.r))
             reasons[per][t.exit_reason] = reasons[per].get(t.exit_reason, 0) + 1
     out = {"name": v["name"], "params": params}

@@ -59,6 +59,10 @@ class Params:
     vwap_filter: bool = False            # long only above session VWAP, short only below
     drive_filter: bool = False           # trade only in the direction the 9:30-9:35 candle closed
     max_trades: int = 99                 # per stock per day
+    max_range_atr: float | None = None   # skip the day if the 5-min range is wider than this x 14-day ATR
+    trend_filter: bool = False           # long only if yesterday's close > 20-day average close (short: below)
+    spy_filter: bool = False             # at entry, SPY must be on the same side of its own VWAP
+    gap_filter: bool = False             # long only if the stock opened above yesterday's close (short: below)
 
 
 @dataclass
@@ -134,7 +138,8 @@ def _manage(t: Trade, bars: list[Bar], i: int, p: Params) -> int:
 
 
 def run_day(symbol: str, day: date, pre: list[Bar], rth: list[Bar], p: Params | None = None,
-            log: list | None = None) -> list[Trade]:
+            log: list | None = None, ctx: dict | None = None) -> list[Trade]:
+    """ctx (optional, for the daily filters): atr14, sma20, prev_close, spy_rth (SPY's 1-min bars today)."""
     """Run one stock's day. Returns its trades; appends every decision to `log`."""
     p = p or Params()
     log = log if log is not None else []
@@ -147,6 +152,21 @@ def run_day(symbol: str, day: date, pre: list[Bar], rth: list[Bar], p: Params | 
     log.append(f"5-min range {lo:.2f} - {hi:.2f} (width {width:.2f}; breakout candle needs >= {width * p.min_break_frac:.2f})")
     if width <= 0:
         return []
+    ctx = ctx or {}
+    if p.max_range_atr and ctx.get("atr14") and width > p.max_range_atr * ctx["atr14"]:
+        log.append(f"Range {width:.2f} is wider than {p.max_range_atr:g} x ATR {ctx['atr14']:.2f}: no trades today")
+        return []
+    allowed = {"long", "short"}
+    if p.trend_filter and ctx.get("sma20") and ctx.get("prev_close"):
+        allowed &= {"long"} if ctx["prev_close"] > ctx["sma20"] else {"short"}
+    if p.gap_filter and ctx.get("prev_close"):
+        allowed &= {"long"} if rth[0].open > ctx["prev_close"] else {"short"}
+    spy_vwap = {}
+    if p.spy_filter and ctx.get("spy_rth"):
+        pv = v = 0.0
+        for x in ctx["spy_rth"]:
+            pv += (x.high + x.low + x.close) / 3 * x.volume; v += x.volume
+            spy_vwap[x.ts] = (x.close, pv / v if v else x.close)
     all_bars = list(pre) + list(rth)
     emas = _ema_series(all_bars)
     off = len(pre)
@@ -190,7 +210,10 @@ def run_day(symbol: str, day: date, pre: list[Bar], rth: list[Bar], p: Params | 
                     trig = (up and b.close > hi) if long else (down and b.close < lo)
                 if trig:
                     e9, e20 = emas[off + i]
-                    if p.vwap_filter and ((b.close > vw[i]) != long):
+                    spy = spy_vwap.get(b.ts)
+                    if p.spy_filter and spy and ((spy[0] > spy[1]) != long):
+                        say(b, f"Entry candle, but SPY ({spy[0]:.2f}) is on the wrong side of its VWAP {spy[1]:.2f}: skipped")
+                    elif p.vwap_filter and ((b.close > vw[i]) != long):
                         say(b, f"Entry candle, but price is on the wrong side of VWAP {vw[i]:.2f}: skipped")
                     elif p.ema_filter and (e9 > e20) != long:
                         say(b, f"Engulfing candle, but 9 EMA {e9:.2f} is {'below' if long else 'above'} 20 EMA {e20:.2f}: skipped")
@@ -239,6 +262,8 @@ def run_day(symbol: str, day: date, pre: list[Bar], rth: list[Bar], p: Params | 
             if direction and side != direction:
                 continue
             if p.drive_filter and drive != side:
+                continue
+            if side not in allowed:
                 continue
             long = side == "long"
             if not ((long and b.close > hi and up) or (not long and b.close < lo and down)):
