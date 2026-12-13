@@ -13,7 +13,7 @@ on:
         required: true
         default: "pdhl"
         type: choice
-        options: [pdhl, fvg5]
+        options: [pdhl, fvg5, fvg5search]
 
 permissions:
   contents: write
@@ -56,6 +56,10 @@ jobs:
         if: steps.which.outputs.lab == 'fvg5'
         run: python scripts/fvg5_lab.py
 
+      - name: ORB 5-min FVG tweak search (variants in data/fvg5_variants.json)
+        if: steps.which.outputs.lab == 'fvg5search'
+        run: python scripts/fvg5_search.py
+
       - name: Keep downloaded bars even if the lab failed (so a rerun resumes)
         if: always()
         uses: actions/cache/save@v4
@@ -67,6 +71,7 @@ jobs:
         run: |
           git config user.name "orb-bot"
           git config user.email "orb-bot@users.noreply.github.com"
+          git add data/fvg5_search_round* 2>/dev/null || true
           git add data/pdhl_lab.txt data/pdhl_lab.json data/fvg5_lab.txt data/fvg5_lab.json 2>/dev/null || true
           git add data/pdhl_lab.txt data/pdhl_lab.json || true
           if git diff --cached --quiet; then echo "nothing to save"; exit 0; fi

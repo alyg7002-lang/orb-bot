@@ -1,0 +1,1925 @@
+{
+"round": 1,
+"variants": [
+{
+"name": "engulf/stop=breakout/T=0.75R/overlap=on",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "breakout",
+"target_r": 0.75,
+"require_overlap": true
+}
+},
+{
+"name": "engulf/stop=breakout/T=0.75R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "breakout",
+"target_r": 0.75,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "engulf/stop=breakout/T=0.75R/overlap=off",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "breakout",
+"target_r": 0.75,
+"require_overlap": false
+}
+},
+{
+"name": "engulf/stop=breakout/T=0.75R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "breakout",
+"target_r": 0.75,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "engulf/stop=breakout/T=1.0R/overlap=on",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "breakout",
+"target_r": 1.0,
+"require_overlap": true
+}
+},
+{
+"name": "engulf/stop=breakout/T=1.0R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "breakout",
+"target_r": 1.0,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "engulf/stop=breakout/T=1.0R/overlap=off",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "breakout",
+"target_r": 1.0,
+"require_overlap": false
+}
+},
+{
+"name": "engulf/stop=breakout/T=1.0R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "breakout",
+"target_r": 1.0,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "engulf/stop=breakout/T=1.5R/overlap=on",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "breakout",
+"target_r": 1.5,
+"require_overlap": true
+}
+},
+{
+"name": "engulf/stop=breakout/T=1.5R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "breakout",
+"target_r": 1.5,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "engulf/stop=breakout/T=1.5R/overlap=off",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "breakout",
+"target_r": 1.5,
+"require_overlap": false
+}
+},
+{
+"name": "engulf/stop=breakout/T=1.5R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "breakout",
+"target_r": 1.5,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "engulf/stop=breakout/T=2.0R/overlap=on",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "breakout",
+"target_r": 2.0,
+"require_overlap": true
+}
+},
+{
+"name": "engulf/stop=breakout/T=2.0R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "breakout",
+"target_r": 2.0,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "engulf/stop=breakout/T=2.0R/overlap=off",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "breakout",
+"target_r": 2.0,
+"require_overlap": false
+}
+},
+{
+"name": "engulf/stop=breakout/T=2.0R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "breakout",
+"target_r": 2.0,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "engulf/stop=fvg/T=0.75R/overlap=on",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "fvg",
+"target_r": 0.75,
+"require_overlap": true
+}
+},
+{
+"name": "engulf/stop=fvg/T=0.75R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "fvg",
+"target_r": 0.75,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "engulf/stop=fvg/T=0.75R/overlap=off",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "fvg",
+"target_r": 0.75,
+"require_overlap": false
+}
+},
+{
+"name": "engulf/stop=fvg/T=0.75R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "fvg",
+"target_r": 0.75,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "engulf/stop=fvg/T=1.0R/overlap=on",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "fvg",
+"target_r": 1.0,
+"require_overlap": true
+}
+},
+{
+"name": "engulf/stop=fvg/T=1.0R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "fvg",
+"target_r": 1.0,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "engulf/stop=fvg/T=1.0R/overlap=off",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "fvg",
+"target_r": 1.0,
+"require_overlap": false
+}
+},
+{
+"name": "engulf/stop=fvg/T=1.0R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "fvg",
+"target_r": 1.0,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "engulf/stop=fvg/T=1.5R/overlap=on",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "fvg",
+"target_r": 1.5,
+"require_overlap": true
+}
+},
+{
+"name": "engulf/stop=fvg/T=1.5R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "fvg",
+"target_r": 1.5,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "engulf/stop=fvg/T=1.5R/overlap=off",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "fvg",
+"target_r": 1.5,
+"require_overlap": false
+}
+},
+{
+"name": "engulf/stop=fvg/T=1.5R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "fvg",
+"target_r": 1.5,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "engulf/stop=fvg/T=2.0R/overlap=on",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "fvg",
+"target_r": 2.0,
+"require_overlap": true
+}
+},
+{
+"name": "engulf/stop=fvg/T=2.0R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "fvg",
+"target_r": 2.0,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "engulf/stop=fvg/T=2.0R/overlap=off",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "fvg",
+"target_r": 2.0,
+"require_overlap": false
+}
+},
+{
+"name": "engulf/stop=fvg/T=2.0R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "fvg",
+"target_r": 2.0,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "engulf/stop=range_mid/T=0.75R/overlap=on",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": true
+}
+},
+{
+"name": "engulf/stop=range_mid/T=0.75R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "engulf/stop=range_mid/T=0.75R/overlap=off",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": false
+}
+},
+{
+"name": "engulf/stop=range_mid/T=0.75R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "engulf/stop=range_mid/T=1.0R/overlap=on",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": true
+}
+},
+{
+"name": "engulf/stop=range_mid/T=1.0R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "engulf/stop=range_mid/T=1.0R/overlap=off",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": false
+}
+},
+{
+"name": "engulf/stop=range_mid/T=1.0R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "engulf/stop=range_mid/T=1.5R/overlap=on",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 1.5,
+"require_overlap": true
+}
+},
+{
+"name": "engulf/stop=range_mid/T=1.5R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 1.5,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "engulf/stop=range_mid/T=1.5R/overlap=off",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 1.5,
+"require_overlap": false
+}
+},
+{
+"name": "engulf/stop=range_mid/T=1.5R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 1.5,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "engulf/stop=range_mid/T=2.0R/overlap=on",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 2.0,
+"require_overlap": true
+}
+},
+{
+"name": "engulf/stop=range_mid/T=2.0R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 2.0,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "engulf/stop=range_mid/T=2.0R/overlap=off",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 2.0,
+"require_overlap": false
+}
+},
+{
+"name": "engulf/stop=range_mid/T=2.0R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range_mid",
+"target_r": 2.0,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "engulf/stop=range/T=0.75R/overlap=on",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 0.75,
+"require_overlap": true
+}
+},
+{
+"name": "engulf/stop=range/T=0.75R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 0.75,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "engulf/stop=range/T=0.75R/overlap=off",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 0.75,
+"require_overlap": false
+}
+},
+{
+"name": "engulf/stop=range/T=0.75R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 0.75,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "engulf/stop=range/T=1.0R/overlap=on",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 1.0,
+"require_overlap": true
+}
+},
+{
+"name": "engulf/stop=range/T=1.0R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 1.0,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "engulf/stop=range/T=1.0R/overlap=off",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 1.0,
+"require_overlap": false
+}
+},
+{
+"name": "engulf/stop=range/T=1.0R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 1.0,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "engulf/stop=range/T=1.5R/overlap=on",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 1.5,
+"require_overlap": true
+}
+},
+{
+"name": "engulf/stop=range/T=1.5R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 1.5,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "engulf/stop=range/T=1.5R/overlap=off",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 1.5,
+"require_overlap": false
+}
+},
+{
+"name": "engulf/stop=range/T=1.5R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 1.5,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "engulf/stop=range/T=2.0R/overlap=on",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 2.0,
+"require_overlap": true
+}
+},
+{
+"name": "engulf/stop=range/T=2.0R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 2.0,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "engulf/stop=range/T=2.0R/overlap=off",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 2.0,
+"require_overlap": false
+}
+},
+{
+"name": "engulf/stop=range/T=2.0R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "engulf",
+"stop_mode": "range",
+"target_r": 2.0,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "close_beyond/stop=breakout/T=0.75R/overlap=on",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "breakout",
+"target_r": 0.75,
+"require_overlap": true
+}
+},
+{
+"name": "close_beyond/stop=breakout/T=0.75R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "breakout",
+"target_r": 0.75,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "close_beyond/stop=breakout/T=0.75R/overlap=off",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "breakout",
+"target_r": 0.75,
+"require_overlap": false
+}
+},
+{
+"name": "close_beyond/stop=breakout/T=0.75R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "breakout",
+"target_r": 0.75,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "close_beyond/stop=breakout/T=1.0R/overlap=on",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "breakout",
+"target_r": 1.0,
+"require_overlap": true
+}
+},
+{
+"name": "close_beyond/stop=breakout/T=1.0R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "breakout",
+"target_r": 1.0,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "close_beyond/stop=breakout/T=1.0R/overlap=off",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "breakout",
+"target_r": 1.0,
+"require_overlap": false
+}
+},
+{
+"name": "close_beyond/stop=breakout/T=1.0R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "breakout",
+"target_r": 1.0,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "close_beyond/stop=breakout/T=1.5R/overlap=on",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "breakout",
+"target_r": 1.5,
+"require_overlap": true
+}
+},
+{
+"name": "close_beyond/stop=breakout/T=1.5R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "breakout",
+"target_r": 1.5,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "close_beyond/stop=breakout/T=1.5R/overlap=off",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "breakout",
+"target_r": 1.5,
+"require_overlap": false
+}
+},
+{
+"name": "close_beyond/stop=breakout/T=1.5R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "breakout",
+"target_r": 1.5,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "close_beyond/stop=breakout/T=2.0R/overlap=on",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "breakout",
+"target_r": 2.0,
+"require_overlap": true
+}
+},
+{
+"name": "close_beyond/stop=breakout/T=2.0R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "breakout",
+"target_r": 2.0,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "close_beyond/stop=breakout/T=2.0R/overlap=off",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "breakout",
+"target_r": 2.0,
+"require_overlap": false
+}
+},
+{
+"name": "close_beyond/stop=breakout/T=2.0R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "breakout",
+"target_r": 2.0,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "close_beyond/stop=fvg/T=0.75R/overlap=on",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "fvg",
+"target_r": 0.75,
+"require_overlap": true
+}
+},
+{
+"name": "close_beyond/stop=fvg/T=0.75R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "fvg",
+"target_r": 0.75,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "close_beyond/stop=fvg/T=0.75R/overlap=off",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "fvg",
+"target_r": 0.75,
+"require_overlap": false
+}
+},
+{
+"name": "close_beyond/stop=fvg/T=0.75R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "fvg",
+"target_r": 0.75,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "close_beyond/stop=fvg/T=1.0R/overlap=on",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "fvg",
+"target_r": 1.0,
+"require_overlap": true
+}
+},
+{
+"name": "close_beyond/stop=fvg/T=1.0R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "fvg",
+"target_r": 1.0,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "close_beyond/stop=fvg/T=1.0R/overlap=off",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "fvg",
+"target_r": 1.0,
+"require_overlap": false
+}
+},
+{
+"name": "close_beyond/stop=fvg/T=1.0R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "fvg",
+"target_r": 1.0,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "close_beyond/stop=fvg/T=1.5R/overlap=on",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "fvg",
+"target_r": 1.5,
+"require_overlap": true
+}
+},
+{
+"name": "close_beyond/stop=fvg/T=1.5R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "fvg",
+"target_r": 1.5,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "close_beyond/stop=fvg/T=1.5R/overlap=off",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "fvg",
+"target_r": 1.5,
+"require_overlap": false
+}
+},
+{
+"name": "close_beyond/stop=fvg/T=1.5R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "fvg",
+"target_r": 1.5,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "close_beyond/stop=fvg/T=2.0R/overlap=on",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "fvg",
+"target_r": 2.0,
+"require_overlap": true
+}
+},
+{
+"name": "close_beyond/stop=fvg/T=2.0R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "fvg",
+"target_r": 2.0,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "close_beyond/stop=fvg/T=2.0R/overlap=off",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "fvg",
+"target_r": 2.0,
+"require_overlap": false
+}
+},
+{
+"name": "close_beyond/stop=fvg/T=2.0R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "fvg",
+"target_r": 2.0,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "close_beyond/stop=range_mid/T=0.75R/overlap=on",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": true
+}
+},
+{
+"name": "close_beyond/stop=range_mid/T=0.75R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "close_beyond/stop=range_mid/T=0.75R/overlap=off",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": false
+}
+},
+{
+"name": "close_beyond/stop=range_mid/T=0.75R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "close_beyond/stop=range_mid/T=1.0R/overlap=on",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": true
+}
+},
+{
+"name": "close_beyond/stop=range_mid/T=1.0R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "close_beyond/stop=range_mid/T=1.0R/overlap=off",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": false
+}
+},
+{
+"name": "close_beyond/stop=range_mid/T=1.0R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "close_beyond/stop=range_mid/T=1.5R/overlap=on",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "range_mid",
+"target_r": 1.5,
+"require_overlap": true
+}
+},
+{
+"name": "close_beyond/stop=range_mid/T=1.5R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "range_mid",
+"target_r": 1.5,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "close_beyond/stop=range_mid/T=1.5R/overlap=off",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "range_mid",
+"target_r": 1.5,
+"require_overlap": false
+}
+},
+{
+"name": "close_beyond/stop=range_mid/T=1.5R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "range_mid",
+"target_r": 1.5,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "close_beyond/stop=range_mid/T=2.0R/overlap=on",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "range_mid",
+"target_r": 2.0,
+"require_overlap": true
+}
+},
+{
+"name": "close_beyond/stop=range_mid/T=2.0R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "range_mid",
+"target_r": 2.0,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "close_beyond/stop=range_mid/T=2.0R/overlap=off",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "range_mid",
+"target_r": 2.0,
+"require_overlap": false
+}
+},
+{
+"name": "close_beyond/stop=range_mid/T=2.0R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "range_mid",
+"target_r": 2.0,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "close_beyond/stop=range/T=0.75R/overlap=on",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "range",
+"target_r": 0.75,
+"require_overlap": true
+}
+},
+{
+"name": "close_beyond/stop=range/T=0.75R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "range",
+"target_r": 0.75,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "close_beyond/stop=range/T=0.75R/overlap=off",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "range",
+"target_r": 0.75,
+"require_overlap": false
+}
+},
+{
+"name": "close_beyond/stop=range/T=0.75R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "range",
+"target_r": 0.75,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "close_beyond/stop=range/T=1.0R/overlap=on",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "range",
+"target_r": 1.0,
+"require_overlap": true
+}
+},
+{
+"name": "close_beyond/stop=range/T=1.0R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "range",
+"target_r": 1.0,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "close_beyond/stop=range/T=1.0R/overlap=off",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "range",
+"target_r": 1.0,
+"require_overlap": false
+}
+},
+{
+"name": "close_beyond/stop=range/T=1.0R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "range",
+"target_r": 1.0,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "close_beyond/stop=range/T=1.5R/overlap=on",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "range",
+"target_r": 1.5,
+"require_overlap": true
+}
+},
+{
+"name": "close_beyond/stop=range/T=1.5R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "range",
+"target_r": 1.5,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "close_beyond/stop=range/T=1.5R/overlap=off",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "range",
+"target_r": 1.5,
+"require_overlap": false
+}
+},
+{
+"name": "close_beyond/stop=range/T=1.5R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "range",
+"target_r": 1.5,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "close_beyond/stop=range/T=2.0R/overlap=on",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "range",
+"target_r": 2.0,
+"require_overlap": true
+}
+},
+{
+"name": "close_beyond/stop=range/T=2.0R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "range",
+"target_r": 2.0,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "close_beyond/stop=range/T=2.0R/overlap=off",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "range",
+"target_r": 2.0,
+"require_overlap": false
+}
+},
+{
+"name": "close_beyond/stop=range/T=2.0R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "close_beyond",
+"stop_mode": "range",
+"target_r": 2.0,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "reclaim/stop=breakout/T=0.75R/overlap=on",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "breakout",
+"target_r": 0.75,
+"require_overlap": true
+}
+},
+{
+"name": "reclaim/stop=breakout/T=0.75R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "breakout",
+"target_r": 0.75,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "reclaim/stop=breakout/T=0.75R/overlap=off",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "breakout",
+"target_r": 0.75,
+"require_overlap": false
+}
+},
+{
+"name": "reclaim/stop=breakout/T=0.75R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "breakout",
+"target_r": 0.75,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "reclaim/stop=breakout/T=1.0R/overlap=on",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "breakout",
+"target_r": 1.0,
+"require_overlap": true
+}
+},
+{
+"name": "reclaim/stop=breakout/T=1.0R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "breakout",
+"target_r": 1.0,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "reclaim/stop=breakout/T=1.0R/overlap=off",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "breakout",
+"target_r": 1.0,
+"require_overlap": false
+}
+},
+{
+"name": "reclaim/stop=breakout/T=1.0R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "breakout",
+"target_r": 1.0,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "reclaim/stop=breakout/T=1.5R/overlap=on",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "breakout",
+"target_r": 1.5,
+"require_overlap": true
+}
+},
+{
+"name": "reclaim/stop=breakout/T=1.5R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "breakout",
+"target_r": 1.5,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "reclaim/stop=breakout/T=1.5R/overlap=off",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "breakout",
+"target_r": 1.5,
+"require_overlap": false
+}
+},
+{
+"name": "reclaim/stop=breakout/T=1.5R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "breakout",
+"target_r": 1.5,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "reclaim/stop=breakout/T=2.0R/overlap=on",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "breakout",
+"target_r": 2.0,
+"require_overlap": true
+}
+},
+{
+"name": "reclaim/stop=breakout/T=2.0R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "breakout",
+"target_r": 2.0,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "reclaim/stop=breakout/T=2.0R/overlap=off",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "breakout",
+"target_r": 2.0,
+"require_overlap": false
+}
+},
+{
+"name": "reclaim/stop=breakout/T=2.0R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "breakout",
+"target_r": 2.0,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "reclaim/stop=fvg/T=0.75R/overlap=on",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "fvg",
+"target_r": 0.75,
+"require_overlap": true
+}
+},
+{
+"name": "reclaim/stop=fvg/T=0.75R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "fvg",
+"target_r": 0.75,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "reclaim/stop=fvg/T=0.75R/overlap=off",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "fvg",
+"target_r": 0.75,
+"require_overlap": false
+}
+},
+{
+"name": "reclaim/stop=fvg/T=0.75R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "fvg",
+"target_r": 0.75,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "reclaim/stop=fvg/T=1.0R/overlap=on",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "fvg",
+"target_r": 1.0,
+"require_overlap": true
+}
+},
+{
+"name": "reclaim/stop=fvg/T=1.0R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "fvg",
+"target_r": 1.0,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "reclaim/stop=fvg/T=1.0R/overlap=off",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "fvg",
+"target_r": 1.0,
+"require_overlap": false
+}
+},
+{
+"name": "reclaim/stop=fvg/T=1.0R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "fvg",
+"target_r": 1.0,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "reclaim/stop=fvg/T=1.5R/overlap=on",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "fvg",
+"target_r": 1.5,
+"require_overlap": true
+}
+},
+{
+"name": "reclaim/stop=fvg/T=1.5R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "fvg",
+"target_r": 1.5,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "reclaim/stop=fvg/T=1.5R/overlap=off",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "fvg",
+"target_r": 1.5,
+"require_overlap": false
+}
+},
+{
+"name": "reclaim/stop=fvg/T=1.5R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "fvg",
+"target_r": 1.5,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "reclaim/stop=fvg/T=2.0R/overlap=on",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "fvg",
+"target_r": 2.0,
+"require_overlap": true
+}
+},
+{
+"name": "reclaim/stop=fvg/T=2.0R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "fvg",
+"target_r": 2.0,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "reclaim/stop=fvg/T=2.0R/overlap=off",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "fvg",
+"target_r": 2.0,
+"require_overlap": false
+}
+},
+{
+"name": "reclaim/stop=fvg/T=2.0R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "fvg",
+"target_r": 2.0,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=0.75R/overlap=on",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": true
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=0.75R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=0.75R/overlap=off",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": false
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=0.75R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 0.75,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=1.0R/overlap=on",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": true
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=1.0R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=1.0R/overlap=off",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": false
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=1.0R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 1.0,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=1.5R/overlap=on",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 1.5,
+"require_overlap": true
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=1.5R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 1.5,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=1.5R/overlap=off",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 1.5,
+"require_overlap": false
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=1.5R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 1.5,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=2.0R/overlap=on",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 2.0,
+"require_overlap": true
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=2.0R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 2.0,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=2.0R/overlap=off",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 2.0,
+"require_overlap": false
+}
+},
+{
+"name": "reclaim/stop=range_mid/T=2.0R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range_mid",
+"target_r": 2.0,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "reclaim/stop=range/T=0.75R/overlap=on",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 0.75,
+"require_overlap": true
+}
+},
+{
+"name": "reclaim/stop=range/T=0.75R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 0.75,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "reclaim/stop=range/T=0.75R/overlap=off",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 0.75,
+"require_overlap": false
+}
+},
+{
+"name": "reclaim/stop=range/T=0.75R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 0.75,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "reclaim/stop=range/T=1.0R/overlap=on",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 1.0,
+"require_overlap": true
+}
+},
+{
+"name": "reclaim/stop=range/T=1.0R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 1.0,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "reclaim/stop=range/T=1.0R/overlap=off",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 1.0,
+"require_overlap": false
+}
+},
+{
+"name": "reclaim/stop=range/T=1.0R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 1.0,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "reclaim/stop=range/T=1.5R/overlap=on",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 1.5,
+"require_overlap": true
+}
+},
+{
+"name": "reclaim/stop=range/T=1.5R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 1.5,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "reclaim/stop=range/T=1.5R/overlap=off",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 1.5,
+"require_overlap": false
+}
+},
+{
+"name": "reclaim/stop=range/T=1.5R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 1.5,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "reclaim/stop=range/T=2.0R/overlap=on",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 2.0,
+"require_overlap": true
+}
+},
+{
+"name": "reclaim/stop=range/T=2.0R/overlap=on/drive+vwap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 2.0,
+"require_overlap": true,
+"drive_filter": true,
+"vwap_filter": true
+}
+},
+{
+"name": "reclaim/stop=range/T=2.0R/overlap=off",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 2.0,
+"require_overlap": false
+}
+},
+{
+"name": "reclaim/stop=range/T=2.0R/overlap=off/drive+vwap",
+"params": {
+"entry_mode": "reclaim",
+"stop_mode": "range",
+"target_r": 2.0,
+"require_overlap": false,
+"drive_filter": true,
+"vwap_filter": true
+}
+}
+]
+}

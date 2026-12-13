@@ -49,6 +49,16 @@ class Params:
     flat_time: time = time(15, 55)
     two_hour: timedelta = timedelta(hours=2)
     ema_filter: bool = True
+    # --- switches for the 12/13 tweak search (defaults = Elijah's rules) -------------------------
+    require_overlap: bool = True         # FVG must overlap the 5-min range
+    volume_filter: bool = True           # breakout volume above the last-N average
+    entry_mode: str = "engulf"           # engulf | close_beyond (any candle closing past the gap) | reclaim (close back past the range edge)
+    stop_mode: str = "breakout"          # breakout (breakout candle) | fvg (far side of the gap) | range (far side of the 5-min range) | range_mid
+    be_at_r: float | None = None         # move the stop to the entry once price is this many R in profit
+    two_hour_rule: bool = True
+    vwap_filter: bool = False            # long only above session VWAP, short only below
+    drive_filter: bool = False           # trade only in the direction the 9:30-9:35 candle closed
+    max_trades: int = 99                 # per stock per day
 
 
 @dataclass
@@ -92,6 +102,7 @@ def _manage(t: Trade, bars: list[Bar], i: int, p: Params) -> int:
     s = 1 if long else -1
     risk = abs(t.entry - t.stop)
     be_mode = False
+    moved = False
     for k in range(i + 1, len(bars)):
         b = bars[k]
         px = reason = None
@@ -103,12 +114,16 @@ def _manage(t: Trade, bars: list[Bar], i: int, p: Params) -> int:
             px, reason = (max(b.open, t.target) if long else min(b.open, t.target)), "target"
         elif be_mode and ((long and b.high >= t.entry) or (not long and b.low <= t.entry)):
             px, reason = (max(b.open, t.entry) if long else min(b.open, t.entry)), "2h_breakeven"
-        elif b.ts + timedelta(minutes=1) - t.entry_time >= p.two_hour and not be_mode:
+        elif p.two_hour_rule and b.ts + timedelta(minutes=1) - t.entry_time >= p.two_hour and not be_mode:
             if s * (b.close - t.entry) > 0:
                 px, reason = b.close, "2h_profit"
             else:
                 be_mode = True       # losing at the 2-hour mark: hold for break-even (or stop / 15:55)
+        if px is None and p.be_at_r and not moved and s * ((b.high if long else b.low) - t.entry) >= p.be_at_r * risk:
+            t.stop, moved = t.entry, True      # from the next candle on, the stop sits at break-even
         if px is not None:
+            if reason == "stop" and moved:
+                reason = "breakeven_stop"
             t.exit, t.exit_reason, t.exit_time = round(px, 4), reason, b.ts + timedelta(minutes=1)
             t.r = (s * (px - t.entry) - 2 * SLIP) / risk
             return k
@@ -135,6 +150,12 @@ def run_day(symbol: str, day: date, pre: list[Bar], rth: list[Bar], p: Params | 
     all_bars = list(pre) + list(rth)
     emas = _ema_series(all_bars)
     off = len(pre)
+    vw, cum_pv, cum_v = [], 0.0, 0.0
+    for x in rth:
+        cum_pv += (x.high + x.low + x.close) / 3 * x.volume
+        cum_v += x.volume
+        vw.append(cum_pv / cum_v if cum_v else x.close)
+    drive = "long" if rng[-1].close > rng[0].open else "short" if rng[-1].close < rng[0].open else None
 
     trades: list[Trade] = []
     direction = None
@@ -159,16 +180,26 @@ def run_day(symbol: str, day: date, pre: list[Bar], rth: list[Bar], p: Params | 
             mid_px = top - p.retest_depth * (top - bottom) if long else bottom + p.retest_depth * (top - bottom)
             prev = rth[i - 1]
             if setup["retested"]:
-                engulf = (up and prev.close < prev.open and b.open <= prev.close and b.close >= prev.open) if long else \
-                         (down and prev.close > prev.open and b.open >= prev.close and b.close <= prev.open)
-                beyond = b.close > top if long else b.close < bottom
-                if engulf and beyond:
+                if p.entry_mode == "engulf":
+                    trig = (up and prev.close < prev.open and b.open <= prev.close and b.close >= prev.open) if long else \
+                           (down and prev.close > prev.open and b.open >= prev.close and b.close <= prev.open)
+                    trig = trig and (b.close > top if long else b.close < bottom)
+                elif p.entry_mode == "close_beyond":
+                    trig = (up and b.close > top) if long else (down and b.close < bottom)
+                else:  # reclaim
+                    trig = (up and b.close > hi) if long else (down and b.close < lo)
+                if trig:
                     e9, e20 = emas[off + i]
-                    if p.ema_filter and (e9 > e20) != long:
+                    if p.vwap_filter and ((b.close > vw[i]) != long):
+                        say(b, f"Entry candle, but price is on the wrong side of VWAP {vw[i]:.2f}: skipped")
+                    elif p.ema_filter and (e9 > e20) != long:
                         say(b, f"Engulfing candle, but 9 EMA {e9:.2f} is {'below' if long else 'above'} 20 EMA {e20:.2f}: skipped")
                     else:
                         brk = rth[setup["brk"]]
-                        stop = brk.low if long else brk.high
+                        stop = {"breakout": brk.low if long else brk.high,
+                                "fvg": bottom - 0.01 if long else top + 0.01,
+                                "range": lo if long else hi,
+                                "range_mid": (hi + lo) / 2}[p.stop_mode]
                         entry = b.close
                         risk = abs(entry - stop)
                         if risk <= 0 or (long and stop >= entry) or (not long and stop <= entry):
@@ -182,6 +213,9 @@ def run_day(symbol: str, day: date, pre: list[Bar], rth: list[Bar], p: Params | 
                                    f"9 EMA {e9:.2f} vs 20 EMA {e20:.2f}: agrees" if p.ema_filter else "EMA filter off",
                                    f"Entry {entry:.2f}, stop {stop:.2f} (breakout candle {'low' if long else 'high'}), "
                                    f"target {target:.2f} ({p.target_r:g}R), risk {risk:.2f}/share"]
+                            if len(trades) >= p.max_trades:
+                                say(b, "Max trades for the day reached")
+                                break
                             t = Trade(symbol, day, direction, hi, lo, brk.ts, (round(bottom, 4), round(top, 4)),
                                       b.ts + timedelta(minutes=1), entry, stop, target, why_entry=why)
                             say(b, f"ENTRY {direction} @ {entry:.2f} stop {stop:.2f} target {target:.2f}")
@@ -204,6 +238,8 @@ def run_day(symbol: str, day: date, pre: list[Bar], rth: list[Bar], p: Params | 
         for side in ("long", "short"):
             if direction and side != direction:
                 continue
+            if p.drive_filter and drive != side:
+                continue
             long = side == "long"
             if not ((long and b.close > hi and up) or (not long and b.close < lo and down)):
                 continue
@@ -217,7 +253,7 @@ def run_day(symbol: str, day: date, pre: list[Bar], rth: list[Bar], p: Params | 
                 fails.append(f"too small ({h:.2f} < 1/3 of range)")
             if h <= avg_h:
                 fails.append(f"not taller than the last {p.size_lookback} candles ({h:.2f} vs avg {avg_h:.2f})")
-            if b.volume <= avg_v:
+            if p.volume_filter and b.volume <= avg_v:
                 fails.append(f"volume {b.volume:,.0f} not above the last {p.vol_lookback} avg {avg_v:,.0f}")
             if fails:
                 say(b, f"Close {'above' if long else 'below'} the range, but the candle is weak: " + "; ".join(fails))
@@ -230,7 +266,7 @@ def run_day(symbol: str, day: date, pre: list[Bar], rth: list[Bar], p: Params | 
             if top <= bottom:
                 say(rth[i + 1], f"Strong breakout candle at {b.ts:%H:%M}, but no fair value gap with the candles around it")
                 continue
-            if not (bottom < hi and top > lo):
+            if p.require_overlap and not (bottom < hi and top > lo):
                 say(rth[i + 1], f"FVG {bottom:.2f}-{top:.2f} doesn't overlap the 5-min range: ignored")
                 continue
             setup = {"brk": i, "bottom": bottom, "top": top, "retested": False,
