@@ -1,0 +1,39 @@
+ORB 5-min FVG vs original ORB, 3-year backtest, run 2026-12-12 20:23 ET
+Tickers: SPY, QQQ, NVDA, TSLA, AAPL | A = 2023-10-16 to 2025-10-16 | B = 2025-10-17 to 2026-12-11
+1-min SIP candles. News days and half days skipped. $0.01/share each way. Stop checked before target.
+$ column = total at $100 risk per trade (no compounding).
+
+bot                    per trades  /month   win%    avgR  avgWin avgLoss    PF  totalR    $@100 maxDD_R streak
+ORB 5-min FVG (new)    A      185     7.7  34.6%  -0.126   +1.38   -0.92  0.79   -23.3    -2327    31.0     12
+ORB 5-min FVG (new)    B       83     6.0  37.3%  -0.001   +1.56   -0.93  1.00    -0.1       -7     7.6      6
+Original ORB           A      707    29.4  50.2%  +0.095   +0.95   -0.77  1.25   +67.0    +6704    14.2      9
+Original ORB           B      348    25.2  52.3%  +0.109   +0.88   -0.73  1.31   +37.9    +3790     8.6      6
+
+New bot: how trades ended (A | B)
+  target           35 trades avg +1.97R |    20 trades avg +1.98R
+  stop            108 trades avg -1.03R |    47 trades avg -1.02R
+  2h_profit        30 trades avg +0.65R |    11 trades avg +0.79R
+  2h_breakeven     12 trades avg -0.01R |     4 trades avg -0.01R
+  time              0 trades avg +0.00R |     1 trades avg -0.52R
+
+New bot: avg R by side and ticker, A | B (info only, not for tuning)
+  long       -0.173R (90) |     -0.123R (37)
+  short      -0.081R (95) |     +0.097R (46)
+  SPY        -0.034R (49) |     -0.033R (22)
+  QQQ        -0.053R (45) |     +0.038R (24)
+  NVDA       -0.343R (41) |     -0.237R (16)
+  TSLA       -0.114R (29) |     -0.095R (14)
+  AAPL       -0.087R (21) |      +0.695R (7)
+
+New bot: stock-days checked and why most had no trade (A | B)
+  stock-days checked: 2193 | 1252; with a trade: 182 | 83
+  FVG didn't overlap range                     769 |   428
+  failed FVG                                   459 |   191
+  breakout candles too weak                    396 |   354
+  strong breakout but no FVG                   191 |   121
+  FVG never retested 50%                       160 |    55
+  never closed outside the range                21 |    14
+  no engulfing / EMA disagreed after retest     15 |     6
+
+Check written before the test: avg R > 0 in BOTH periods with >= 30 trades each.
+RESULT: DOES NOT PASS
