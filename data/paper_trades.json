@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T15:56:47-05:00",
+ "generated": "2026-12-14T11:35:15-05:00",
  "trades": [
   {
    "id": 12827,
@@ -9458,7 +9458,29 @@
     "2026-12-11"
    ],
    "rules": null,
-   "shadow": null
+   "shadow": {
+    "current": {
+     "exit": 639.77,
+     "why": "time",
+     "at": "2026-12-11T15:55:00-05:00",
+     "pnl": 4.0,
+     "r": 0.038
+    },
+    "full": {
+     "exit": 640.28,
+     "why": "green",
+     "at": "2026-12-11T11:02:00-05:00",
+     "pnl": 11.14,
+     "r": 0.106
+    },
+    "reds": {
+     "exit": 639.77,
+     "why": "time",
+     "at": "2026-12-11T15:55:00-05:00",
+     "pnl": 4.0,
+     "r": 0.038
+    }
+   }
   },
   {
    "id": 12978,
@@ -9601,7 +9623,29 @@
     "2026-12-11"
    ],
    "rules": null,
-   "shadow": null
+   "shadow": {
+    "current": {
+     "exit": 705.73,
+     "why": "time",
+     "at": "2026-12-11T15:55:00-05:00",
+     "pnl": -35.55,
+     "r": -0.343
+    },
+    "full": {
+     "exit": 707.875,
+     "why": "green",
+     "at": "2026-12-11T11:12:00-05:00",
+     "pnl": 13.78,
+     "r": 0.133
+    },
+    "reds": {
+     "exit": 705.73,
+     "why": "time",
+     "at": "2026-12-11T15:55:00-05:00",
+     "pnl": -35.55,
+     "r": -0.343
+    }
+   }
   },
   {
    "id": 12979,
@@ -9734,6 +9778,160 @@
     "2026-12-11"
    ],
    "rules": null,
+   "shadow": {
+    "current": {
+     "exit": 348.55,
+     "why": "time",
+     "at": "2026-12-11T15:55:00-05:00",
+     "pnl": -42.24,
+     "r": -0.454
+    },
+    "full": {
+     "exit": 345.05,
+     "why": "even",
+     "at": "2026-12-11T11:46:00-05:00",
+     "pnl": -0.24,
+     "r": -0.003
+    },
+    "reds": {
+     "exit": 345.05,
+     "why": "even",
+     "at": "2026-12-11T11:46:00-05:00",
+     "pnl": -0.24,
+     "r": -0.003
+    }
+   }
+  },
+  {
+   "id": 12984,
+   "bot": "ORB",
+   "mode": "paper",
+   "n": 44,
+   "symbol": "AAPL",
+   "session_date": "2026-12-14",
+   "direction": "short",
+   "or_high": 340.19,
+   "or_low": 337.54,
+   "breakout_time": "2026-12-14T10:49:00-05:00",
+   "entry_time": "2026-12-14T11:01:00-05:00",
+   "entry": 336.889,
+   "stop": 340.19,
+   "target": 331.7525,
+   "target_label": "1.5R fixed",
+   "qty": 30,
+   "exit_time": null,
+   "exit": null,
+   "exit_reason": null,
+   "pnl": null,
+   "r_multiple": null,
+   "status": "open",
+   "days": [
+    "2026-12-14"
+   ],
+   "votes": [
+    {
+     "voter": "candle_body",
+     "vote": 1,
+     "why": "challenger: ok"
+    },
+    {
+     "voter": "close_location",
+     "vote": 1,
+     "why": "challenger: ok"
+    },
+    {
+     "voter": "daily_trend",
+     "vote": 1,
+     "why": "yesterday's close below the 20-day average"
+    },
+    {
+     "voter": "ema_trend",
+     "vote": 1,
+     "why": "EMA9 below EMA20"
+    },
+    {
+     "voter": "extension",
+     "vote": 1,
+     "why": "entry 0.3x range width past the edge"
+    },
+    {
+     "voter": "fvg_depth",
+     "vote": 1,
+     "why": "challenger: ok"
+    },
+    {
+     "voter": "rel_strength",
+     "vote": 1,
+     "why": "AAPL -0.87% vs SPY since the open"
+    },
+    {
+     "voter": "room",
+     "vote": 1,
+     "why": "clear path to target"
+    },
+    {
+     "voter": "vwap",
+     "vote": 1,
+     "why": "entry below VWAP 338.74"
+    },
+    {
+     "voter": "narrow_range",
+     "vote": 0,
+     "why": "opening range = 38% of the 14-day ATR"
+    },
+    {
+     "voter": "candle_force",
+     "vote": -1,
+     "why": "challenger: objects"
+    },
+    {
+     "voter": "gap",
+     "vote": -1,
+     "why": "gap +0.38% against the trade"
+    },
+    {
+     "voter": "market",
+     "vote": -1,
+     "why": "SPY +0.01% since the open"
+    },
+    {
+     "voter": "rsi",
+     "vote": -1,
+     "why": "RSI 28: already stretched"
+    },
+    {
+     "voter": "time_of_day",
+     "vote": -1,
+     "why": "entry 11:01"
+    },
+    {
+     "voter": "volume",
+     "vote": -1,
+     "why": "trigger candle volume 0.6x average"
+    }
+   ],
+   "log": [
+    "Range set: 337.54 - 340.19",
+    "09:55 Breakout long, close 340.32",
+    "09:56 FVG long 339.82-340.01",
+    "09:57 FVG 339.82-340.01 failed (closed through it)",
+    "10:49 Direction flipped to short",
+    "10:49 Breakout short, close 337.49",
+    "10:57 FVG short 337.19-337.40",
+    "10:59 ORB bot: AAPL FVG 337.19-337.40 retested 43% deep; rejection candle body 79% of range, closed in the bottom 21%; candle 0.6x the average 1-min range",
+    "10:59 Challenger: VETO -> no force: candle only 0.6x the recent average (needs 1x)",
+    "10:59 (shadow mode: challenger's veto recorded, trade still allowed)",
+    "10:59 Rejection candle, waiting 1 candle(s) for follow-through",
+    "11:00 ENTRY short @ 336.81, stop 340.19, target 331.75 (1.5R fixed), FVG 337.19-337.40"
+   ],
+   "fvg": [
+    337.19,
+    337.4
+   ],
+   "charts": [
+    "2026-12-14"
+   ],
+   "rules": null,
    "shadow": null
   }
  ],
@@ -9757,18 +9955,18 @@
  },
  "outcomes": {
   "ORB": {
-   "filtered": 27,
-   "fvg_failed": 14,
+   "filtered": 28,
+   "fvg_failed": 16,
    "news_day": 31,
-   "no_breakout": 5,
+   "no_breakout": 6,
    "no_data": 5,
    "no_fvg": 4,
    "no_retest": 13,
-   "traded": 41
+   "traded": 42
   },
   "NR7": {
    "news": 26,
-   "no_setup": 86,
+   "no_setup": 91,
    "traded": 23
   },
   "RSI(2)": {
@@ -9778,7 +9976,7 @@
   },
   "Vol Breakout": {
    "news": 26,
-   "no_setup": 24,
+   "no_setup": 29,
    "traded": 85
   }
  },
