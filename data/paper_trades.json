@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T11:35:15-05:00",
+ "generated": "2026-12-14T15:50:24-05:00",
  "trades": [
   {
    "id": 12827,
@@ -9819,12 +9819,12 @@
    "target": 331.7525,
    "target_label": "1.5R fixed",
    "qty": 30,
-   "exit_time": null,
-   "exit": null,
-   "exit_reason": null,
-   "pnl": null,
-   "r_multiple": null,
-   "status": "open",
+   "exit_time": "2026-12-14T15:10:42.320216-05:00",
+   "exit": 331.6793,
+   "exit_reason": "target",
+   "pnl": 156.29,
+   "r_multiple": 1.578,
+   "status": "closed",
    "days": [
     "2026-12-14"
    ],
@@ -9933,6 +9933,43 @@
    ],
    "rules": null,
    "shadow": null
+  },
+  {
+   "id": 12985,
+   "bot": "RSI(2)",
+   "mode": "paper_rsi2",
+   "n": 3,
+   "symbol": "AAPL",
+   "session_date": "2026-12-14",
+   "direction": "long",
+   "or_high": null,
+   "or_low": null,
+   "breakout_time": "2026-12-14T15:50:00.481502-05:00",
+   "entry_time": "2026-12-14T15:50:00.481504-05:00",
+   "entry": 332.585,
+   "stop": 318.5011,
+   "target": 343.795,
+   "target_label": "exit: close above 5-day avg (stop = 2xATR risk unit, not an order)",
+   "qty": 7,
+   "exit_time": null,
+   "exit": null,
+   "exit_reason": null,
+   "pnl": null,
+   "r_multiple": null,
+   "status": "open",
+   "days": [
+    "2026-12-14"
+   ],
+   "votes": [],
+   "log": [
+    "entered long: price 332.57, 200-day avg 309.30, RSI(2) 3.7; risk unit $14.08/sh"
+   ],
+   "fvg": null,
+   "charts": [
+    "2026-12-14"
+   ],
+   "rules": null,
+   "shadow": null
   }
  ],
  "bots": {
@@ -9971,8 +10008,8 @@
   },
   "RSI(2)": {
    "exited": 2,
-   "no_setup": 106,
-   "traded": 2
+   "no_setup": 110,
+   "traded": 3
   },
   "Vol Breakout": {
    "news": 26,
