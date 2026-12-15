@@ -1816,3 +1816,51 @@ Dashboard: /home/runner/work/orb-bot/orb-bot/reports/dashboard.html
 Dashboard: /home/runner/work/orb-bot/orb-bot/reports/dashboard.html
 [15:50:15] 5 NR7 Breakout (Crabel): account $9,992.27
 [15:50:15] 6 Volatility Breakout (Williams): account $10,873.50
+===== Tue 12/15/2026 08:42:20 prior-day bots (GitHub) =====
+[08:42:31] 5 NR7 Breakout (Crabel) SPY 2026-12-14: no setup
+[08:42:31] 5 NR7 Breakout (Crabel) QQQ 2026-12-14: no setup
+[08:42:31] 5 NR7 Breakout (Crabel) NVDA 2026-12-14: no setup
+[08:42:31] 5 NR7 Breakout (Crabel) TSLA 2026-12-14: long 11 sh @ 357.22 09:30, stop 348.27, exit 364.27 15:55 (time) P&L $+77.33
+[08:42:31] 5 NR7 Breakout (Crabel) AAPL 2026-12-14: short 47 sh @ 338.14 09:32, stop 340.25, exit 340.25 09:55 (stop) P&L $-100.17
+[08:42:31] 5 NR7 Breakout (Crabel): account $9,969.43
+[08:42:31] 6 Volatility Breakout (Williams) SPY 2026-12-14: short 22 sh @ 702.73 11:51, stop 707.55, exit 699.78 15:55 (time) P&L $+64.46
+[08:42:31] 6 Volatility Breakout (Williams) QQQ 2026-12-14: long 16 sh @ 648.38 09:39, stop 641.58, exit 641.58 11:45 (stop) P&L $-109.16
+[08:42:31] 6 Volatility Breakout (Williams) NVDA 2026-12-14: short 42 sh @ 124.79 12:27, stop 127.31, exit 124.90 15:55 (time) P&L $-5.46
+[08:42:31] 6 Volatility Breakout (Williams) TSLA 2026-12-14: long 23 sh @ 361.89 09:32, stop 357.22, exit 364.27 15:55 (time) P&L $+54.17
+[08:42:31] 6 Volatility Breakout (Williams) AAPL 2026-12-14: short 51 sh @ 337.68 09:34, stop 339.78, exit 339.78 09:42 (stop) P&L $-108.19
+[08:42:31] 6 Volatility Breakout (Williams): account $10,769.32
+===== Tue 12/15/2026 08:42:31 capped copy bots (GitHub) =====
+[08:42:37] Copy ORB (own cap) 2026-12-14: 1 trades, $+147.20
+[08:42:37] Copy NR7 (own cap) 2026-12-14: 3 trades, $+207.59 | cap hit, stopped for the day
+[08:42:37] Copy Vol Breakout (own cap) 2026-12-14: 7 trades, $+116.37
+[08:42:37] Copy ORB (shared cap) 2026-12-14: 0 trades, $+0.00 | cap hit, stopped for the day
+[08:42:37] Copy NR7 (shared cap) 2026-12-14: 2 trades, $+118.88 | cap hit, stopped for the day
+[08:42:37] Copy Vol Breakout (shared cap) 2026-12-14: 2 trades, $+102.83 | cap hit, stopped for the day
+[08:42:37] Copies sharing one cap 2026-12-14: $+221.71 total | cap hit
+===== Tue 12/15/2026 08:42:37 morning (GitHub) =====
+[08:42:37] Risk per trade today: $102.83 (compound sizing, factor 1.03)
+[08:42:37] ORB bot (orb_fvg, 1-min) | paper | broker orders: ON
+[08:42:37] Waiting 47 min for the open...
+[09:30:05] Morning run: taking entries until 11:35 ET; Alpaca holds stops/targets after that
+[09:30:09] SPY: levels {'prior day high': 711.64, 'prior day low': 697.35}
+[09:30:09] QQQ: levels {'prior day high': 650.16, 'prior day low': 631.76, 'premarket high': 639.22, 'premarket low': 636.95}
+[09:30:09] NVDA: levels {'prior day high': 129.67, 'prior day low': 123.54, 'premarket high': 124.03, 'premarket low': 124.03}
+[09:30:09] TSLA: levels {'prior day high': 370.58, 'prior day low': 355.5, 'premarket high': 371.88, 'premarket low': 371.88}
+[09:30:09] AAPL: levels {'prior day high': 340.46, 'prior day low': 331.28, 'premarket high': 332.12, 'premarket low': 331.51}
+[10:56:16] TSLA: 10:55 ORB bot: TSLA FVG 369.12-370.01 retested 43% deep; rejection candle body 71% of range, closed in the bottom 0%; candle 0.5x the average 1-min range
+[10:56:16] TSLA: 10:55 Challenger: VETO -> no force: candle only 0.5x the recent average (needs 1x)
+[10:56:16] TSLA: 10:55 (shadow mode: challenger's veto recorded, trade still allowed)
+[10:57:17] TSLA: ENTERED short 9 sh @ ~368.18 stop 379.01 target 351.92 (1.5R fixed)
+[10:57:17] TSLA: Panel vote on TSLA: 9 for, 5 against (net +4)
+[10:57:17] TSLA:   FOR: vwap (entry below VWAP 374.51); ema_trend (EMA9 below EMA20); daily_trend (yesterday's close below the 20-day average); market (SPY -1.00% since the open); rel_strength (TSLA -1.03% vs SPY since the open); extension (entry 0.2x range width past the edge); fvg_depth (challenger: ok); candle_body (challenger: ok); close_location (challenger: ok)
+[10:57:17] TSLA:   AGAINST: gap (gap +3.69% against the trade); rsi (RSI 30: already stretched); volume (trigger candle volume 0.6x average); room (blocked by prior day low 355.50, prior close 362.43); candle_force (challenger: objects)
+[11:15:13] NVDA: 11:14 ORB bot: NVDA FVG 121.77-122.25 retested 87% deep; rejection candle body 70% of range, closed in the bottom 6%; candle 1.4x the average 1-min range
+[11:15:13] NVDA: 11:14 Challenger: no objections -> DOUBLE ACCEPTED
+[11:35:08] SPY: no_retest
+[11:35:08] QQQ: fvg_failed
+[11:35:08] NVDA: filtered
+[11:35:08] TSLA: still open, Alpaca's stop/target protect it; close-out run handles 15:55
+[11:35:08] TSLA: traded
+[11:35:08] AAPL: no_fvg
+[11:35:08] Done for today.
+Dashboard: /home/runner/work/orb-bot/orb-bot/reports/dashboard.html
