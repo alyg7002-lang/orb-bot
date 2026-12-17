@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-17T11:35:05-05:00",
+ "generated": "2026-12-17T15:55:33-05:00",
  "alpaca": {
-  "orders_checked": 77,
+  "orders_checked": 78,
   "trades_checked": 48,
   "issues": [],
   "fills": {
@@ -289,9 +289,9 @@
    },
    "13045": {
     "entry_fill": 378.01,
-    "entry_at": "2026-12-17T14:52:13.188773+00:00",
-    "exit_fill": null,
-    "exit_at": null
+    "entry_at": "2026-12-17T14:52:13.188774+00:00",
+    "exit_fill": 375.41,
+    "exit_at": "2026-12-17T20:55:10.281108+00:00"
    }
   }
  },
@@ -316,8 +316,8 @@
   "paper_rsi2": {
    "bot": "RSI(2)",
    "first_day": "2026-11-04",
-   "days_logged": 25,
-   "last_day": "2026-12-16",
+   "days_logged": 26,
+   "last_day": "2026-12-17",
    "missing": [
     "2026-11-16",
     "2026-11-23",

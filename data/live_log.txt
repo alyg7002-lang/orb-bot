@@ -2006,3 +2006,20 @@ Dashboard: /home/runner/work/orb-bot/orb-bot/reports/dashboard.html
 [11:35:03] AAPL: fvg_failed
 [11:35:03] Done for today.
 Dashboard: /home/runner/work/orb-bot/orb-bot/reports/dashboard.html
+===== Thu 12/17/2026 15:39:15 RSI(2) bot (GitHub) =====
+[15:39:16] RSI(2): waiting 11 min until 15:50 ET to decide
+[15:50:00] RSI(2) bot | account $10,082.37 | risk 1% per trade (2 x ATR risk unit) | journal-only paper
+[15:50:00] RSI(2) SPY: no setup (price 716.88, 200-day avg 735.64, RSI(2) 86.3)
+[15:50:00] RSI(2) QQQ: no setup (price 664.63, 200-day avg 686.78, RSI(2) 91.2)
+[15:50:00] RSI(2) NVDA: no setup (price 137.46, 200-day avg 199.14, RSI(2) 89.7)
+[15:50:00] RSI(2) TSLA: no setup (price 375.49, 200-day avg 379.13, RSI(2) 89.0)
+[15:50:00] RSI(2) AAPL: holding long from 332.58 (price 328.23, 5-day avg 330.76, held 3 day(s))
+===== Thu 12/17/2026 15:50:00 close-out (GitHub) =====
+[15:50:01] Close-out: waiting 5 min until 15:55 ET
+[15:55:00] TSLA: cancel of stop leg skipped ({"code":42210000,"message":"order pending cancel"})
+[15:55:10] TSLA: EXIT time @ 375.41  P&L $-39.00
+[15:55:10] TSLA: LOSS review - voters who called it (argued against): daily_trend, rsi, volume, fvg_depth, candle_force
+[15:55:10] Close-out done.
+Dashboard: /home/runner/work/orb-bot/orb-bot/reports/dashboard.html
+[15:55:23] 5 NR7 Breakout (Crabel): account $9,969.43
+[15:55:23] 6 Volatility Breakout (Williams): account $10,494.93
