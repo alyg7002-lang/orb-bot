@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T15:55:33-05:00",
+ "generated": "2026-12-18T11:35:15-05:00",
  "trades": [
   {
    "id": 12827,
@@ -10242,7 +10242,8 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
    ],
    "votes": [],
    "log": [
@@ -10253,7 +10254,8 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
    ],
    "rules": null,
    "shadow": null
@@ -11005,6 +11007,43 @@
    "shadow": null
   },
   {
+   "id": 13048,
+   "bot": "Vol Breakout",
+   "mode": "paper_vol_breakout",
+   "n": 99,
+   "symbol": "NVDA",
+   "session_date": "2026-12-17",
+   "direction": "long",
+   "or_high": null,
+   "or_low": null,
+   "breakout_time": "2026-12-17T09:37:00-05:00",
+   "entry_time": "2026-12-17T09:37:00-05:00",
+   "entry": 133.495,
+   "stop": 130.4,
+   "target": null,
+   "target_label": "6 Volatility Breakout (Williams) (journal-only paper)",
+   "qty": 34,
+   "exit_time": "2026-12-17T15:55:00-05:00",
+   "exit": 137.59,
+   "exit_reason": "time",
+   "pnl": 138.55,
+   "r_multiple": 1.317,
+   "status": "closed",
+   "days": [
+    "2026-12-17"
+   ],
+   "votes": [],
+   "log": [
+    "long 34 sh @ 133.50 09:37, stop 130.40, exit 137.59 15:55 (time) P&L $+138.55"
+   ],
+   "fvg": null,
+   "charts": [
+    "2026-12-17"
+   ],
+   "rules": null,
+   "shadow": null
+  },
+  {
    "id": 13045,
    "bot": "ORB",
    "mode": "paper",
@@ -11130,6 +11169,433 @@
     "2026-12-17"
    ],
    "rules": null,
+   "shadow": {
+    "current": {
+     "exit": 375.61,
+     "why": "time",
+     "at": "2026-12-17T15:55:00-05:00",
+     "pnl": -36.3,
+     "r": -0.373
+    },
+    "full": {
+     "exit": 378.284,
+     "why": "green",
+     "at": "2026-12-17T10:22:00-05:00",
+     "pnl": 3.81,
+     "r": 0.039
+    },
+    "reds": {
+     "exit": 375.61,
+     "why": "time",
+     "at": "2026-12-17T15:55:00-05:00",
+     "pnl": -36.3,
+     "r": -0.373
+    }
+   }
+  },
+  {
+   "id": 13049,
+   "bot": "Vol Breakout",
+   "mode": "paper_vol_breakout",
+   "n": 100,
+   "symbol": "TSLA",
+   "session_date": "2026-12-17",
+   "direction": "long",
+   "or_high": null,
+   "or_low": null,
+   "breakout_time": "2026-12-17T09:54:00-05:00",
+   "entry_time": "2026-12-17T09:54:00-05:00",
+   "entry": 379.395,
+   "stop": 373.045,
+   "target": null,
+   "target_label": "6 Volatility Breakout (Williams) (journal-only paper)",
+   "qty": 17,
+   "exit_time": "2026-12-17T14:29:00-05:00",
+   "exit": 373.045,
+   "exit_reason": "stop",
+   "pnl": -108.29,
+   "r_multiple": -1.003,
+   "status": "closed",
+   "days": [
+    "2026-12-17"
+   ],
+   "votes": [],
+   "log": [
+    "long 17 sh @ 379.39 09:54, stop 373.05, exit 373.05 14:29 (stop) P&L $-108.29"
+   ],
+   "fvg": null,
+   "charts": [
+    "2026-12-17"
+   ],
+   "rules": null,
+   "shadow": null
+  },
+  {
+   "id": 13046,
+   "bot": "Vol Breakout",
+   "mode": "paper_vol_breakout",
+   "n": 101,
+   "symbol": "SPY",
+   "session_date": "2026-12-17",
+   "direction": "long",
+   "or_high": null,
+   "or_low": null,
+   "breakout_time": "2026-12-17T09:55:00-05:00",
+   "entry_time": "2026-12-17T09:55:00-05:00",
+   "entry": 710.34,
+   "stop": 704.91,
+   "target": null,
+   "target_label": "6 Volatility Breakout (Williams) (journal-only paper)",
+   "qty": 19,
+   "exit_time": "2026-12-17T15:55:00-05:00",
+   "exit": 717.36,
+   "exit_reason": "time",
+   "pnl": 133.0,
+   "r_multiple": 1.289,
+   "status": "closed",
+   "days": [
+    "2026-12-17"
+   ],
+   "votes": [],
+   "log": [
+    "long 19 sh @ 710.34 09:55, stop 704.91, exit 717.36 15:55 (time) P&L $+133.00"
+   ],
+   "fvg": null,
+   "charts": [
+    "2026-12-17"
+   ],
+   "rules": null,
+   "shadow": null
+  },
+  {
+   "id": 13047,
+   "bot": "Vol Breakout",
+   "mode": "paper_vol_breakout",
+   "n": 102,
+   "symbol": "QQQ",
+   "session_date": "2026-12-17",
+   "direction": "long",
+   "or_high": null,
+   "or_low": null,
+   "breakout_time": "2026-12-17T09:55:00-05:00",
+   "entry_time": "2026-12-17T09:55:00-05:00",
+   "entry": 657.705,
+   "stop": 650.66,
+   "target": null,
+   "target_label": "6 Volatility Breakout (Williams) (journal-only paper)",
+   "qty": 15,
+   "exit_time": "2026-12-17T15:55:00-05:00",
+   "exit": 665.28,
+   "exit_reason": "time",
+   "pnl": 113.32,
+   "r_multiple": 1.072,
+   "status": "closed",
+   "days": [
+    "2026-12-17"
+   ],
+   "votes": [],
+   "log": [
+    "long 15 sh @ 657.71 09:55, stop 650.66, exit 665.28 15:55 (time) P&L $+113.32"
+   ],
+   "fvg": null,
+   "charts": [
+    "2026-12-17"
+   ],
+   "rules": null,
+   "shadow": null
+  },
+  {
+   "id": 13050,
+   "bot": "Vol Breakout",
+   "mode": "paper_vol_breakout",
+   "n": 103,
+   "symbol": "AAPL",
+   "session_date": "2026-12-17",
+   "direction": "long",
+   "or_high": null,
+   "or_low": null,
+   "breakout_time": "2026-12-17T11:31:00-05:00",
+   "entry_time": "2026-12-17T11:31:00-05:00",
+   "entry": 328.85,
+   "stop": 326.2,
+   "target": null,
+   "target_label": "6 Volatility Breakout (Williams) (journal-only paper)",
+   "qty": 40,
+   "exit_time": "2026-12-17T15:55:00-05:00",
+   "exit": 328.14,
+   "exit_reason": "time",
+   "pnl": -29.2,
+   "r_multiple": -0.275,
+   "status": "closed",
+   "days": [
+    "2026-12-17"
+   ],
+   "votes": [],
+   "log": [
+    "long 40 sh @ 328.85 11:31, stop 326.20, exit 328.14 15:55 (time) P&L $-29.20"
+   ],
+   "fvg": null,
+   "charts": [
+    "2026-12-17"
+   ],
+   "rules": null,
+   "shadow": null
+  },
+  {
+   "id": 13063,
+   "bot": "ORB",
+   "mode": "paper",
+   "n": 49,
+   "symbol": "SPY",
+   "session_date": "2026-12-18",
+   "direction": "long",
+   "or_high": 718.05,
+   "or_low": 714.71,
+   "breakout_time": "2026-12-18T09:45:00-05:00",
+   "entry_time": "2026-12-18T10:01:00-05:00",
+   "entry": 718.08,
+   "stop": 714.71,
+   "target": 723.885,
+   "target_label": "1.5R fixed",
+   "qty": 27,
+   "exit_time": "2026-12-18T10:50:02.501087-05:00",
+   "exit": 723.88,
+   "exit_reason": "target",
+   "pnl": 156.6,
+   "r_multiple": 1.721,
+   "status": "closed",
+   "days": [
+    "2026-12-18"
+   ],
+   "votes": [
+    {
+     "voter": "close_location",
+     "vote": 1,
+     "why": "challenger: ok"
+    },
+    {
+     "voter": "daily_trend",
+     "vote": 1,
+     "why": "yesterday's close above the 20-day average"
+    },
+    {
+     "voter": "ema_trend",
+     "vote": 1,
+     "why": "EMA9 above EMA20"
+    },
+    {
+     "voter": "extension",
+     "vote": 1,
+     "why": "entry 0.1x range width past the edge"
+    },
+    {
+     "voter": "market",
+     "vote": 1,
+     "why": "SPY +0.21% since the open"
+    },
+    {
+     "voter": "narrow_range",
+     "vote": 1,
+     "why": "opening range = 29% of the 14-day ATR"
+    },
+    {
+     "voter": "time_of_day",
+     "vote": 1,
+     "why": "entry 10:01"
+    },
+    {
+     "voter": "volume",
+     "vote": 1,
+     "why": "trigger candle volume 1.8x average"
+    },
+    {
+     "voter": "vwap",
+     "vote": 1,
+     "why": "entry above VWAP 717.59"
+    },
+    {
+     "voter": "rel_strength",
+     "vote": 0,
+     "why": "SPY itself"
+    },
+    {
+     "voter": "rsi",
+     "vote": 0,
+     "why": "RSI 54: neutral"
+    },
+    {
+     "voter": "candle_body",
+     "vote": -1,
+     "why": "challenger: objects"
+    },
+    {
+     "voter": "candle_force",
+     "vote": -1,
+     "why": "challenger: objects"
+    },
+    {
+     "voter": "fvg_depth",
+     "vote": -1,
+     "why": "challenger: objects"
+    },
+    {
+     "voter": "gap",
+     "vote": -1,
+     "why": "gap -0.31% against the trade"
+    },
+    {
+     "voter": "room",
+     "vote": -1,
+     "why": "blocked by prior day high 719.24, prior close 719.09"
+    }
+   ],
+   "log": [
+    "Range set: 714.71 - 718.05",
+    "09:45 Breakout long, close 718.10",
+    "09:45 FVG long 717.33-717.72",
+    "09:56 ORB bot: SPY FVG 717.33-717.72 retested 15% deep; rejection candle body 38% of range, closed in the top 0%; candle 0.9x the average 1-min range",
+    "09:56 Challenger: VETO -> shallow retest: only 15% into the gap (needs 25%); weak body: 38% of the candle (needs 50%); no force: candle only 0.9x the recent average (needs 1x)",
+    "09:56 (shadow mode: challenger's veto recorded, trade still allowed)",
+    "09:56 Rejection candle, waiting 1 candle(s) for follow-through",
+    "10:00 ENTRY long @ 718.38, stop 714.71, target 723.88 (1.5R fixed), FVG 717.33-717.72"
+   ],
+   "fvg": [
+    717.33,
+    717.72
+   ],
+   "charts": [
+    "2026-12-18"
+   ],
+   "rules": null,
+   "shadow": null
+  },
+  {
+   "id": 13064,
+   "bot": "ORB",
+   "mode": "paper",
+   "n": 50,
+   "symbol": "QQQ",
+   "session_date": "2026-12-18",
+   "direction": "long",
+   "or_high": 667.78,
+   "or_low": 663.33,
+   "breakout_time": "2026-12-18T09:47:00-05:00",
+   "entry_time": "2026-12-18T10:37:00-05:00",
+   "entry": 669.3761,
+   "stop": 663.33,
+   "target": 677.155,
+   "target_label": "1.5R fixed",
+   "qty": 18,
+   "exit_time": null,
+   "exit": null,
+   "exit_reason": null,
+   "pnl": null,
+   "r_multiple": null,
+   "status": "open",
+   "days": [
+    "2026-12-18"
+   ],
+   "votes": [
+    {
+     "voter": "candle_body",
+     "vote": 1,
+     "why": "challenger: ok"
+    },
+    {
+     "voter": "candle_force",
+     "vote": 1,
+     "why": "challenger: ok"
+    },
+    {
+     "voter": "close_location",
+     "vote": 1,
+     "why": "challenger: ok"
+    },
+    {
+     "voter": "daily_trend",
+     "vote": 1,
+     "why": "yesterday's close above the 20-day average"
+    },
+    {
+     "voter": "ema_trend",
+     "vote": 1,
+     "why": "EMA9 above EMA20"
+    },
+    {
+     "voter": "extension",
+     "vote": 1,
+     "why": "entry 0.2x range width past the edge"
+    },
+    {
+     "voter": "fvg_depth",
+     "vote": 1,
+     "why": "challenger: ok"
+    },
+    {
+     "voter": "market",
+     "vote": 1,
+     "why": "SPY +0.68% since the open"
+    },
+    {
+     "voter": "narrow_range",
+     "vote": 1,
+     "why": "opening range = 29% of the 14-day ATR"
+    },
+    {
+     "voter": "room",
+     "vote": 1,
+     "why": "clear path to target"
+    },
+    {
+     "voter": "vwap",
+     "vote": 1,
+     "why": "entry above VWAP 666.84"
+    },
+    {
+     "voter": "rsi",
+     "vote": 0,
+     "why": "RSI 59: neutral"
+    },
+    {
+     "voter": "time_of_day",
+     "vote": 0,
+     "why": "entry 10:37"
+    },
+    {
+     "voter": "gap",
+     "vote": -1,
+     "why": "gap -0.40% against the trade"
+    },
+    {
+     "voter": "rel_strength",
+     "vote": -1,
+     "why": "QQQ -0.08% vs SPY since the open"
+    },
+    {
+     "voter": "volume",
+     "vote": -1,
+     "why": "trigger candle volume 0.4x average"
+    }
+   ],
+   "log": [
+    "Range set: 663.33 - 667.78",
+    "09:47 Breakout long, close 667.79",
+    "09:51 FVG long 668.16-668.55",
+    "09:54 FVG 668.16-668.55 failed (closed through it)",
+    "10:22 FVG long 667.08-668.01",
+    "10:35 ORB bot: QQQ FVG 667.08-668.01 retested 67% deep; rejection candle body 94% of range, closed in the top 6%; candle 2.0x the average 1-min range",
+    "10:35 Challenger: no objections -> DOUBLE ACCEPTED",
+    "10:35 Rejection candle, waiting 1 candle(s) for follow-through",
+    "10:36 ENTRY long @ 668.86, stop 663.33, target 677.15 (1.5R fixed), FVG 667.08-668.01"
+   ],
+   "fvg": [
+    667.08,
+    668.01
+   ],
+   "charts": [
+    "2026-12-18"
+   ],
+   "rules": null,
    "shadow": null
   }
  ],
@@ -11153,18 +11619,18 @@
  },
  "outcomes": {
   "ORB": {
-   "filtered": 31,
-   "fvg_failed": 20,
+   "filtered": 33,
+   "fvg_failed": 21,
    "news_day": 31,
    "no_breakout": 6,
    "no_data": 5,
    "no_fvg": 5,
    "no_retest": 16,
-   "traded": 46
+   "traded": 48
   },
   "NR7": {
    "news": 26,
-   "no_setup": 104,
+   "no_setup": 109,
    "traded": 25
   },
   "RSI(2)": {
@@ -11176,7 +11642,7 @@
   "Vol Breakout": {
    "news": 26,
    "no_setup": 31,
-   "traded": 98
+   "traded": 103
   }
  },
  "shadow_start": "2026-11-04"
