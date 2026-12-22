@@ -2223,3 +2223,23 @@ Dashboard: /home/runner/work/orb-bot/orb-bot/reports/dashboard.html
 [11:35:08] AAPL: no_fvg
 [11:35:08] Done for today.
 Dashboard: /home/runner/work/orb-bot/orb-bot/reports/dashboard.html
+===== Tue 12/22/2026 14:36:47 RSI(2) bot (GitHub) =====
+[14:36:48] RSI(2): waiting 73 min until 15:50 ET to decide
+[15:50:00] RSI(2) bot | account $10,116.11 | risk 1% per trade (2 x ATR risk unit) | journal-only paper
+[15:50:00] RSI(2) SPY: no setup (price 728.16, 200-day avg 736.43, RSI(2) 66.2)
+[15:50:00] RSI(2) QQQ: no setup (price 668.13, 200-day avg 687.83, RSI(2) 40.8)
+[15:50:00] RSI(2) NVDA: no setup (price 135.18, 200-day avg 198.51, RSI(2) 32.0)
+[15:50:00] RSI(2) TSLA: no setup (price 391.67, 200-day avg 379.01, RSI(2) 85.0)
+[15:50:00] RSI(2) AAPL: no setup (price 342.10, 200-day avg 311.48, RSI(2) 92.5)
+===== Tue 12/22/2026 15:50:00 close-out (GitHub) =====
+[15:50:01] Close-out: waiting 5 min until 15:55 ET
+[15:55:00] SPY: cancel of stop leg skipped ({"code":42210000,"message":"order pending cancel"})
+[15:55:11] SPY: EXIT time @ 728.59  P&L $-85.02
+[15:55:11] SPY: LOSS review - voters who called it (argued against): daily_trend, candle_force
+[15:55:12] QQQ: cancel of stop leg skipped ({"code":42210000,"message":"order pending cancel"})
+[15:55:43] QQQ: EXIT time @ 669.47  P&L $-65.25
+[15:55:43] QQQ: LOSS review - voters who called it (argued against): daily_trend, volume, fvg_depth, candle_force
+[15:55:43] Close-out done.
+Dashboard: /home/runner/work/orb-bot/orb-bot/reports/dashboard.html
+[15:55:55] 5 NR7 Breakout (Crabel): account $9,969.43
+[15:55:55] 6 Volatility Breakout (Williams): account $10,981.21
