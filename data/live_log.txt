@@ -2243,3 +2243,41 @@ Dashboard: /home/runner/work/orb-bot/orb-bot/reports/dashboard.html
 Dashboard: /home/runner/work/orb-bot/orb-bot/reports/dashboard.html
 [15:55:55] 5 NR7 Breakout (Crabel): account $9,969.43
 [15:55:55] 6 Volatility Breakout (Williams): account $10,981.21
+===== Wed 12/23/2026 08:43:16 prior-day bots (GitHub) =====
+[08:43:27] 5 NR7 Breakout (Crabel) SPY 2026-12-22: short 34 sh @ 728.34 09:30, stop 730.90, exit 728.09 15:55 (time) P&L $+7.82
+[08:43:27] 5 NR7 Breakout (Crabel) QQQ 2026-12-22: short 14 sh @ 670.20 09:30, stop 677.27, exit 668.07 15:55 (time) P&L $+29.54
+[08:43:27] 5 NR7 Breakout (Crabel) NVDA 2026-12-22: no setup
+[08:43:27] 5 NR7 Breakout (Crabel) TSLA 2026-12-22: no setup
+[08:43:27] 5 NR7 Breakout (Crabel) AAPL 2026-12-22: no setup
+[08:43:27] 5 NR7 Breakout (Crabel): account $10,006.79
+[08:43:27] 6 Volatility Breakout (Williams) SPY 2026-12-22: short 34 sh @ 726.34 10:01, stop 728.89, exit 728.09 15:55 (time) P&L $-60.10
+[08:43:27] 6 Volatility Breakout (Williams) QQQ 2026-12-22: short 25 sh @ 665.86 10:08, stop 670.20, exit 668.07 15:55 (time) P&L $-55.67
+[08:43:27] 6 Volatility Breakout (Williams) NVDA 2026-12-22: no setup
+[08:43:27] 6 Volatility Breakout (Williams) TSLA 2026-12-22: no setup
+[08:43:27] 6 Volatility Breakout (Williams) AAPL 2026-12-22: short 32 sh @ 341.75 11:07, stop 345.04, exit 341.32 15:55 (time) P&L $+12.96
+[08:43:27] 6 Volatility Breakout (Williams): account $10,878.40
+===== Wed 12/23/2026 08:43:27 capped copy bots (GitHub) =====
+[08:43:34] Copy ORB (own cap) 2026-12-22: 2 trades, $-62.21
+[08:43:34] Copy NR7 (own cap) 2026-12-22: 2 trades, $+203.90 | cap hit, stopped for the day
+[08:43:34] Copy Vol Breakout (own cap) 2026-12-22: 3 trades, $-99.16
+[08:43:34] Copy ORB (shared cap) 2026-12-22: 2 trades, $-18.65 | cap hit, stopped for the day
+[08:43:34] Copy NR7 (shared cap) 2026-12-22: 2 trades, $+163.08 | cap hit, stopped for the day
+[08:43:34] Copy Vol Breakout (shared cap) 2026-12-22: 3 trades, $+58.09 | cap hit, stopped for the day
+[08:43:34] Copies sharing one cap 2026-12-22: $+202.52 total | cap hit
+===== Wed 12/23/2026 08:43:34 morning (GitHub) =====
+[08:43:34] Risk per trade today: $102.53 (compound sizing, factor 1.03)
+[08:43:34] ORB bot (orb_fvg, 1-min) | paper | broker orders: ON
+[08:43:34] Waiting 46 min for the open...
+[09:30:05] Morning run: taking entries until 11:35 ET; Alpaca holds stops/targets after that
+[09:30:09] SPY: levels {'prior day high': 729.06, 'prior day low': 724.55, 'premarket high': 728.88, 'premarket low': 728.85}
+[09:30:09] QQQ: levels {'prior day high': 670.27, 'prior day low': 663.36, 'premarket high': 669.87, 'premarket low': 667.65}
+[09:30:09] NVDA: levels {'prior day high': 136.45, 'prior day low': 133.89, 'premarket high': 135.81, 'premarket low': 134.09}
+[09:30:09] TSLA: levels {'prior day high': 393.13, 'prior day low': 382.68}
+[09:30:09] AAPL: levels {'prior day high': 345.62, 'prior day low': 340.72}
+[11:35:07] SPY: no_breakout
+[11:35:07] QQQ: fvg_failed
+[11:35:07] NVDA: no_breakout
+[11:35:07] TSLA: fvg_failed
+[11:35:07] AAPL: no_breakout
+[11:35:07] Done for today.
+Dashboard: /home/runner/work/orb-bot/orb-bot/reports/dashboard.html
