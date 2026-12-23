@@ -39,7 +39,7 @@ on:
         required: true
         default: "morning"
         type: choice
-        options: [auto, morning, close, rsi2, pdhl, pdhl-test, copies, copies-test, review]
+        options: [auto, morning, close, rsi2, rsi2-test, pdhl, pdhl-test, copies, copies-test, review]
 
 permissions:
   contents: write
@@ -51,7 +51,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 355    # half days: a run that starts at 8:07 stays on until 13:01
     env:
       ALPACA_API_KEY: ${{ secrets.ALPACA_API_KEY }}
       ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
@@ -59,6 +59,11 @@ jobs:
       TZ: America/New_York
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Newest main, not the commit that triggered the run. A run that waited in the queue used to
+          # start from the old journal, redo the finished close-out and fail to save (12/22).
+          ref: ${{ github.ref }}
+          fetch-depth: 100
 
       - name: Decide which run this is
         id: which
@@ -69,14 +74,18 @@ jobs:
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.job }}" != "auto" ]; then
             echo "job=${{ inputs.job }}" >> "$GITHUB_OUTPUT"
           elif [ "${{ github.event_name }}" = "push" ]; then
-            echo "job=$(awk '{print $1; exit}' .github/run-now)" >> "$GITHUB_OUTPUT"
-            echo "args=$(awk '{$1=""; print; exit}' .github/run-now)" >> "$GITHUB_OUTPUT"
-          elif python3 scripts/in_window.py 08:00 11:20; then
-            echo "job=morning" >> "$GITHUB_OUTPUT"
-          elif python3 scripts/in_window.py 14:30 15:50; then
-            echo "job=close" >> "$GITHUB_OUTPUT"
+            # what the triggering commit asked for, even if the file changed again since
+            ASK="$(git show "$GITHUB_SHA:.github/run-now" 2>/dev/null || cat .github/run-now)"
+            JOB="$(echo "$ASK" | awk '{print $1; exit}')"
+            if bash scripts/already_ran.sh "$JOB"; then JOB=skip; fi
+            echo "job=$JOB" >> "$GITHUB_OUTPUT"
+            echo "args=$(echo "$ASK" | awk '{$1=""; print; exit}')" >> "$GITHUB_OUTPUT"
           else
-            echo "job=skip" >> "$GITHUB_OUTPUT"
+            JOB=skip
+            if python3 scripts/in_window.py 08:00 11:20; then JOB=morning
+            elif python3 scripts/in_window.py 14:30 15:50; then JOB=close; fi
+            if bash scripts/already_ran.sh "$JOB"; then JOB=skip; fi
+            echo "job=$JOB" >> "$GITHUB_OUTPUT"
           fi
 
       - uses: actions/setup-python@v5
@@ -180,6 +189,8 @@ jobs:
           git config user.email "orb-bot@users.noreply.github.com"
           git add data/journal.db data/live_log.txt reports/dashboard.html data/charts data/paper_trades.json data/health.json || true
           if git diff --cached --quiet; then echo "nothing to save"; exit 0; fi
-          git commit -m "Bot ${{ steps.which.outputs.job }} run $(date '+%Y-%m-%d %H:%M ET')"
+          # "(failed)" = a step above broke, so scripts/already_ran.sh still lets a backup trigger retry
+          if [ "${{ job.status }}" = "success" ]; then NOTE=""; else NOTE=" (failed)"; fi
+          git commit -m "Bot ${{ steps.which.outputs.job }} run $(date '+%Y-%m-%d %H:%M ET')$NOTE"
           for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
           exit 1

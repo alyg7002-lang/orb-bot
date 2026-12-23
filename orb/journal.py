@@ -94,6 +94,12 @@ class Journal:
                                        round(r, 3), trade_id))
         self.db.commit()
 
+    def delete_trade(self, trade_id: int) -> None:
+        """An entry order that never filled: there was no trade, so no row."""
+        self.db.execute("DELETE FROM votes WHERE trade_id=?", (trade_id,))
+        self.db.execute("DELETE FROM trades WHERE id=?", (trade_id,))
+        self.db.commit()
+
     def save_session(self, run_id: str, mode: str, symbol: str, session_date, outcome: str,
                      or_high, or_low, log: list[str]) -> None:
         self.db.execute("INSERT OR REPLACE INTO sessions VALUES (?,?,?,?,?,?,?,?)",

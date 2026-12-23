@@ -9,7 +9,7 @@
 > To run a job by hand: **Actions → ORB paper bot → Run workflow**. To pause the bot: **Actions → ORB paper bot → ⋯ → Disable workflow**.
 > **Half days** (early close, e.g. 12/24): the morning run stays on until the close and flattens at close − 5 min; there's no close-out run.
 > **Dashboard:** `python scripts/export_dashboard.py OUT_DIR` writes the trades (all bots + capped copies) and candles for the "Paper Trading Bots" page in Claude, refreshed by a Claude scheduled task after each run.
-> GitHub's scheduler often starts runs late (25 min on 10/21, 2h40m on 10/26), so each run has several backup triggers; the first one inside its time window runs and the rest skip. A morning run that starts after 11:20 ET is skipped for the day.
+> GitHub's scheduler often starts runs late (25 min on 10/21, 2h40m on 10/26), so each run has several backup triggers; the first one inside its time window runs and the rest skip. A run also skips if today's run is already saved (`scripts/already_ran.sh`), and a run that broke is saved as "... ET (failed)". A morning run that starts after 11:20 ET is skipped for the day.
 
 Paper-trades your opening range breakout + retest strategy on SPY, QQQ, NVDA, TSLA and AAPL
 (the five tickers with the most options volume). It backtests on real history, paper trades

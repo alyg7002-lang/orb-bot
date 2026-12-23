@@ -269,5 +269,72 @@ class TestLive(unittest.TestCase):
             live.LiveTrader(cfg, Journal(":memory:"))
 
 
+
+class TestResilience(unittest.TestCase):
+    """12/23 fixes: network errors, entries that never filled, lost orders, partial fills, late starts."""
+    def setUp(self):
+        for name, val in (("say", lambda m: None),):
+            p = mock.patch.object(live, name, val); p.start(); self.addCleanup(p.stop)
+        p = mock.patch.object(live._time, "sleep", lambda s: None); p.start(); self.addCleanup(p.stop)
+
+    def enter(self):
+        t = make_trader()
+        t._handle(Signal("entry", trade()), datetime.now(ET), 500)
+        return t
+
+    def test_network_error_in_closeout_does_not_strand_trades(self):
+        t = self.enter()
+        t.open.clear(); t.engines.clear()
+        t.tc.get_clock = lambda: NS(is_open=True, next_close=datetime.now(ET) + timedelta(minutes=2))
+        orig, calls = t.tc.get_order_by_id, []
+        def flaky(oid, filt=None):
+            calls.append(oid)
+            if len(calls) == 1:
+                raise ConnectionError("reset by peer")
+            return orig(oid, filt)
+        t.tc.get_order_by_id = flaky
+        t.closeout()
+        self.assertEqual(t.tc.closed, ["SPY"])
+        self.assertEqual(t.j.open_trades("paper"), [])
+
+    def test_unfilled_entry_is_removed(self):
+        t = self.enter()
+        t.tc.get_order_by_id = lambda oid, filt=None: NS(status=NS(value="rejected"), filled_qty="0",
+                                                         filled_avg_price=None, legs=[])
+        t._check_broker("SPY")
+        self.assertNotIn("SPY", t.open)
+        self.assertEqual(t.j.trades("paper", closed_only=False), [])
+
+    def test_timed_out_order_alpaca_accepted_is_tracked(self):
+        t = make_trader()
+        def submit(req):
+            t.tc.submitted.append(req)
+            raise TimeoutError("read timed out")
+        t.tc.submit_order = submit
+        t.tc.get_order_by_client_id = lambda cid: NS(id="parent-1", status=NS(value="accepted"))
+        t._handle(Signal("entry", trade()), datetime.now(ET), 500)
+        self.assertEqual(t.open["SPY"]["broker_order_id"], "parent-1")
+
+    def test_partial_leg_fill_blends_exit(self):
+        t = self.enter()
+        tp, sl = t.tc.legs
+        def cancel(oid):
+            tp.status.value, tp.filled_qty, tp.filled_avg_price = "canceled", "20", "504.00"
+            sl.status.value = "canceled"
+        t.tc.cancel_order_by_id = cancel
+        qty = t.open["SPY"]["qty"]
+        t._flatten("SPY", 501.0)
+        self.assertAlmostEqual(t.j.trades("paper")[0]["exit"], (20 * 504 + (qty - 20) * 501.10) / qty, places=4)
+
+    def test_late_morning_run_leaves_todays_outcomes_alone(self):
+        t = make_trader()
+        now = datetime.now(ET)
+        t.today = now.date()
+        t._wait_for_market = lambda: datetime.combine(now.date(), live.dtime(16, 0), ET)
+        t._prior_day_levels = mock.Mock(side_effect=AssertionError("must stop before this"))
+        t.run(until=live.dtime(0, 0))
+        self.assertEqual(t.j.sessions("paper"), [])
+
+
 if __name__ == "__main__":
     unittest.main()
