@@ -132,7 +132,9 @@ each finished session on full SIP 1-min bars with the exact backtest code, so a 
 morning after it happens. Both were roughly break-even in the latest year of the backtest: they are
 on paper to find out, not because they're proven.
 
-### Capped copy bots (`orb/copies.py`, since 12/09/2026)
+### Capped copy bots (`orb/copies.py`, 12/09/2026 to 12/22/2026, now OFF)
+
+**Turned off 12/23/2026.** The workflow no longer runs them; their past trades stay in the journal. How they worked:
 
 Copies of the ORB, NR7 and Volatility Breakout bots with two changes: they **re-enter after every exit**
 (the originals take one trade per ticker per day) until each bot's entry cutoff (ORB 11:30, NR7 12:00,

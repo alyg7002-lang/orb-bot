@@ -61,6 +61,7 @@ flat_time        = "15:55"  # close anything still open (ET)
 bots = ["nr7", "vol_breakout"]
 
 [copies]
+# OFF since 12/23/2026 (Elijah): the workflow no longer runs them. Past trades stay in the journal.
 # Capped copy bots (orb/copies.py, journal-only, start 12/09/2026). Copies of the ORB, NR7 and
 # Vol Breakout bots that RE-ENTER after every exit (until each bot's entry cutoff) and stop for the
 # day once up daily_cap dollars (closed + open P&L). No daily loss limit. Two versions run side by side:
