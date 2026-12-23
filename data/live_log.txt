@@ -2281,3 +2281,16 @@ Dashboard: /home/runner/work/orb-bot/orb-bot/reports/dashboard.html
 [11:35:07] AAPL: no_breakout
 [11:35:07] Done for today.
 Dashboard: /home/runner/work/orb-bot/orb-bot/reports/dashboard.html
+===== Wed 12/23/2026 14:30:30 RSI(2) bot (GitHub) =====
+[14:30:30] RSI(2): waiting 79 min until 15:50 ET to decide
+[15:50:00] RSI(2) bot | account $10,116.11 | risk 1% per trade (2 x ATR risk unit) | journal-only paper
+[15:50:00] RSI(2) SPY: no setup (price 733.24, 200-day avg 736.71, RSI(2) 83.5)
+[15:50:00] RSI(2) QQQ: no setup (price 675.62, 200-day avg 688.18, RSI(2) 68.4)
+[15:50:00] RSI(2) NVDA: no setup (price 139.53, 200-day avg 198.28, RSI(2) 64.5)
+[15:50:00] RSI(2) TSLA: no setup (price 393.62, 200-day avg 378.99, RSI(2) 89.7)
+[15:50:00] RSI(2) AAPL: no setup (price 342.42, 200-day avg 311.89, RSI(2) 88.2)
+===== Wed 12/23/2026 15:50:00 close-out (GitHub) =====
+[15:50:00] Close-out: no open trades.
+Dashboard: /home/runner/work/orb-bot/orb-bot/reports/dashboard.html
+[15:50:15] 5 NR7 Breakout (Crabel): account $10,006.79
+[15:50:15] 6 Volatility Breakout (Williams): account $10,878.40

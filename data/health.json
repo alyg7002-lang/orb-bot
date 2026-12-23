@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T11:35:09-05:00",
+ "generated": "2026-12-23T15:50:15-05:00",
  "alpaca": {
   "orders_checked": 86,
   "trades_checked": 53,
@@ -346,8 +346,8 @@
   "paper_rsi2": {
    "bot": "RSI(2)",
    "first_day": "2026-11-04",
-   "days_logged": 29,
-   "last_day": "2026-12-22",
+   "days_logged": 30,
+   "last_day": "2026-12-23",
    "missing": [
     "2026-11-16",
     "2026-11-23",
