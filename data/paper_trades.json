@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T14:38:51-05:00",
+ "generated": "2026-12-25T14:45:56-05:00",
  "trades": [
   {
    "id": 12827,
@@ -12763,6 +12763,117 @@
    "shadow": null
   },
   {
+   "id": 13110,
+   "bot": "NR7",
+   "mode": "paper_nr7",
+   "n": 32,
+   "symbol": "TSLA",
+   "session_date": "2026-12-24",
+   "direction": "long",
+   "or_high": null,
+   "or_low": null,
+   "breakout_time": "2026-12-24T09:30:00-05:00",
+   "entry_time": "2026-12-24T09:30:00-05:00",
+   "entry": 399.01,
+   "stop": 390.075,
+   "target": null,
+   "target_label": "5 NR7 Breakout (Crabel) (journal-only paper)",
+   "qty": 11,
+   "exit_time": "2026-12-24T15:55:00-05:00",
+   "exit": 392.086,
+   "exit_reason": "time",
+   "pnl": -76.38,
+   "r_multiple": -0.777,
+   "status": "closed",
+   "days": [
+    "2026-12-24"
+   ],
+   "votes": [],
+   "log": [
+    "long 11 sh @ 399.01 09:30, stop 390.07, exit 392.09 15:55 (time) P&L $-76.38"
+   ],
+   "fvg": null,
+   "charts": [
+    "2026-12-24"
+   ],
+   "rules": null,
+   "shadow": null
+  },
+  {
+   "id": 13111,
+   "bot": "NR7",
+   "mode": "paper_nr7",
+   "n": 33,
+   "symbol": "AAPL",
+   "session_date": "2026-12-24",
+   "direction": "long",
+   "or_high": null,
+   "or_low": null,
+   "breakout_time": "2026-12-24T09:30:00-05:00",
+   "entry_time": "2026-12-24T09:30:00-05:00",
+   "entry": 343.84,
+   "stop": 341.7439,
+   "target": null,
+   "target_label": "5 NR7 Breakout (Crabel) (journal-only paper)",
+   "qty": 48,
+   "exit_time": "2026-12-24T15:55:00-05:00",
+   "exit": 345.67,
+   "exit_reason": "time",
+   "pnl": 86.88,
+   "r_multiple": 0.864,
+   "status": "closed",
+   "days": [
+    "2026-12-24"
+   ],
+   "votes": [],
+   "log": [
+    "long 48 sh @ 343.84 09:30, stop 341.74, exit 345.67 15:55 (time) P&L $+86.88"
+   ],
+   "fvg": null,
+   "charts": [
+    "2026-12-24"
+   ],
+   "rules": null,
+   "shadow": null
+  },
+  {
+   "id": 13112,
+   "bot": "Vol Breakout",
+   "mode": "paper_vol_breakout",
+   "n": 116,
+   "symbol": "TSLA",
+   "session_date": "2026-12-24",
+   "direction": "short",
+   "or_high": null,
+   "or_low": null,
+   "breakout_time": "2026-12-24T10:43:00-05:00",
+   "entry_time": "2026-12-24T10:43:00-05:00",
+   "entry": 394.095,
+   "stop": 399.01,
+   "target": null,
+   "target_label": "6 Volatility Breakout (Williams) (journal-only paper)",
+   "qty": 23,
+   "exit_time": "2026-12-24T15:55:00-05:00",
+   "exit": 392.086,
+   "exit_reason": "time",
+   "pnl": 45.75,
+   "r_multiple": 0.405,
+   "status": "closed",
+   "days": [
+    "2026-12-24"
+   ],
+   "votes": [],
+   "log": [
+    "short 23 sh @ 394.10 10:43, stop 399.01, exit 392.09 15:55 (time) P&L $+45.75"
+   ],
+   "fvg": null,
+   "charts": [
+    "2026-12-24"
+   ],
+   "rules": null,
+   "shadow": null
+  },
+  {
    "id": 13109,
    "bot": "ORB",
    "mode": "paper",
@@ -12888,6 +12999,65 @@
     "2026-12-24"
    ],
    "rules": null,
+   "shadow": {
+    "current": {
+     "exit": 140.94,
+     "why": "time",
+     "at": "2026-12-24T15:55:00-05:00",
+     "pnl": -63.99,
+     "r": -0.623
+    },
+    "full": {
+     "exit": 142.8111,
+     "why": "green",
+     "at": "2026-12-24T11:24:00-05:00",
+     "pnl": 7.11,
+     "r": 0.069
+    },
+    "reds": {
+     "exit": 140.94,
+     "why": "time",
+     "at": "2026-12-24T15:55:00-05:00",
+     "pnl": -63.99,
+     "r": -0.623
+    }
+   }
+  },
+  {
+   "id": 13113,
+   "bot": "Vol Breakout",
+   "mode": "paper_vol_breakout",
+   "n": 117,
+   "symbol": "AAPL",
+   "session_date": "2026-12-24",
+   "direction": "long",
+   "or_high": null,
+   "or_low": null,
+   "breakout_time": "2026-12-24T12:50:00-05:00",
+   "entry_time": "2026-12-24T12:50:00-05:00",
+   "entry": 345.2039,
+   "stop": 343.84,
+   "target": null,
+   "target_label": "6 Volatility Breakout (Williams) (journal-only paper)",
+   "qty": 72,
+   "exit_time": "2026-12-24T15:55:00-05:00",
+   "exit": 345.67,
+   "exit_reason": "time",
+   "pnl": 32.12,
+   "r_multiple": 0.327,
+   "status": "closed",
+   "days": [
+    "2026-12-24"
+   ],
+   "votes": [],
+   "log": [
+    "long 72 sh @ 345.20 12:50, stop 343.84, exit 345.67 15:55 (time) P&L $+32.12"
+   ],
+   "fvg": null,
+   "charts": [
+    "2026-12-24"
+   ],
+   "rules": null,
    "shadow": null
   }
  ],
@@ -12922,8 +13092,8 @@
   },
   "NR7": {
    "news": 26,
-   "no_setup": 123,
-   "traded": 31
+   "no_setup": 126,
+   "traded": 33
   },
   "RSI(2)": {
    "exited": 3,
@@ -12933,8 +13103,8 @@
   },
   "Vol Breakout": {
    "news": 26,
-   "no_setup": 39,
-   "traded": 115
+   "no_setup": 42,
+   "traded": 117
   }
  },
  "shadow_start": "2026-11-04"
