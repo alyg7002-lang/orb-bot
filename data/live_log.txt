@@ -2421,3 +2421,41 @@ Dashboard: /home/runner/work/orb-bot/orb-bot/reports/dashboard.html
 Dashboard: /home/runner/work/orb-bot/orb-bot/reports/dashboard.html
 [15:55:46] 5 NR7 Breakout (Crabel): account $10,229.31
 [15:55:46] 6 Volatility Breakout (Williams): account $11,401.67
+===== Tue 12/29/2026 08:42:57 prior-day bots (GitHub) =====
+[08:43:08] 5 NR7 Breakout (Crabel) SPY 2026-12-28: short 33 sh @ 736.26 09:33, stop 738.37, exit 738.37 13:32 (stop) P&L $-70.29
+[08:43:08] 5 NR7 Breakout (Crabel) QQQ 2026-12-28: short 21 sh @ 676.19 09:30, stop 681.01, exit 677.63 15:55 (time) P&L $-30.68
+[08:43:08] 5 NR7 Breakout (Crabel) NVDA 2026-12-28: no setup
+[08:43:08] 5 NR7 Breakout (Crabel) TSLA 2026-12-28: short 15 sh @ 389.03 09:30, stop 395.55, exit 384.27 15:55 (time) P&L $+71.10
+[08:43:08] 5 NR7 Breakout (Crabel) AAPL 2026-12-28: no setup
+[08:43:08] 5 NR7 Breakout (Crabel): account $10,199.44
+[08:43:08] 6 Volatility Breakout (Williams) SPY 2026-12-28: long 33 sh @ 738.64 14:23, stop 736.54, exit 737.85 15:55 (time) P&L $-26.73
+[08:43:08] 6 Volatility Breakout (Williams) QQQ 2026-12-28: short 37 sh @ 673.72 09:38, stop 676.19, exit 676.19 10:11 (stop) P&L $-92.25
+[08:43:08] 6 Volatility Breakout (Williams) NVDA 2026-12-28: long 61 sh @ 140.50 11:34, stop 138.66, exit 141.63 15:55 (time) P&L $+67.76
+[08:43:08] 6 Volatility Breakout (Williams) TSLA 2026-12-28: short 28 sh @ 385.07 09:42, stop 389.03, exit 384.27 15:55 (time) P&L $+21.98
+[08:43:08] 6 Volatility Breakout (Williams) AAPL 2026-12-28: short 66 sh @ 345.22 09:36, stop 346.92, exit 344.28 15:55 (time) P&L $+60.74
+[08:43:08] 6 Volatility Breakout (Williams): account $11,433.17
+===== Tue 12/29/2026 08:43:09 morning (GitHub) =====
+[08:43:09] Risk per trade today: $103.49 (compound sizing, factor 1.03)
+[08:43:09] ORB bot (orb_fvg, 1-min) | paper | broker orders: ON
+[08:43:09] Waiting 47 min for the open...
+[09:30:05] Morning run: taking entries until 11:35 ET; Alpaca holds stops/targets after that
+[09:30:10] SPY: levels {'prior day high': 739.12, 'prior day low': 734.78, 'premarket high': 738.52, 'premarket low': 737.57}
+[09:30:10] QQQ: levels {'prior day high': 679.38, 'prior day low': 672.19, 'premarket high': 677.79, 'premarket low': 677.09}
+[09:30:10] NVDA: levels {'prior day high': 142.29, 'prior day low': 137.71, 'premarket high': 142.13, 'premarket low': 141.89}
+[09:30:10] TSLA: levels {'prior day high': 391.25, 'prior day low': 379.78}
+[09:30:10] AAPL: levels {'prior day high': 347.99, 'prior day low': 342.7, 'premarket high': 344.08, 'premarket low': 343.67}
+[10:10:05] AAPL: 10:09 ORB bot: AAPL FVG 343.93-344.04 retested 18% deep; rejection candle body 100% of range, closed in the bottom 0%; candle 0.7x the average 1-min range
+[10:10:05] AAPL: 10:09 Challenger: VETO -> shallow retest: only 18% into the gap (needs 25%); no force: candle only 0.7x the recent average (needs 1x)
+[10:10:05] AAPL: 10:09 (shadow mode: challenger's veto recorded, trade still allowed)
+[10:18:06] AAPL: ENTERED short 68 sh @ ~343.66 stop 345.18 target 341.38 (1.5R fixed)
+[10:18:06] AAPL: Panel vote on AAPL: 9 for, 6 against (net +3)
+[10:18:06] AAPL:   FOR: vwap (entry below VWAP 344.20); ema_trend (EMA9 below EMA20); market (SPY -0.03% since the open); rel_strength (AAPL -0.14% vs SPY since the open); narrow_range (opening range = 17% of the 14-day ATR); time_of_day (entry 10:18); extension (entry 0.4x range width past the edge); candle_body (challenger: ok); close_location (challenger: ok)
+[10:18:06] AAPL:   AGAINST: daily_trend (yesterday's close above the 20-day average); gap (gap +0.14% against the trade); volume (trigger candle volume 0.3x average); room (blocked by prior day low 342.70); fvg_depth (challenger: objects); candle_force (challenger: objects)
+[11:35:05] SPY: no_retest
+[11:35:05] QQQ: no_breakout
+[11:35:05] NVDA: no_retest
+[11:35:05] TSLA: no_breakout
+[11:35:05] AAPL: still open, Alpaca's stop/target protect it; close-out run handles 15:55
+[11:35:05] AAPL: traded
+[11:35:05] Done for today.
+Dashboard: /home/runner/work/orb-bot/orb-bot/reports/dashboard.html
