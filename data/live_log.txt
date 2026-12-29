@@ -2459,3 +2459,20 @@ Dashboard: /home/runner/work/orb-bot/orb-bot/reports/dashboard.html
 [11:35:05] AAPL: traded
 [11:35:05] Done for today.
 Dashboard: /home/runner/work/orb-bot/orb-bot/reports/dashboard.html
+===== Tue 12/29/2026 14:52:19 RSI(2) bot (GitHub) =====
+[14:52:20] RSI(2): waiting 58 min until 15:50 ET to decide
+[15:50:00] RSI(2) bot | account $10,116.11 | risk 1% per trade (2 x ATR risk unit) | journal-only paper
+[15:50:00] RSI(2) SPY: no setup (price 736.22, 200-day avg 737.77, RSI(2) 43.7)
+[15:50:00] RSI(2) QQQ: no setup (price 674.50, 200-day avg 689.36, RSI(2) 28.7)
+[15:50:00] RSI(2) NVDA: no setup (price 139.84, 200-day avg 197.66, RSI(2) 32.9)
+[15:50:00] RSI(2) TSLA: no setup (price 384.71, 200-day avg 378.84, RSI(2) 11.3)
+[15:50:00] RSI(2) AAPL: no setup (price 343.56, 200-day avg 313.22, RSI(2) 50.1)
+===== Tue 12/29/2026 15:50:00 close-out (GitHub) =====
+[15:50:01] Close-out: waiting 5 min until 15:55 ET
+[15:55:00] AAPL: cancel of stop leg skipped ({"code":42210000,"message":"order pending cancel"})
+[15:55:12] AAPL: EXIT time @ 343.49  P&L $+13.03
+[15:55:12] AAPL: WIN review - voters who called it (voted for): vwap, ema_trend, market, rel_strength, narrow_range, time_of_day, extension, candle_body, close_location
+[15:55:12] Close-out done.
+Dashboard: /home/runner/work/orb-bot/orb-bot/reports/dashboard.html
+[15:55:25] 5 NR7 Breakout (Crabel): account $10,199.44
+[15:55:25] 6 Volatility Breakout (Williams): account $11,433.17
