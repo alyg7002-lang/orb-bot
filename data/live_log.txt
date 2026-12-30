@@ -2521,3 +2521,23 @@ Dashboard: /home/runner/work/orb-bot/orb-bot/reports/dashboard.html
 [11:35:12] AAPL: traded
 [11:35:12] Done for today.
 Dashboard: /home/runner/work/orb-bot/orb-bot/reports/dashboard.html
+===== Wed 12/30/2026 14:58:21 RSI(2) bot (GitHub) =====
+[14:58:22] RSI(2): waiting 52 min until 15:50 ET to decide
+[15:50:00] RSI(2) bot | account $10,116.11 | risk 1% per trade (2 x ATR risk unit) | journal-only paper
+[15:50:00] RSI(2) SPY: no setup (price 730.50, 200-day avg 738.08, RSI(2) 15.0)
+[15:50:00] RSI(2) QQQ: no setup (price 670.17, 200-day avg 689.71, RSI(2) 13.8)
+[15:50:00] RSI(2) NVDA: no setup (price 136.53, 200-day avg 197.43, RSI(2) 11.3)
+[15:50:00] RSI(2) TSLA: no setup (price 386.78, 200-day avg 378.79, RSI(2) 50.5)
+[15:50:00] RSI(2) AAPL: no setup (price 339.33, 200-day avg 313.65, RSI(2) 11.3)
+===== Wed 12/30/2026 15:50:00 close-out (GitHub) =====
+[15:50:01] Close-out: waiting 5 min until 15:55 ET
+[15:55:00] TSLA: cancel of stop leg skipped ({"code":42210000,"message":"order pending cancel"})
+[15:55:08] TSLA: EXIT time @ 387.63  P&L $-34.32
+[15:55:08] TSLA: LOSS review - voters who called it (argued against): daily_trend, gap, room, candle_body
+[15:55:09] AAPL: cancel of stop leg skipped ({"code":42210000,"message":"order pending cancel"})
+[15:55:44] AAPL: EXIT time @ 340.01  P&L $+24.79
+[15:55:44] AAPL: WIN review - voters who called it (voted for): vwap, ema_trend, gap, volume, market, rel_strength, room, extension, fvg_depth, candle_body, close_location, candle_force
+[15:55:44] Close-out done.
+Dashboard: /home/runner/work/orb-bot/orb-bot/reports/dashboard.html
+[15:55:57] 5 NR7 Breakout (Crabel): account $10,199.44
+[15:55:57] 6 Volatility Breakout (Williams): account $11,313.76
