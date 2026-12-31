@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T11:35:09-05:00",
+ "generated": "2026-12-31T15:55:52-05:00",
  "trades": [
   {
    "id": 12827,
@@ -14503,12 +14503,12 @@
    "target": 653.905,
    "target_label": "1.5R fixed",
    "qty": 16,
-   "exit_time": null,
-   "exit": null,
-   "exit_reason": null,
-   "pnl": null,
-   "r_multiple": null,
-   "status": "open",
+   "exit_time": "2026-12-31T15:55:07.941913-05:00",
+   "exit": 663.13,
+   "exit_reason": "time",
+   "pnl": -1.79,
+   "r_multiple": -0.018,
+   "status": "closed",
    "days": [
     "2026-12-31"
    ],
@@ -14630,12 +14630,12 @@
    "target": 132.535,
    "target_label": "1.5R fixed",
    "qty": 63,
-   "exit_time": null,
-   "exit": null,
-   "exit_reason": null,
-   "pnl": null,
-   "r_multiple": null,
-   "status": "open",
+   "exit_time": "2026-12-31T15:55:37.188253-05:00",
+   "exit": 134.95,
+   "exit_reason": "time",
+   "pnl": 0.83,
+   "r_multiple": 0.008,
+   "status": "closed",
    "days": [
     "2026-12-31"
    ],
@@ -14779,7 +14779,7 @@
   "RSI(2)": {
    "exited": 3,
    "holding": 3,
-   "no_setup": 161,
+   "no_setup": 166,
    "traded": 3
   },
   "Vol Breakout": {
