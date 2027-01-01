@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T15:55:52-05:00",
+ "generated": "2027-01-01T14:44:45-05:00",
  "trades": [
   {
    "id": 12827,
@@ -14487,6 +14487,80 @@
    }
   },
   {
+   "id": 13141,
+   "bot": "Vol Breakout",
+   "mode": "paper_vol_breakout",
+   "n": 131,
+   "symbol": "TSLA",
+   "session_date": "2026-12-31",
+   "direction": "long",
+   "or_high": null,
+   "or_low": null,
+   "breakout_time": "2026-12-31T09:31:00-05:00",
+   "entry_time": "2026-12-31T09:31:00-05:00",
+   "entry": 391.525,
+   "stop": 387.44,
+   "target": null,
+   "target_label": "6 Volatility Breakout (Williams) (journal-only paper)",
+   "qty": 28,
+   "exit_time": "2026-12-31T09:36:00-05:00",
+   "exit": 387.44,
+   "exit_reason": "stop",
+   "pnl": -114.94,
+   "r_multiple": -1.005,
+   "status": "closed",
+   "days": [
+    "2026-12-31"
+   ],
+   "votes": [],
+   "log": [
+    "long 28 sh @ 391.52 09:31, stop 387.44, exit 387.44 09:36 (stop) P&L $-114.94"
+   ],
+   "fvg": null,
+   "charts": [
+    "2026-12-31"
+   ],
+   "rules": null,
+   "shadow": null
+  },
+  {
+   "id": 13142,
+   "bot": "Vol Breakout",
+   "mode": "paper_vol_breakout",
+   "n": 132,
+   "symbol": "AAPL",
+   "session_date": "2026-12-31",
+   "direction": "short",
+   "or_high": null,
+   "or_low": null,
+   "breakout_time": "2026-12-31T09:37:00-05:00",
+   "entry_time": "2026-12-31T09:37:00-05:00",
+   "entry": 337.45,
+   "stop": 339.98,
+   "target": null,
+   "target_label": "6 Volatility Breakout (Williams) (journal-only paper)",
+   "qty": 45,
+   "exit_time": "2026-12-31T15:55:00-05:00",
+   "exit": 337.94,
+   "exit_reason": "time",
+   "pnl": -22.95,
+   "r_multiple": -0.202,
+   "status": "closed",
+   "days": [
+    "2026-12-31"
+   ],
+   "votes": [],
+   "log": [
+    "short 45 sh @ 337.45 09:37, stop 339.98, exit 337.94 15:55 (time) P&L $-22.95"
+   ],
+   "fvg": null,
+   "charts": [
+    "2026-12-31"
+   ],
+   "rules": null,
+   "shadow": null
+  },
+  {
    "id": 13137,
    "bot": "ORB",
    "mode": "paper",
@@ -14607,6 +14681,102 @@
     664.33,
     665.26
    ],
+   "charts": [
+    "2026-12-31"
+   ],
+   "rules": null,
+   "shadow": {
+    "current": {
+     "exit": 662.06,
+     "why": "time",
+     "at": "2026-12-31T15:55:00-05:00",
+     "pnl": 15.01,
+     "r": 0.152
+    },
+    "full": {
+     "exit": 661.26,
+     "why": "green",
+     "at": "2026-12-31T11:03:00-05:00",
+     "pnl": 27.81,
+     "r": 0.282
+    },
+    "reds": {
+     "exit": 662.06,
+     "why": "time",
+     "at": "2026-12-31T15:55:00-05:00",
+     "pnl": 15.01,
+     "r": 0.152
+    }
+   }
+  },
+  {
+   "id": 13140,
+   "bot": "Vol Breakout",
+   "mode": "paper_vol_breakout",
+   "n": 133,
+   "symbol": "QQQ",
+   "session_date": "2026-12-31",
+   "direction": "short",
+   "or_high": null,
+   "or_low": null,
+   "breakout_time": "2026-12-31T10:37:00-05:00",
+   "entry_time": "2026-12-31T10:37:00-05:00",
+   "entry": 662.06,
+   "stop": 668.31,
+   "target": null,
+   "target_label": "6 Volatility Breakout (Williams) (journal-only paper)",
+   "qty": 18,
+   "exit_time": "2026-12-31T15:55:00-05:00",
+   "exit": 662.14,
+   "exit_reason": "time",
+   "pnl": -1.8,
+   "r_multiple": -0.016,
+   "status": "closed",
+   "days": [
+    "2026-12-31"
+   ],
+   "votes": [],
+   "log": [
+    "short 18 sh @ 662.06 10:37, stop 668.31, exit 662.14 15:55 (time) P&L $-1.80"
+   ],
+   "fvg": null,
+   "charts": [
+    "2026-12-31"
+   ],
+   "rules": null,
+   "shadow": null
+  },
+  {
+   "id": 13139,
+   "bot": "Vol Breakout",
+   "mode": "paper_vol_breakout",
+   "n": 134,
+   "symbol": "SPY",
+   "session_date": "2026-12-31",
+   "direction": "short",
+   "or_high": null,
+   "or_low": null,
+   "breakout_time": "2026-12-31T10:39:00-05:00",
+   "entry_time": "2026-12-31T10:39:00-05:00",
+   "entry": 723.2873,
+   "stop": 728.31,
+   "target": null,
+   "target_label": "6 Volatility Breakout (Williams) (journal-only paper)",
+   "qty": 23,
+   "exit_time": "2026-12-31T15:55:00-05:00",
+   "exit": 722.94,
+   "exit_reason": "time",
+   "pnl": 7.53,
+   "r_multiple": 0.065,
+   "status": "closed",
+   "days": [
+    "2026-12-31"
+   ],
+   "votes": [],
+   "log": [
+    "short 23 sh @ 723.29 10:39, stop 728.31, exit 722.94 15:55 (time) P&L $+7.53"
+   ],
+   "fvg": null,
    "charts": [
     "2026-12-31"
    ],
@@ -14739,7 +14909,29 @@
     "2026-12-31"
    ],
    "rules": null,
-   "shadow": null
+   "shadow": {
+    "current": {
+     "exit": 134.56,
+     "why": "time",
+     "at": "2026-12-31T15:55:00-05:00",
+     "pnl": 24.14,
+     "r": 0.233
+    },
+    "full": {
+     "exit": 134.915,
+     "why": "green",
+     "at": "2026-12-31T11:35:00-05:00",
+     "pnl": 1.78,
+     "r": 0.017
+    },
+    "reds": {
+     "exit": 134.56,
+     "why": "time",
+     "at": "2026-12-31T15:55:00-05:00",
+     "pnl": 24.14,
+     "r": 0.233
+    }
+   }
   }
  ],
  "bots": {
@@ -14773,7 +14965,7 @@
   },
   "NR7": {
    "news": 26,
-   "no_setup": 136,
+   "no_setup": 141,
    "traded": 38
   },
   "RSI(2)": {
@@ -14784,8 +14976,8 @@
   },
   "Vol Breakout": {
    "news": 26,
-   "no_setup": 44,
-   "traded": 130
+   "no_setup": 45,
+   "traded": 134
   }
  },
  "shadow_start": "2026-11-04"

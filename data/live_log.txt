@@ -2606,3 +2606,20 @@ Dashboard: /home/runner/work/orb-bot/orb-bot/reports/dashboard.html
 Dashboard: /home/runner/work/orb-bot/orb-bot/reports/dashboard.html
 [15:55:50] 5 NR7 Breakout (Crabel): account $10,236.85
 [15:55:50] 6 Volatility Breakout (Williams): account $11,623.97
+===== Fri 01/01/2027 14:44:31 RSI(2) bot (GitHub) =====
+[14:44:32] RSI(2): no trading session today (weekend/holiday), nothing to do.
+===== Fri 01/01/2027 14:44:32 close-out (GitHub) =====
+[14:44:32] Close-out: no open trades.
+Dashboard: /home/runner/work/orb-bot/orb-bot/reports/dashboard.html
+[14:44:43] 5 NR7 Breakout (Crabel) SPY 2026-12-31: no setup
+[14:44:43] 5 NR7 Breakout (Crabel) QQQ 2026-12-31: no setup
+[14:44:44] 5 NR7 Breakout (Crabel) NVDA 2026-12-31: no setup
+[14:44:44] 5 NR7 Breakout (Crabel) TSLA 2026-12-31: no setup
+[14:44:44] 5 NR7 Breakout (Crabel) AAPL 2026-12-31: no setup
+[14:44:44] 5 NR7 Breakout (Crabel): account $10,236.85
+[14:44:44] 6 Volatility Breakout (Williams) SPY 2026-12-31: short 23 sh @ 723.29 10:39, stop 728.31, exit 722.94 15:55 (time) P&L $+7.53
+[14:44:44] 6 Volatility Breakout (Williams) QQQ 2026-12-31: short 18 sh @ 662.06 10:37, stop 668.31, exit 662.14 15:55 (time) P&L $-1.80
+[14:44:44] 6 Volatility Breakout (Williams) NVDA 2026-12-31: no setup
+[14:44:44] 6 Volatility Breakout (Williams) TSLA 2026-12-31: long 28 sh @ 391.52 09:31, stop 387.44, exit 387.44 09:36 (stop) P&L $-114.94
+[14:44:44] 6 Volatility Breakout (Williams) AAPL 2026-12-31: short 45 sh @ 337.45 09:37, stop 339.98, exit 337.94 15:55 (time) P&L $-22.95
+[14:44:44] 6 Volatility Breakout (Williams): account $11,491.81
